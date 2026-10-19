@@ -1,0 +1,676 @@
+Filename,Image_Type,Location,Date,CloudCover_Pct,Resolution
+lake_erie_2022-09-14_17TLG_20220914_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2022-09-14,0.0,343x343
+lake_erie_2022-09-14_17TLG_20220914_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2022-09-14,0.0,343x343
+lake_erie_2022-09-14_17TLG_20220914_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2022-09-14,0.0,343x343
+lake_erie_2022-09-14_17TLG_20220914_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2022-09-14,0.0,256x256
+lake_erie_2022-09-14_17TLG_20220914_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2022-09-14,0.0,256x256
+lake_erie_2023-09-19_17TLG_20230919_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2023-09-19,12.69,343x343
+lake_erie_2023-09-19_17TLG_20230919_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2023-09-19,12.69,343x343
+lake_erie_2023-09-19_17TLG_20230919_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2023-09-19,12.69,343x343
+lake_erie_2023-09-19_17TLG_20230919_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2023-09-19,12.69,256x256
+lake_erie_2023-09-19_17TLG_20230919_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2023-09-19,12.69,256x256
+lake_erie_2023-09-04_17TLG_20230904_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2023-09-04,3.95,343x343
+lake_erie_2023-09-04_17TLG_20230904_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2023-09-04,3.95,343x343
+lake_erie_2023-09-04_17TLG_20230904_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2023-09-04,3.95,343x343
+lake_erie_2023-09-04_17TLG_20230904_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2023-09-04,3.95,256x256
+lake_erie_2023-09-04_17TLG_20230904_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2023-09-04,3.95,256x256
+lake_erie_2022-09-19_17TLG_20220919_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2022-09-19,4.13,343x343
+lake_erie_2022-09-19_17TLG_20220919_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2022-09-19,4.13,343x343
+lake_erie_2022-09-19_17TLG_20220919_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2022-09-19,4.13,343x343
+lake_erie_2022-09-19_17TLG_20220919_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2022-09-19,4.13,256x256
+lake_erie_2022-09-19_17TLG_20220919_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2022-09-19,4.13,256x256
+lake_erie_2023-09-24_17TLG_20230924_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2023-09-24,0.01,343x343
+lake_erie_2023-09-24_17TLG_20230924_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2023-09-24,0.01,343x343
+lake_erie_2023-09-24_17TLG_20230924_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2023-09-24,0.01,343x343
+lake_erie_2023-09-24_17TLG_20230924_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2023-09-24,0.01,256x256
+lake_erie_2023-09-24_17TLG_20230924_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2023-09-24,0.01,256x256
+lake_erie_2023-09-01_16TGL_20230901_1_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2023-09-01,0.03,343x343
+lake_erie_2023-09-01_16TGL_20230901_1_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2023-09-01,0.03,343x343
+lake_erie_2023-09-01_16TGL_20230901_1_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2023-09-01,0.03,343x343
+lake_erie_2023-09-01_16TGL_20230901_1_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2023-09-01,0.03,256x256
+lake_erie_2023-09-01_16TGL_20230901_1_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2023-09-01,0.03,256x256
+lake_erie_2022-09-14_16TGM_20220914_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2022-09-14,0.19,343x343
+lake_erie_2022-09-14_16TGM_20220914_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2022-09-14,0.19,343x343
+lake_erie_2022-09-14_16TGM_20220914_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2022-09-14,0.19,343x343
+lake_erie_2022-09-14_16TGM_20220914_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2022-09-14,0.19,256x256
+lake_erie_2022-09-14_16TGM_20220914_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2022-09-14,0.19,256x256
+lake_erie_2024-09-20_17TKF_20240920_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2024-09-20,5.07,343x343
+lake_erie_2024-09-20_17TKF_20240920_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2024-09-20,5.07,343x343
+lake_erie_2024-09-20_17TKF_20240920_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2024-09-20,5.07,343x343
+lake_erie_2024-09-20_17TKF_20240920_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2024-09-20,5.07,256x256
+lake_erie_2024-09-20_17TKF_20240920_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2024-09-20,5.07,256x256
+lake_erie_2023-09-24_17TKG_20230924_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2023-09-24,0.0,343x343
+lake_erie_2023-09-24_17TKG_20230924_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2023-09-24,0.0,343x343
+lake_erie_2023-09-24_17TKG_20230924_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2023-09-24,0.0,343x343
+lake_erie_2023-09-24_17TKG_20230924_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2023-09-24,0.0,256x256
+lake_erie_2023-09-24_17TKG_20230924_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2023-09-24,0.0,256x256
+lake_erie_2024-09-15_17TKF_20240915_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2024-09-15,0.0,343x343
+lake_erie_2024-09-15_17TKF_20240915_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2024-09-15,0.0,343x343
+lake_erie_2024-09-15_17TKF_20240915_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2024-09-15,0.0,343x343
+lake_erie_2024-09-15_17TKF_20240915_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2024-09-15,0.0,256x256
+lake_erie_2024-09-15_17TKF_20240915_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2024-09-15,0.0,256x256
+lake_erie_2024-09-20_16TGM_20240920_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2024-09-20,14.28,343x343
+lake_erie_2024-09-20_16TGM_20240920_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2024-09-20,14.28,343x343
+lake_erie_2024-09-20_16TGM_20240920_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2024-09-20,14.28,343x343
+lake_erie_2024-09-20_16TGM_20240920_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2024-09-20,14.28,256x256
+lake_erie_2024-09-20_16TGM_20240920_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2024-09-20,14.28,256x256
+lake_erie_2024-09-20_17TKG_20240920_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2024-09-20,13.41,343x343
+lake_erie_2024-09-20_17TKG_20240920_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2024-09-20,13.41,343x343
+lake_erie_2024-09-20_17TKG_20240920_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2024-09-20,13.41,343x343
+lake_erie_2024-09-20_17TKG_20240920_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2024-09-20,13.41,256x256
+lake_erie_2024-09-20_17TKG_20240920_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2024-09-20,13.41,256x256
+lake_erie_2022-09-14_17TKG_20220914_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2022-09-14,0.19,343x343
+lake_erie_2022-09-14_17TKG_20220914_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2022-09-14,0.19,343x343
+lake_erie_2022-09-14_17TKG_20220914_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2022-09-14,0.19,343x343
+lake_erie_2022-09-14_17TKG_20220914_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2022-09-14,0.19,256x256
+lake_erie_2022-09-14_17TKG_20220914_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2022-09-14,0.19,256x256
+lake_erie_2024-09-20_16TGL_20240920_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2024-09-20,2.94,343x343
+lake_erie_2024-09-20_16TGL_20240920_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2024-09-20,2.94,343x343
+lake_erie_2024-09-20_16TGL_20240920_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2024-09-20,2.94,343x343
+lake_erie_2024-09-20_16TGL_20240920_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2024-09-20,2.94,256x256
+lake_erie_2024-09-20_16TGL_20240920_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2024-09-20,2.94,256x256
+lake_erie_2024-09-15_16TGL_20240915_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2024-09-15,0.0,343x343
+lake_erie_2024-09-15_16TGL_20240915_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2024-09-15,0.0,343x343
+lake_erie_2024-09-15_16TGL_20240915_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2024-09-15,0.0,343x343
+lake_erie_2024-09-15_16TGL_20240915_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2024-09-15,0.0,256x256
+lake_erie_2024-09-15_16TGL_20240915_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2024-09-15,0.0,256x256
+lake_erie_2023-09-24_16TGM_20230924_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2023-09-24,0.0,343x343
+lake_erie_2023-09-24_16TGM_20230924_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2023-09-24,0.0,343x343
+lake_erie_2023-09-24_16TGM_20230924_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2023-09-24,0.0,343x343
+lake_erie_2023-09-24_16TGM_20230924_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2023-09-24,0.0,256x256
+lake_erie_2023-09-24_16TGM_20230924_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2023-09-24,0.0,256x256
+lake_erie_2021-09-29_17TLG_20210929_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2021-09-29,1.07,343x343
+lake_erie_2021-09-29_17TLG_20210929_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2021-09-29,1.07,343x343
+lake_erie_2021-09-29_17TLG_20210929_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2021-09-29,1.07,343x343
+lake_erie_2021-09-29_17TLG_20210929_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2021-09-29,1.07,256x256
+lake_erie_2021-09-29_17TLG_20210929_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2021-09-29,1.07,256x256
+lake_erie_2022-09-09_17TLG_20220909_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2022-09-09,4.46,343x343
+lake_erie_2022-09-09_17TLG_20220909_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2022-09-09,4.46,343x343
+lake_erie_2022-09-09_17TLG_20220909_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2022-09-09,4.46,343x343
+lake_erie_2022-09-09_17TLG_20220909_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2022-09-09,4.46,256x256
+lake_erie_2022-09-09_17TLG_20220909_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2022-09-09,4.46,256x256
+lake_erie_2021-09-29_17TLG_20210929_1_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2021-09-29,0.0,343x343
+lake_erie_2021-09-29_17TLG_20210929_1_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2021-09-29,0.0,343x343
+lake_erie_2021-09-29_17TLG_20210929_1_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2021-09-29,0.0,343x343
+lake_erie_2021-09-29_17TLG_20210929_1_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2021-09-29,0.0,256x256
+lake_erie_2021-09-29_17TLG_20210929_1_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2021-09-29,0.0,256x256
+lake_taihu_2023-08-21_51RTQ_20230821_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2023-08-21,7.12,343x343
+lake_taihu_2023-08-21_51RTQ_20230821_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2023-08-21,7.12,343x343
+lake_taihu_2023-08-21_51RTQ_20230821_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2023-08-21,7.12,343x343
+lake_taihu_2023-08-21_51RTQ_20230821_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2023-08-21,7.12,256x256
+lake_taihu_2023-08-21_51RTQ_20230821_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2023-08-21,7.12,256x256
+lake_taihu_2024-08-30_51RTQ_20240830_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2024-08-30,15.67,343x343
+lake_taihu_2024-08-30_51RTQ_20240830_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2024-08-30,15.67,343x343
+lake_taihu_2024-08-30_51RTQ_20240830_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2024-08-30,15.67,343x343
+lake_taihu_2024-08-30_51RTQ_20240830_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2024-08-30,15.67,256x256
+lake_taihu_2024-08-30_51RTQ_20240830_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2024-08-30,15.67,256x256
+lake_erie_2022-09-01_16TGL_20220901_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2022-09-01,0.21,343x343
+lake_erie_2022-09-01_16TGL_20220901_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2022-09-01,0.21,343x343
+lake_erie_2022-09-01_16TGL_20220901_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2022-09-01,0.21,343x343
+lake_erie_2022-09-01_16TGL_20220901_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2022-09-01,0.21,256x256
+lake_erie_2022-09-01_16TGL_20220901_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2022-09-01,0.21,256x256
+lake_erie_2021-09-29_16TGM_20210929_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2021-09-29,0.3,343x343
+lake_erie_2021-09-29_16TGM_20210929_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2021-09-29,0.3,343x343
+lake_erie_2021-09-29_16TGM_20210929_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2021-09-29,0.3,343x343
+lake_erie_2021-09-29_16TGM_20210929_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2021-09-29,0.3,256x256
+lake_erie_2021-09-29_16TGM_20210929_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2021-09-29,0.3,256x256
+lake_taihu_2024-08-25_50SQA_20240825_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2024-08-25,17.58,343x343
+lake_taihu_2024-08-25_50SQA_20240825_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2024-08-25,17.58,343x343
+lake_taihu_2024-08-25_50SQA_20240825_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2024-08-25,17.58,343x343
+lake_taihu_2024-08-25_50SQA_20240825_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2024-08-25,17.58,256x256
+lake_taihu_2024-08-25_50SQA_20240825_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2024-08-25,17.58,256x256
+lake_erie_2021-09-29_17TKG_20210929_0_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2021-09-29,0.29,343x343
+lake_erie_2021-09-29_17TKG_20210929_0_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2021-09-29,0.29,343x343
+lake_erie_2021-09-29_17TKG_20210929_0_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2021-09-29,0.29,343x343
+lake_erie_2021-09-29_17TKG_20210929_0_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2021-09-29,0.29,256x256
+lake_erie_2021-09-29_17TKG_20210929_0_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2021-09-29,0.29,256x256
+lake_taihu_2024-08-05_50RQV_20240805_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2024-08-05,16.87,343x343
+lake_taihu_2024-08-05_50RQV_20240805_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2024-08-05,16.87,343x343
+lake_taihu_2024-08-05_50RQV_20240805_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2024-08-05,16.87,343x343
+lake_taihu_2024-08-05_50RQV_20240805_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2024-08-05,16.87,256x256
+lake_taihu_2024-08-05_50RQV_20240805_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2024-08-05,16.87,256x256
+lake_taihu_2023-08-16_50RQV_20230816_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2023-08-16,7.66,343x343
+lake_taihu_2023-08-16_50RQV_20230816_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2023-08-16,7.66,343x343
+lake_taihu_2023-08-16_50RQV_20230816_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2023-08-16,7.66,343x343
+lake_taihu_2023-08-16_50RQV_20230816_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2023-08-16,7.66,256x256
+lake_taihu_2023-08-16_50RQV_20230816_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2023-08-16,7.66,256x256
+lake_taihu_2024-08-25_50RQV_20240825_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2024-08-25,4.46,343x343
+lake_taihu_2024-08-25_50RQV_20240825_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2024-08-25,4.46,343x343
+lake_taihu_2024-08-25_50RQV_20240825_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2024-08-25,4.46,343x343
+lake_taihu_2024-08-25_50RQV_20240825_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2024-08-25,4.46,256x256
+lake_taihu_2024-08-25_50RQV_20240825_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2024-08-25,4.46,256x256
+lake_taihu_2024-08-25_51RTQ_20240825_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2024-08-25,15.14,343x343
+lake_taihu_2024-08-25_51RTQ_20240825_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2024-08-25,15.14,343x343
+lake_taihu_2024-08-25_51RTQ_20240825_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2024-08-25,15.14,343x343
+lake_taihu_2024-08-25_51RTQ_20240825_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2024-08-25,15.14,256x256
+lake_taihu_2024-08-25_51RTQ_20240825_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2024-08-25,15.14,256x256
+lake_taihu_2024-08-30_50RQV_20240830_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2024-08-30,9.23,343x343
+lake_taihu_2024-08-30_50RQV_20240830_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2024-08-30,9.23,343x343
+lake_taihu_2024-08-30_50RQV_20240830_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2024-08-30,9.23,343x343
+lake_taihu_2024-08-30_50RQV_20240830_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2024-08-30,9.23,256x256
+lake_taihu_2024-08-30_50RQV_20240830_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2024-08-30,9.23,256x256
+lake_erie_2021-09-29_17TKG_20210929_1_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2021-09-29,0.05,343x343
+lake_erie_2021-09-29_17TKG_20210929_1_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2021-09-29,0.05,343x343
+lake_erie_2021-09-29_17TKG_20210929_1_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2021-09-29,0.05,343x343
+lake_erie_2021-09-29_17TKG_20210929_1_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2021-09-29,0.05,256x256
+lake_erie_2021-09-29_17TKG_20210929_1_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2021-09-29,0.05,256x256
+lake_erie_2021-09-29_16TGM_20210929_1_rgb.jpg,true_color_rgb,Lake Erie (USA/Canada),2021-09-29,0.06,343x343
+lake_erie_2021-09-29_16TGM_20210929_1_heatmap.png,algae_density_heatmap,Lake Erie (USA/Canada),2021-09-29,0.06,343x343
+lake_erie_2021-09-29_16TGM_20210929_1_overlay.jpg,bloom_overlay_blend,Lake Erie (USA/Canada),2021-09-29,0.06,343x343
+lake_erie_2021-09-29_16TGM_20210929_1_p001_rgb.jpg,patch_rgb,Lake Erie (USA/Canada),2021-09-29,0.06,256x256
+lake_erie_2021-09-29_16TGM_20210929_1_p001_heatmap.png,patch_heatmap,Lake Erie (USA/Canada),2021-09-29,0.06,256x256
+lake_taihu_2022-08-11_50RQV_20220811_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2022-08-11,14.87,343x343
+lake_taihu_2022-08-11_50RQV_20220811_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2022-08-11,14.87,343x343
+lake_taihu_2022-08-11_50RQV_20220811_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2022-08-11,14.87,343x343
+lake_taihu_2022-08-11_50RQV_20220811_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2022-08-11,14.87,256x256
+lake_taihu_2022-08-11_50RQV_20220811_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2022-08-11,14.87,256x256
+baltic_sea_2024-08-13_34VCK_20240813_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2024-08-13,16.36,343x343
+baltic_sea_2024-08-13_34VCK_20240813_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2024-08-13,16.36,343x343
+baltic_sea_2024-08-13_34VCK_20240813_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2024-08-13,16.36,343x343
+baltic_sea_2024-08-13_34VCK_20240813_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2024-08-13,16.36,256x256
+baltic_sea_2024-08-13_34VCK_20240813_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2024-08-13,16.36,256x256
+lake_taihu_2022-08-11_50SQA_20220811_1_rgb.jpg,true_color_rgb,Lake Taihu (China),2022-08-11,12.15,343x343
+lake_taihu_2022-08-11_50SQA_20220811_1_heatmap.png,algae_density_heatmap,Lake Taihu (China),2022-08-11,12.15,343x343
+lake_taihu_2022-08-11_50SQA_20220811_1_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2022-08-11,12.15,343x343
+lake_taihu_2022-08-11_50SQA_20220811_1_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2022-08-11,12.15,256x256
+lake_taihu_2022-08-11_50SQA_20220811_1_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2022-08-11,12.15,256x256
+baltic_sea_2024-08-12_33VXD_20240812_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2024-08-12,0.01,343x343
+baltic_sea_2024-08-12_33VXD_20240812_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2024-08-12,0.01,343x343
+baltic_sea_2024-08-12_33VXD_20240812_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2024-08-12,0.01,343x343
+baltic_sea_2024-08-12_33VXD_20240812_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2024-08-12,0.01,256x256
+baltic_sea_2024-08-12_33VXD_20240812_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2024-08-12,0.01,256x256
+baltic_sea_2023-08-14_33VXE_20230814_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2023-08-14,14.75,343x343
+baltic_sea_2023-08-14_33VXE_20230814_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2023-08-14,14.75,343x343
+baltic_sea_2023-08-14_33VXE_20230814_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2023-08-14,14.75,343x343
+baltic_sea_2023-08-14_33VXE_20230814_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2023-08-14,14.75,256x256
+baltic_sea_2023-08-14_33VXE_20230814_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2023-08-14,14.75,256x256
+baltic_sea_2024-08-12_34VCJ_20240812_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2024-08-12,0.01,343x343
+baltic_sea_2024-08-12_34VCJ_20240812_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2024-08-12,0.01,343x343
+baltic_sea_2024-08-12_34VCJ_20240812_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2024-08-12,0.01,343x343
+baltic_sea_2024-08-12_34VCJ_20240812_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2024-08-12,0.01,256x256
+baltic_sea_2024-08-12_34VCJ_20240812_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2024-08-12,0.01,256x256
+baltic_sea_2024-08-12_34VDJ_20240812_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2024-08-12,0.1,343x343
+baltic_sea_2024-08-12_34VDJ_20240812_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2024-08-12,0.1,343x343
+baltic_sea_2024-08-12_34VDJ_20240812_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2024-08-12,0.1,343x343
+baltic_sea_2024-08-12_34VDJ_20240812_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2024-08-12,0.1,256x256
+baltic_sea_2024-08-12_34VDJ_20240812_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2024-08-12,0.1,256x256
+baltic_sea_2024-08-12_33VXC_20240812_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2024-08-12,1.32,343x343
+baltic_sea_2024-08-12_33VXC_20240812_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2024-08-12,1.32,343x343
+baltic_sea_2024-08-12_33VXC_20240812_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2024-08-12,1.32,343x343
+baltic_sea_2024-08-12_33VXC_20240812_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2024-08-12,1.32,256x256
+baltic_sea_2024-08-12_33VXC_20240812_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2024-08-12,1.32,256x256
+lake_taihu_2023-08-16_51RTQ_20230816_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2023-08-16,12.3,343x343
+lake_taihu_2023-08-16_51RTQ_20230816_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2023-08-16,12.3,343x343
+lake_taihu_2023-08-16_51RTQ_20230816_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2023-08-16,12.3,343x343
+lake_taihu_2023-08-16_51RTQ_20230816_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2023-08-16,12.3,256x256
+lake_taihu_2023-08-16_51RTQ_20230816_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2023-08-16,12.3,256x256
+lake_taihu_2022-08-21_50SQA_20220821_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2022-08-21,13.61,343x343
+lake_taihu_2022-08-21_50SQA_20220821_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2022-08-21,13.61,343x343
+lake_taihu_2022-08-21_50SQA_20220821_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2022-08-21,13.61,343x343
+lake_taihu_2022-08-21_50SQA_20220821_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2022-08-21,13.61,256x256
+lake_taihu_2022-08-21_50SQA_20220821_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2022-08-21,13.61,256x256
+lake_taihu_2023-08-11_50RQV_20230811_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2023-08-11,17.66,343x343
+lake_taihu_2023-08-11_50RQV_20230811_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2023-08-11,17.66,343x343
+lake_taihu_2023-08-11_50RQV_20230811_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2023-08-11,17.66,343x343
+lake_taihu_2023-08-11_50RQV_20230811_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2023-08-11,17.66,256x256
+lake_taihu_2023-08-11_50RQV_20230811_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2023-08-11,17.66,256x256
+baltic_sea_2024-08-12_34VCH_20240812_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2024-08-12,5.91,343x343
+baltic_sea_2024-08-12_34VCH_20240812_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2024-08-12,5.91,343x343
+baltic_sea_2024-08-12_34VCH_20240812_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2024-08-12,5.91,343x343
+baltic_sea_2024-08-12_34VCH_20240812_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2024-08-12,5.91,256x256
+baltic_sea_2024-08-12_34VCH_20240812_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2024-08-12,5.91,256x256
+lake_taihu_2022-08-11_51RTQ_20220811_1_rgb.jpg,true_color_rgb,Lake Taihu (China),2022-08-11,12.65,343x343
+lake_taihu_2022-08-11_51RTQ_20220811_1_heatmap.png,algae_density_heatmap,Lake Taihu (China),2022-08-11,12.65,343x343
+lake_taihu_2022-08-11_51RTQ_20220811_1_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2022-08-11,12.65,343x343
+lake_taihu_2022-08-11_51RTQ_20220811_1_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2022-08-11,12.65,256x256
+lake_taihu_2022-08-11_51RTQ_20220811_1_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2022-08-11,12.65,256x256
+lake_taihu_2022-08-21_50RQV_20220821_0_rgb.jpg,true_color_rgb,Lake Taihu (China),2022-08-21,14.22,343x343
+lake_taihu_2022-08-21_50RQV_20220821_0_heatmap.png,algae_density_heatmap,Lake Taihu (China),2022-08-21,14.22,343x343
+lake_taihu_2022-08-21_50RQV_20220821_0_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2022-08-21,14.22,343x343
+lake_taihu_2022-08-21_50RQV_20220821_0_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2022-08-21,14.22,256x256
+lake_taihu_2022-08-21_50RQV_20220821_0_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2022-08-21,14.22,256x256
+lake_taihu_2022-08-11_50RQV_20220811_1_rgb.jpg,true_color_rgb,Lake Taihu (China),2022-08-11,7.31,343x343
+lake_taihu_2022-08-11_50RQV_20220811_1_heatmap.png,algae_density_heatmap,Lake Taihu (China),2022-08-11,7.31,343x343
+lake_taihu_2022-08-11_50RQV_20220811_1_overlay.jpg,bloom_overlay_blend,Lake Taihu (China),2022-08-11,7.31,343x343
+lake_taihu_2022-08-11_50RQV_20220811_1_p001_rgb.jpg,patch_rgb,Lake Taihu (China),2022-08-11,7.31,256x256
+lake_taihu_2022-08-11_50RQV_20220811_1_p001_heatmap.png,patch_heatmap,Lake Taihu (China),2022-08-11,7.31,256x256
+baltic_sea_2023-08-14_34VCK_20230814_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2023-08-14,5.09,343x343
+baltic_sea_2023-08-14_34VCK_20230814_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2023-08-14,5.09,343x343
+baltic_sea_2023-08-14_34VCK_20230814_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2023-08-14,5.09,343x343
+baltic_sea_2023-08-14_34VCK_20230814_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2023-08-14,5.09,256x256
+baltic_sea_2023-08-14_34VCK_20230814_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2023-08-14,5.09,256x256
+baltic_sea_2023-08-13_34VEH_20230813_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2023-08-13,8.26,343x343
+baltic_sea_2023-08-13_34VEH_20230813_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2023-08-13,8.26,343x343
+baltic_sea_2023-08-13_34VEH_20230813_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2023-08-13,8.26,343x343
+baltic_sea_2023-08-13_34VEH_20230813_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2023-08-13,8.26,256x256
+baltic_sea_2023-08-13_34VEH_20230813_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2023-08-13,8.26,256x256
+baltic_sea_2023-08-11_34VCH_20230811_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2023-08-11,10.86,343x343
+baltic_sea_2023-08-11_34VCH_20230811_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2023-08-11,10.86,343x343
+baltic_sea_2023-08-11_34VCH_20230811_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2023-08-11,10.86,343x343
+baltic_sea_2023-08-11_34VCH_20230811_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2023-08-11,10.86,256x256
+baltic_sea_2023-08-11_34VCH_20230811_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2023-08-11,10.86,256x256
+baltic_sea_2023-07-31_34VCH_20230731_0_rgb.jpg,true_color_rgb,Baltic Sea (Northern Europe),2023-07-31,7.51,343x343
+baltic_sea_2023-07-31_34VCH_20230731_0_heatmap.png,algae_density_heatmap,Baltic Sea (Northern Europe),2023-07-31,7.51,343x343
+baltic_sea_2023-07-31_34VCH_20230731_0_overlay.jpg,bloom_overlay_blend,Baltic Sea (Northern Europe),2023-07-31,7.51,343x343
+baltic_sea_2023-07-31_34VCH_20230731_0_p001_rgb.jpg,patch_rgb,Baltic Sea (Northern Europe),2023-07-31,7.51,256x256
+baltic_sea_2023-07-31_34VCH_20230731_0_p001_heatmap.png,patch_heatmap,Baltic Sea (Northern Europe),2023-07-31,7.51,256x256
+lake_okeechobee_2022-07-19_17RML_20220719_0_rgb.jpg,true_color_rgb,"Lake Okeechobee (Florida, USA)",2022-07-19,13.5,343x343
+lake_okeechobee_2022-07-19_17RML_20220719_0_heatmap.png,algae_density_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-19,13.5,343x343
+lake_okeechobee_2022-07-19_17RML_20220719_0_overlay.jpg,bloom_overlay_blend,"Lake Okeechobee (Florida, USA)",2022-07-19,13.5,343x343
+lake_okeechobee_2022-07-19_17RML_20220719_0_p001_rgb.jpg,patch_rgb,"Lake Okeechobee (Florida, USA)",2022-07-19,13.5,256x256
+lake_okeechobee_2022-07-19_17RML_20220719_0_p001_heatmap.png,patch_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-19,13.5,256x256
+lake_okeechobee_2022-07-14_17RML_20220714_0_rgb.jpg,true_color_rgb,"Lake Okeechobee (Florida, USA)",2022-07-14,17.53,343x343
+lake_okeechobee_2022-07-14_17RML_20220714_0_heatmap.png,algae_density_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-14,17.53,343x343
+lake_okeechobee_2022-07-14_17RML_20220714_0_overlay.jpg,bloom_overlay_blend,"Lake Okeechobee (Florida, USA)",2022-07-14,17.53,343x343
+lake_okeechobee_2022-07-14_17RML_20220714_0_p001_rgb.jpg,patch_rgb,"Lake Okeechobee (Florida, USA)",2022-07-14,17.53,256x256
+lake_okeechobee_2022-07-14_17RML_20220714_0_p001_heatmap.png,patch_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-14,17.53,256x256
+lake_okeechobee_2022-07-29_17RML_20220729_0_rgb.jpg,true_color_rgb,"Lake Okeechobee (Florida, USA)",2022-07-29,6.34,343x343
+lake_okeechobee_2022-07-29_17RML_20220729_0_heatmap.png,algae_density_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-29,6.34,343x343
+lake_okeechobee_2022-07-29_17RML_20220729_0_overlay.jpg,bloom_overlay_blend,"Lake Okeechobee (Florida, USA)",2022-07-29,6.34,343x343
+lake_okeechobee_2022-07-29_17RML_20220729_0_p001_rgb.jpg,patch_rgb,"Lake Okeechobee (Florida, USA)",2022-07-29,6.34,256x256
+lake_okeechobee_2022-07-29_17RML_20220729_0_p001_heatmap.png,patch_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-29,6.34,256x256
+lake_okeechobee_2023-06-27_17RNL_20230627_0_rgb.jpg,true_color_rgb,"Lake Okeechobee (Florida, USA)",2023-06-27,11.75,343x343
+lake_okeechobee_2023-06-27_17RNL_20230627_0_heatmap.png,algae_density_heatmap,"Lake Okeechobee (Florida, USA)",2023-06-27,11.75,343x343
+lake_okeechobee_2023-06-27_17RNL_20230627_0_overlay.jpg,bloom_overlay_blend,"Lake Okeechobee (Florida, USA)",2023-06-27,11.75,343x343
+lake_okeechobee_2023-06-27_17RNL_20230627_0_p001_rgb.jpg,patch_rgb,"Lake Okeechobee (Florida, USA)",2023-06-27,11.75,256x256
+lake_okeechobee_2023-06-27_17RNL_20230627_0_p001_heatmap.png,patch_heatmap,"Lake Okeechobee (Florida, USA)",2023-06-27,11.75,256x256
+lake_okeechobee_2023-07-04_17RML_20230704_0_rgb.jpg,true_color_rgb,"Lake Okeechobee (Florida, USA)",2023-07-04,2.69,343x343
+lake_okeechobee_2023-07-04_17RML_20230704_0_heatmap.png,algae_density_heatmap,"Lake Okeechobee (Florida, USA)",2023-07-04,2.69,343x343
+lake_okeechobee_2023-07-04_17RML_20230704_0_overlay.jpg,bloom_overlay_blend,"Lake Okeechobee (Florida, USA)",2023-07-04,2.69,343x343
+lake_okeechobee_2023-07-04_17RML_20230704_0_p001_rgb.jpg,patch_rgb,"Lake Okeechobee (Florida, USA)",2023-07-04,2.69,256x256
+lake_okeechobee_2023-07-04_17RML_20230704_0_p001_heatmap.png,patch_heatmap,"Lake Okeechobee (Florida, USA)",2023-07-04,2.69,256x256
+lake_okeechobee_2022-07-09_17RMK_20220709_0_rgb.jpg,true_color_rgb,"Lake Okeechobee (Florida, USA)",2022-07-09,16.21,343x343
+lake_okeechobee_2022-07-09_17RMK_20220709_0_heatmap.png,algae_density_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-09,16.21,343x343
+lake_okeechobee_2022-07-09_17RMK_20220709_0_overlay.jpg,bloom_overlay_blend,"Lake Okeechobee (Florida, USA)",2022-07-09,16.21,343x343
+lake_okeechobee_2022-07-09_17RMK_20220709_0_p001_rgb.jpg,patch_rgb,"Lake Okeechobee (Florida, USA)",2022-07-09,16.21,256x256
+lake_okeechobee_2022-07-09_17RMK_20220709_0_p001_heatmap.png,patch_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-09,16.21,256x256
+lake_okeechobee_2023-06-27_17RML_20230627_0_rgb.jpg,true_color_rgb,"Lake Okeechobee (Florida, USA)",2023-06-27,3.15,343x343
+lake_okeechobee_2023-06-27_17RML_20230627_0_heatmap.png,algae_density_heatmap,"Lake Okeechobee (Florida, USA)",2023-06-27,3.15,343x343
+lake_okeechobee_2023-06-27_17RML_20230627_0_overlay.jpg,bloom_overlay_blend,"Lake Okeechobee (Florida, USA)",2023-06-27,3.15,343x343
+lake_okeechobee_2023-06-27_17RML_20230627_0_p001_rgb.jpg,patch_rgb,"Lake Okeechobee (Florida, USA)",2023-06-27,3.15,256x256
+lake_okeechobee_2023-06-27_17RML_20230627_0_p001_heatmap.png,patch_heatmap,"Lake Okeechobee (Florida, USA)",2023-06-27,3.15,256x256
+lake_okeechobee_2023-07-04_17RMK_20230704_0_rgb.jpg,true_color_rgb,"Lake Okeechobee (Florida, USA)",2023-07-04,5.83,343x343
+lake_okeechobee_2023-07-04_17RMK_20230704_0_heatmap.png,algae_density_heatmap,"Lake Okeechobee (Florida, USA)",2023-07-04,5.83,343x343
+lake_okeechobee_2023-07-04_17RMK_20230704_0_overlay.jpg,bloom_overlay_blend,"Lake Okeechobee (Florida, USA)",2023-07-04,5.83,343x343
+lake_okeechobee_2023-07-04_17RMK_20230704_0_p001_rgb.jpg,patch_rgb,"Lake Okeechobee (Florida, USA)",2023-07-04,5.83,256x256
+lake_okeechobee_2023-07-04_17RMK_20230704_0_p001_heatmap.png,patch_heatmap,"Lake Okeechobee (Florida, USA)",2023-07-04,5.83,256x256
+utah_lake_2024-09-01_12TVK_20240901_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2024-09-01,6.22,343x343
+utah_lake_2024-09-01_12TVK_20240901_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2024-09-01,6.22,343x343
+utah_lake_2024-09-01_12TVK_20240901_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2024-09-01,6.22,343x343
+utah_lake_2024-09-01_12TVK_20240901_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2024-09-01,6.22,256x256
+utah_lake_2024-09-01_12TVK_20240901_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2024-09-01,6.22,256x256
+utah_lake_2024-09-06_12TVK_20240906_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2024-09-06,0.0,343x343
+utah_lake_2024-09-06_12TVK_20240906_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2024-09-06,0.0,343x343
+utah_lake_2024-09-06_12TVK_20240906_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2024-09-06,0.0,343x343
+utah_lake_2024-09-06_12TVK_20240906_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2024-09-06,0.0,256x256
+utah_lake_2024-09-06_12TVK_20240906_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2024-09-06,0.0,256x256
+lake_okeechobee_2022-07-19_17RNL_20220719_0_rgb.jpg,true_color_rgb,"Lake Okeechobee (Florida, USA)",2022-07-19,13.7,343x343
+lake_okeechobee_2022-07-19_17RNL_20220719_0_heatmap.png,algae_density_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-19,13.7,343x343
+lake_okeechobee_2022-07-19_17RNL_20220719_0_overlay.jpg,bloom_overlay_blend,"Lake Okeechobee (Florida, USA)",2022-07-19,13.7,343x343
+lake_okeechobee_2022-07-19_17RNL_20220719_0_p001_rgb.jpg,patch_rgb,"Lake Okeechobee (Florida, USA)",2022-07-19,13.7,256x256
+lake_okeechobee_2022-07-19_17RNL_20220719_0_p001_heatmap.png,patch_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-19,13.7,256x256
+lake_okeechobee_2022-07-29_17RNL_20220729_0_rgb.jpg,true_color_rgb,"Lake Okeechobee (Florida, USA)",2022-07-29,4.68,343x343
+lake_okeechobee_2022-07-29_17RNL_20220729_0_heatmap.png,algae_density_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-29,4.68,343x343
+lake_okeechobee_2022-07-29_17RNL_20220729_0_overlay.jpg,bloom_overlay_blend,"Lake Okeechobee (Florida, USA)",2022-07-29,4.68,343x343
+lake_okeechobee_2022-07-29_17RNL_20220729_0_p001_rgb.jpg,patch_rgb,"Lake Okeechobee (Florida, USA)",2022-07-29,4.68,256x256
+lake_okeechobee_2022-07-29_17RNL_20220729_0_p001_heatmap.png,patch_heatmap,"Lake Okeechobee (Florida, USA)",2022-07-29,4.68,256x256
+utah_lake_2024-08-29_12TVK_20240829_1_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2024-08-29,0.0,343x343
+utah_lake_2024-08-29_12TVK_20240829_1_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2024-08-29,0.0,343x343
+utah_lake_2024-08-29_12TVK_20240829_1_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2024-08-29,0.0,343x343
+utah_lake_2024-08-29_12TVK_20240829_1_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2024-08-29,0.0,256x256
+utah_lake_2024-08-29_12TVK_20240829_1_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2024-08-29,0.0,256x256
+utah_lake_2024-09-13_12TVK_20240913_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2024-09-13,0.0,343x343
+utah_lake_2024-09-13_12TVK_20240913_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2024-09-13,0.0,343x343
+utah_lake_2024-09-13_12TVK_20240913_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2024-09-13,0.0,343x343
+utah_lake_2024-09-13_12TVK_20240913_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2024-09-13,0.0,256x256
+utah_lake_2024-09-13_12TVK_20240913_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2024-09-13,0.0,256x256
+utah_lake_2024-09-23_12TVK_20240923_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2024-09-23,9.63,343x343
+utah_lake_2024-09-23_12TVK_20240923_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2024-09-23,9.63,343x343
+utah_lake_2024-09-23_12TVK_20240923_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2024-09-23,9.63,343x343
+utah_lake_2024-09-23_12TVK_20240923_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2024-09-23,9.63,256x256
+utah_lake_2024-09-23_12TVK_20240923_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2024-09-23,9.63,256x256
+utah_lake_2024-09-28_12TVK_20240928_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2024-09-28,0.0,343x343
+utah_lake_2024-09-28_12TVK_20240928_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2024-09-28,0.0,343x343
+utah_lake_2024-09-28_12TVK_20240928_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2024-09-28,0.0,343x343
+utah_lake_2024-09-28_12TVK_20240928_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2024-09-28,0.0,256x256
+utah_lake_2024-09-28_12TVK_20240928_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2024-09-28,0.0,256x256
+utah_lake_2023-09-17_12TVK_20230917_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2023-09-17,12.5,343x343
+utah_lake_2023-09-17_12TVK_20230917_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2023-09-17,12.5,343x343
+utah_lake_2023-09-17_12TVK_20230917_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2023-09-17,12.5,343x343
+utah_lake_2023-09-17_12TVK_20230917_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2023-09-17,12.5,256x256
+utah_lake_2023-09-17_12TVK_20230917_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2023-09-17,12.5,256x256
+utah_lake_2023-09-09_12TVK_20230909_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2023-09-09,1.23,343x343
+utah_lake_2023-09-09_12TVK_20230909_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2023-09-09,1.23,343x343
+utah_lake_2023-09-09_12TVK_20230909_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2023-09-09,1.23,343x343
+utah_lake_2023-09-09_12TVK_20230909_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2023-09-09,1.23,256x256
+utah_lake_2023-09-09_12TVK_20230909_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2023-09-09,1.23,256x256
+utah_lake_2022-09-22_12TVK_20220922_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2022-09-22,3.48,343x343
+utah_lake_2022-09-22_12TVK_20220922_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2022-09-22,3.48,343x343
+utah_lake_2022-09-22_12TVK_20220922_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2022-09-22,3.48,343x343
+utah_lake_2022-09-22_12TVK_20220922_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2022-09-22,3.48,256x256
+utah_lake_2022-09-22_12TVK_20220922_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2022-09-22,3.48,256x256
+utah_lake_2023-09-07_12TVK_20230907_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2023-09-07,0.62,343x343
+utah_lake_2023-09-07_12TVK_20230907_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2023-09-07,0.62,343x343
+utah_lake_2023-09-07_12TVK_20230907_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2023-09-07,0.62,343x343
+utah_lake_2023-09-07_12TVK_20230907_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2023-09-07,0.62,256x256
+utah_lake_2023-09-07_12TVK_20230907_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2023-09-07,0.62,256x256
+utah_lake_2022-09-27_12TVK_20220927_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2022-09-27,4.29,343x343
+utah_lake_2022-09-27_12TVK_20220927_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2022-09-27,4.29,343x343
+utah_lake_2022-09-27_12TVK_20220927_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2022-09-27,4.29,343x343
+utah_lake_2022-09-27_12TVK_20220927_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2022-09-27,4.29,256x256
+utah_lake_2022-09-27_12TVK_20220927_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2022-09-27,4.29,256x256
+lake_winnipeg_2024-09-14_14UPC_20240914_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2024-09-14,9.53,343x343
+lake_winnipeg_2024-09-14_14UPC_20240914_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2024-09-14,9.53,343x343
+lake_winnipeg_2024-09-14_14UPC_20240914_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2024-09-14,9.53,343x343
+lake_winnipeg_2024-09-14_14UPC_20240914_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2024-09-14,9.53,256x256
+lake_winnipeg_2024-09-14_14UPC_20240914_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2024-09-14,9.53,256x256
+utah_lake_2023-09-24_12TVK_20230924_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2023-09-24,0.0,343x343
+utah_lake_2023-09-24_12TVK_20230924_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2023-09-24,0.0,343x343
+utah_lake_2023-09-24_12TVK_20230924_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2023-09-24,0.0,343x343
+utah_lake_2023-09-24_12TVK_20230924_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2023-09-24,0.0,256x256
+utah_lake_2023-09-24_12TVK_20230924_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2023-09-24,0.0,256x256
+utah_lake_2023-09-29_12TVK_20230929_1_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2023-09-29,0.04,343x343
+utah_lake_2023-09-29_12TVK_20230929_1_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2023-09-29,0.04,343x343
+utah_lake_2023-09-29_12TVK_20230929_1_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2023-09-29,0.04,343x343
+utah_lake_2023-09-29_12TVK_20230929_1_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2023-09-29,0.04,256x256
+utah_lake_2023-09-29_12TVK_20230929_1_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2023-09-29,0.04,256x256
+utah_lake_2022-09-19_12TVK_20220919_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2022-09-19,0.01,343x343
+utah_lake_2022-09-19_12TVK_20220919_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2022-09-19,0.01,343x343
+utah_lake_2022-09-19_12TVK_20220919_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2022-09-19,0.01,343x343
+utah_lake_2022-09-19_12TVK_20220919_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2022-09-19,0.01,256x256
+utah_lake_2022-09-19_12TVK_20220919_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2022-09-19,0.01,256x256
+utah_lake_2022-09-12_12TVK_20220912_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2022-09-12,0.29,343x343
+utah_lake_2022-09-12_12TVK_20220912_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2022-09-12,0.29,343x343
+utah_lake_2022-09-12_12TVK_20220912_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2022-09-12,0.29,343x343
+utah_lake_2022-09-12_12TVK_20220912_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2022-09-12,0.29,256x256
+utah_lake_2022-09-12_12TVK_20220912_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2022-09-12,0.29,256x256
+lake_winnipeg_2024-09-11_14UND_20240911_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2024-09-11,8.26,343x343
+lake_winnipeg_2024-09-11_14UND_20240911_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2024-09-11,8.26,343x343
+lake_winnipeg_2024-09-11_14UND_20240911_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2024-09-11,8.26,343x343
+lake_winnipeg_2024-09-11_14UND_20240911_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2024-09-11,8.26,256x256
+lake_winnipeg_2024-09-11_14UND_20240911_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2024-09-11,8.26,256x256
+utah_lake_2023-09-19_12TVK_20230919_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2023-09-19,12.92,343x343
+utah_lake_2023-09-19_12TVK_20230919_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2023-09-19,12.92,343x343
+utah_lake_2023-09-19_12TVK_20230919_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2023-09-19,12.92,343x343
+utah_lake_2023-09-19_12TVK_20230919_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2023-09-19,12.92,256x256
+utah_lake_2023-09-19_12TVK_20230919_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2023-09-19,12.92,256x256
+lake_winnipeg_2024-09-11_14UNC_20240911_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2024-09-11,4.99,343x343
+lake_winnipeg_2024-09-11_14UNC_20240911_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2024-09-11,4.99,343x343
+lake_winnipeg_2024-09-11_14UNC_20240911_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2024-09-11,4.99,343x343
+lake_winnipeg_2024-09-11_14UNC_20240911_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2024-09-11,4.99,256x256
+lake_winnipeg_2024-09-11_14UNC_20240911_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2024-09-11,4.99,256x256
+lake_winnipeg_2024-09-11_14UPC_20240911_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2024-09-11,2.06,343x343
+lake_winnipeg_2024-09-11_14UPC_20240911_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2024-09-11,2.06,343x343
+lake_winnipeg_2024-09-11_14UPC_20240911_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2024-09-11,2.06,343x343
+lake_winnipeg_2024-09-11_14UPC_20240911_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2024-09-11,2.06,256x256
+lake_winnipeg_2024-09-11_14UPC_20240911_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2024-09-11,2.06,256x256
+utah_lake_2022-09-09_12TVK_20220909_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2022-09-09,0.0,343x343
+utah_lake_2022-09-09_12TVK_20220909_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2022-09-09,0.0,343x343
+utah_lake_2022-09-09_12TVK_20220909_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2022-09-09,0.0,343x343
+utah_lake_2022-09-09_12TVK_20220909_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2022-09-09,0.0,256x256
+utah_lake_2022-09-09_12TVK_20220909_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2022-09-09,0.0,256x256
+utah_lake_2022-09-24_12TVK_20220924_0_rgb.jpg,true_color_rgb,"Utah Lake (Utah, USA)",2022-09-24,0.0,343x343
+utah_lake_2022-09-24_12TVK_20220924_0_heatmap.png,algae_density_heatmap,"Utah Lake (Utah, USA)",2022-09-24,0.0,343x343
+utah_lake_2022-09-24_12TVK_20220924_0_overlay.jpg,bloom_overlay_blend,"Utah Lake (Utah, USA)",2022-09-24,0.0,343x343
+utah_lake_2022-09-24_12TVK_20220924_0_p001_rgb.jpg,patch_rgb,"Utah Lake (Utah, USA)",2022-09-24,0.0,256x256
+utah_lake_2022-09-24_12TVK_20220924_0_p001_heatmap.png,patch_heatmap,"Utah Lake (Utah, USA)",2022-09-24,0.0,256x256
+lake_winnipeg_2023-09-02_14UNC_20230902_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2023-09-02,0.01,343x343
+lake_winnipeg_2023-09-02_14UNC_20230902_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2023-09-02,0.01,343x343
+lake_winnipeg_2023-09-02_14UNC_20230902_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2023-09-02,0.01,343x343
+lake_winnipeg_2023-09-02_14UNC_20230902_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2023-09-02,0.01,256x256
+lake_winnipeg_2023-09-02_14UNC_20230902_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2023-09-02,0.01,256x256
+lake_winnipeg_2023-09-12_14UND_20230912_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2023-09-12,5.0,343x343
+lake_winnipeg_2023-09-12_14UND_20230912_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2023-09-12,5.0,343x343
+lake_winnipeg_2023-09-12_14UND_20230912_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2023-09-12,5.0,343x343
+lake_winnipeg_2023-09-12_14UND_20230912_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2023-09-12,5.0,256x256
+lake_winnipeg_2023-09-12_14UND_20230912_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2023-09-12,5.0,256x256
+lake_winnipeg_2023-09-12_14UNC_20230912_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2023-09-12,0.57,343x343
+lake_winnipeg_2023-09-12_14UNC_20230912_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2023-09-12,0.57,343x343
+lake_winnipeg_2023-09-12_14UNC_20230912_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2023-09-12,0.57,343x343
+lake_winnipeg_2023-09-12_14UNC_20230912_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2023-09-12,0.57,256x256
+lake_winnipeg_2023-09-12_14UNC_20230912_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2023-09-12,0.57,256x256
+lake_winnipeg_2024-09-09_14UNC_20240909_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2024-09-09,0.0,343x343
+lake_winnipeg_2024-09-09_14UNC_20240909_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2024-09-09,0.0,343x343
+lake_winnipeg_2024-09-09_14UNC_20240909_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2024-09-09,0.0,343x343
+lake_winnipeg_2024-09-09_14UNC_20240909_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2024-09-09,0.0,256x256
+lake_winnipeg_2024-09-09_14UNC_20240909_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2024-09-09,0.0,256x256
+lake_winnipeg_2022-09-12_14UPC_20220912_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2022-09-12,0.89,343x343
+lake_winnipeg_2022-09-12_14UPC_20220912_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2022-09-12,0.89,343x343
+lake_winnipeg_2022-09-12_14UPC_20220912_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2022-09-12,0.89,343x343
+lake_winnipeg_2022-09-12_14UPC_20220912_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2022-09-12,0.89,256x256
+lake_winnipeg_2022-09-12_14UPC_20220912_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2022-09-12,0.89,256x256
+lake_winnipeg_2023-09-02_14UPC_20230902_1_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2023-09-02,0.0,343x343
+lake_winnipeg_2023-09-02_14UPC_20230902_1_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2023-09-02,0.0,343x343
+lake_winnipeg_2023-09-02_14UPC_20230902_1_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2023-09-02,0.0,343x343
+lake_winnipeg_2023-09-02_14UPC_20230902_1_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2023-09-02,0.0,256x256
+lake_winnipeg_2023-09-02_14UPC_20230902_1_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2023-09-02,0.0,256x256
+lake_winnipeg_2022-09-12_14UND_20220912_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2022-09-12,13.29,343x343
+lake_winnipeg_2022-09-12_14UND_20220912_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2022-09-12,13.29,343x343
+lake_winnipeg_2022-09-12_14UND_20220912_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2022-09-12,13.29,343x343
+lake_winnipeg_2022-09-12_14UND_20220912_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2022-09-12,13.29,256x256
+lake_winnipeg_2022-09-12_14UND_20220912_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2022-09-12,13.29,256x256
+lake_winnipeg_2022-09-12_14UNC_20220912_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2022-09-12,0.03,343x343
+lake_winnipeg_2022-09-12_14UNC_20220912_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2022-09-12,0.03,343x343
+lake_winnipeg_2022-09-12_14UNC_20220912_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2022-09-12,0.03,343x343
+lake_winnipeg_2022-09-12_14UNC_20220912_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2022-09-12,0.03,256x256
+lake_winnipeg_2022-09-12_14UNC_20220912_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2022-09-12,0.03,256x256
+lake_winnipeg_2024-09-11_14UPD_20240911_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2024-09-11,1.15,343x343
+lake_winnipeg_2024-09-11_14UPD_20240911_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2024-09-11,1.15,343x343
+lake_winnipeg_2024-09-11_14UPD_20240911_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2024-09-11,1.15,343x343
+lake_winnipeg_2024-09-11_14UPD_20240911_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2024-09-11,1.15,256x256
+lake_winnipeg_2024-09-11_14UPD_20240911_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2024-09-11,1.15,256x256
+lake_winnipeg_2022-09-15_14UNC_20220915_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2022-09-15,10.56,343x343
+lake_winnipeg_2022-09-15_14UNC_20220915_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2022-09-15,10.56,343x343
+lake_winnipeg_2022-09-15_14UNC_20220915_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2022-09-15,10.56,343x343
+lake_winnipeg_2022-09-15_14UNC_20220915_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2022-09-15,10.56,256x256
+lake_winnipeg_2022-09-15_14UNC_20220915_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2022-09-15,10.56,256x256
+lake_winnipeg_2023-09-12_14UPD_20230912_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2023-09-12,2.91,343x343
+lake_winnipeg_2023-09-12_14UPD_20230912_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2023-09-12,2.91,343x343
+lake_winnipeg_2023-09-12_14UPD_20230912_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2023-09-12,2.91,343x343
+lake_winnipeg_2023-09-12_14UPD_20230912_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2023-09-12,2.91,256x256
+lake_winnipeg_2023-09-12_14UPD_20230912_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2023-09-12,2.91,256x256
+lake_winnipeg_2022-09-15_14UPD_20220915_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2022-09-15,1.95,343x343
+lake_winnipeg_2022-09-15_14UPD_20220915_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2022-09-15,1.95,343x343
+lake_winnipeg_2022-09-15_14UPD_20220915_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2022-09-15,1.95,343x343
+lake_winnipeg_2022-09-15_14UPD_20220915_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2022-09-15,1.95,256x256
+lake_winnipeg_2022-09-15_14UPD_20220915_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2022-09-15,1.95,256x256
+clear_lake_2024-10-15_10SDJ_20241015_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2024-10-15,0.07,343x343
+clear_lake_2024-10-15_10SDJ_20241015_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2024-10-15,0.07,343x343
+clear_lake_2024-10-15_10SDJ_20241015_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2024-10-15,0.07,343x343
+clear_lake_2024-10-15_10SDJ_20241015_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2024-10-15,0.07,256x256
+clear_lake_2024-10-15_10SDJ_20241015_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2024-10-15,0.07,256x256
+lake_winnipeg_2022-09-07_14UNC_20220907_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2022-09-07,0.0,343x343
+lake_winnipeg_2022-09-07_14UNC_20220907_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2022-09-07,0.0,343x343
+lake_winnipeg_2022-09-07_14UNC_20220907_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2022-09-07,0.0,343x343
+lake_winnipeg_2022-09-07_14UNC_20220907_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2022-09-07,0.0,256x256
+lake_winnipeg_2022-09-07_14UNC_20220907_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2022-09-07,0.0,256x256
+lake_winnipeg_2023-09-12_14UPC_20230912_0_rgb.jpg,true_color_rgb,Lake Winnipeg (Canada),2023-09-12,0.94,343x343
+lake_winnipeg_2023-09-12_14UPC_20230912_0_heatmap.png,algae_density_heatmap,Lake Winnipeg (Canada),2023-09-12,0.94,343x343
+lake_winnipeg_2023-09-12_14UPC_20230912_0_overlay.jpg,bloom_overlay_blend,Lake Winnipeg (Canada),2023-09-12,0.94,343x343
+lake_winnipeg_2023-09-12_14UPC_20230912_0_p001_rgb.jpg,patch_rgb,Lake Winnipeg (Canada),2023-09-12,0.94,256x256
+lake_winnipeg_2023-09-12_14UPC_20230912_0_p001_heatmap.png,patch_heatmap,Lake Winnipeg (Canada),2023-09-12,0.94,256x256
+clear_lake_2024-10-15_10SEJ_20241015_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2024-10-15,0.05,343x343
+clear_lake_2024-10-15_10SEJ_20241015_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2024-10-15,0.05,343x343
+clear_lake_2024-10-15_10SEJ_20241015_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2024-10-15,0.05,343x343
+clear_lake_2024-10-15_10SEJ_20241015_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2024-10-15,0.05,256x256
+clear_lake_2024-10-15_10SEJ_20241015_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2024-10-15,0.05,256x256
+clear_lake_2023-10-06_10SDJ_20231006_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2023-10-06,0.0,343x343
+clear_lake_2023-10-06_10SDJ_20231006_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2023-10-06,0.0,343x343
+clear_lake_2023-10-06_10SDJ_20231006_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2023-10-06,0.0,343x343
+clear_lake_2023-10-06_10SDJ_20231006_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2023-10-06,0.0,256x256
+clear_lake_2023-10-06_10SDJ_20231006_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2023-10-06,0.0,256x256
+clear_lake_2023-10-11_10SDJ_20231011_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2023-10-11,8.09,343x343
+clear_lake_2023-10-11_10SDJ_20231011_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2023-10-11,8.09,343x343
+clear_lake_2023-10-11_10SDJ_20231011_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2023-10-11,8.09,343x343
+clear_lake_2023-10-11_10SDJ_20231011_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2023-10-11,8.09,256x256
+clear_lake_2023-10-11_10SDJ_20231011_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2023-10-11,8.09,256x256
+clear_lake_2024-10-08_10SEJ_20241008_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2024-10-08,5.13,343x343
+clear_lake_2024-10-08_10SEJ_20241008_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2024-10-08,5.13,343x343
+clear_lake_2024-10-08_10SEJ_20241008_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2024-10-08,5.13,343x343
+clear_lake_2024-10-08_10SEJ_20241008_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2024-10-08,5.13,256x256
+clear_lake_2024-10-08_10SEJ_20241008_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2024-10-08,5.13,256x256
+clear_lake_2023-10-11_10SEJ_20231011_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2023-10-11,1.68,343x343
+clear_lake_2023-10-11_10SEJ_20231011_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2023-10-11,1.68,343x343
+clear_lake_2023-10-11_10SEJ_20231011_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2023-10-11,1.68,343x343
+clear_lake_2023-10-11_10SEJ_20231011_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2023-10-11,1.68,256x256
+clear_lake_2023-10-11_10SEJ_20231011_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2023-10-11,1.68,256x256
+clear_lake_2023-10-06_10SEJ_20231006_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2023-10-06,0.0,343x343
+clear_lake_2023-10-06_10SEJ_20231006_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2023-10-06,0.0,343x343
+clear_lake_2023-10-06_10SEJ_20231006_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2023-10-06,0.0,343x343
+clear_lake_2023-10-06_10SEJ_20231006_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2023-10-06,0.0,256x256
+clear_lake_2023-10-06_10SEJ_20231006_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2023-10-06,0.0,256x256
+clear_lake_2024-10-13_10SDJ_20241013_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2024-10-13,16.69,343x343
+clear_lake_2024-10-13_10SDJ_20241013_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2024-10-13,16.69,343x343
+clear_lake_2024-10-13_10SDJ_20241013_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2024-10-13,16.69,343x343
+clear_lake_2024-10-13_10SDJ_20241013_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2024-10-13,16.69,256x256
+clear_lake_2024-10-13_10SDJ_20241013_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2024-10-13,16.69,256x256
+clear_lake_2024-10-08_10SDJ_20241008_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2024-10-08,9.93,343x343
+clear_lake_2024-10-08_10SDJ_20241008_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2024-10-08,9.93,343x343
+clear_lake_2024-10-08_10SDJ_20241008_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2024-10-08,9.93,343x343
+clear_lake_2024-10-08_10SDJ_20241008_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2024-10-08,9.93,256x256
+clear_lake_2024-10-08_10SDJ_20241008_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2024-10-08,9.93,256x256
+clear_lake_2024-10-13_10SEJ_20241013_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2024-10-13,13.81,343x343
+clear_lake_2024-10-13_10SEJ_20241013_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2024-10-13,13.81,343x343
+clear_lake_2024-10-13_10SEJ_20241013_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2024-10-13,13.81,343x343
+clear_lake_2024-10-13_10SEJ_20241013_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2024-10-13,13.81,256x256
+clear_lake_2024-10-13_10SEJ_20241013_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2024-10-13,13.81,256x256
+clear_lake_2023-10-04_10SDJ_20231004_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2023-10-04,0.0,343x343
+clear_lake_2023-10-04_10SDJ_20231004_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2023-10-04,0.0,343x343
+clear_lake_2023-10-04_10SDJ_20231004_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2023-10-04,0.0,343x343
+clear_lake_2023-10-04_10SDJ_20231004_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2023-10-04,0.0,256x256
+clear_lake_2023-10-04_10SDJ_20231004_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2023-10-04,0.0,256x256
+clear_lake_2022-10-06_10SDJ_20221006_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2022-10-06,10.53,343x343
+clear_lake_2022-10-06_10SDJ_20221006_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2022-10-06,10.53,343x343
+clear_lake_2022-10-06_10SDJ_20221006_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2022-10-06,10.53,343x343
+clear_lake_2022-10-06_10SDJ_20221006_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2022-10-06,10.53,256x256
+clear_lake_2022-10-06_10SDJ_20221006_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2022-10-06,10.53,256x256
+clear_lake_2022-10-11_10SDJ_20221011_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2022-10-11,1.8,343x343
+clear_lake_2022-10-11_10SDJ_20221011_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2022-10-11,1.8,343x343
+clear_lake_2022-10-11_10SDJ_20221011_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2022-10-11,1.8,343x343
+clear_lake_2022-10-11_10SDJ_20221011_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2022-10-11,1.8,256x256
+clear_lake_2022-10-11_10SDJ_20221011_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2022-10-11,1.8,256x256
+clear_lake_2022-10-01_10SDJ_20221001_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2022-10-01,13.28,343x343
+clear_lake_2022-10-01_10SDJ_20221001_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2022-10-01,13.28,343x343
+clear_lake_2022-10-01_10SDJ_20221001_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2022-10-01,13.28,343x343
+clear_lake_2022-10-01_10SDJ_20221001_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2022-10-01,13.28,256x256
+clear_lake_2022-10-01_10SDJ_20221001_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2022-10-01,13.28,256x256
+clear_lake_2023-10-04_10SEJ_20231004_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2023-10-04,0.0,343x343
+clear_lake_2023-10-04_10SEJ_20231004_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2023-10-04,0.0,343x343
+clear_lake_2023-10-04_10SEJ_20231004_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2023-10-04,0.0,343x343
+clear_lake_2023-10-04_10SEJ_20231004_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2023-10-04,0.0,256x256
+clear_lake_2023-10-04_10SEJ_20231004_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2023-10-04,0.0,256x256
+clear_lake_2022-10-14_10SEJ_20221014_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2022-10-14,0.0,343x343
+clear_lake_2022-10-14_10SEJ_20221014_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2022-10-14,0.0,343x343
+clear_lake_2022-10-14_10SEJ_20221014_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2022-10-14,0.0,343x343
+clear_lake_2022-10-14_10SEJ_20221014_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2022-10-14,0.0,256x256
+clear_lake_2022-10-14_10SEJ_20221014_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2022-10-14,0.0,256x256
+clear_lake_2022-10-04_10SEJ_20221004_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2022-10-04,0.0,343x343
+clear_lake_2022-10-04_10SEJ_20221004_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2022-10-04,0.0,343x343
+clear_lake_2022-10-04_10SEJ_20221004_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2022-10-04,0.0,343x343
+clear_lake_2022-10-04_10SEJ_20221004_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2022-10-04,0.0,256x256
+clear_lake_2022-10-04_10SEJ_20221004_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2022-10-04,0.0,256x256
+clear_lake_2022-10-11_10SEJ_20221011_0_rgb.jpg,true_color_rgb,"Clear Lake (California, USA)",2022-10-11,4.46,343x343
+clear_lake_2022-10-11_10SEJ_20221011_0_heatmap.png,algae_density_heatmap,"Clear Lake (California, USA)",2022-10-11,4.46,343x343
+clear_lake_2022-10-11_10SEJ_20221011_0_overlay.jpg,bloom_overlay_blend,"Clear Lake (California, USA)",2022-10-11,4.46,343x343
+clear_lake_2022-10-11_10SEJ_20221011_0_p001_rgb.jpg,patch_rgb,"Clear Lake (California, USA)",2022-10-11,4.46,256x256
+clear_lake_2022-10-11_10SEJ_20221011_0_p001_heatmap.png,patch_heatmap,"Clear Lake (California, USA)",2022-10-11,4.46,256x256
+lake_chaohu_2024-09-07_50SNA_20240907_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2024-09-07,13.63,343x343
+lake_chaohu_2024-09-07_50SNA_20240907_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2024-09-07,13.63,343x343
+lake_chaohu_2024-09-07_50SNA_20240907_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2024-09-07,13.63,343x343
+lake_chaohu_2024-09-07_50SNA_20240907_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2024-09-07,13.63,256x256
+lake_chaohu_2024-09-07_50SNA_20240907_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2024-09-07,13.63,256x256
+lake_chaohu_2024-09-07_50RNV_20240907_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2024-09-07,11.09,343x343
+lake_chaohu_2024-09-07_50RNV_20240907_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2024-09-07,11.09,343x343
+lake_chaohu_2024-09-07_50RNV_20240907_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2024-09-07,11.09,343x343
+lake_chaohu_2024-09-07_50RNV_20240907_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2024-09-07,11.09,256x256
+lake_chaohu_2024-09-07_50RNV_20240907_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2024-09-07,11.09,256x256
+lake_dianchi_2023-07-18_47RRH_20230718_0_rgb.jpg,true_color_rgb,"Lake Dianchi (Yunnan, China)",2023-07-18,4.43,343x343
+lake_dianchi_2023-07-18_47RRH_20230718_0_heatmap.png,algae_density_heatmap,"Lake Dianchi (Yunnan, China)",2023-07-18,4.43,343x343
+lake_dianchi_2023-07-18_47RRH_20230718_0_overlay.jpg,bloom_overlay_blend,"Lake Dianchi (Yunnan, China)",2023-07-18,4.43,343x343
+lake_dianchi_2023-07-18_47RRH_20230718_0_p001_rgb.jpg,patch_rgb,"Lake Dianchi (Yunnan, China)",2023-07-18,4.43,256x256
+lake_dianchi_2023-07-18_47RRH_20230718_0_p001_heatmap.png,patch_heatmap,"Lake Dianchi (Yunnan, China)",2023-07-18,4.43,256x256
+lake_dianchi_2023-09-03_48RTN_20230903_0_rgb.jpg,true_color_rgb,"Lake Dianchi (Yunnan, China)",2023-09-03,12.05,343x343
+lake_dianchi_2023-09-03_48RTN_20230903_0_heatmap.png,algae_density_heatmap,"Lake Dianchi (Yunnan, China)",2023-09-03,12.05,343x343
+lake_dianchi_2023-09-03_48RTN_20230903_0_overlay.jpg,bloom_overlay_blend,"Lake Dianchi (Yunnan, China)",2023-09-03,12.05,343x343
+lake_dianchi_2023-09-03_48RTN_20230903_0_p001_rgb.jpg,patch_rgb,"Lake Dianchi (Yunnan, China)",2023-09-03,12.05,256x256
+lake_dianchi_2023-09-03_48RTN_20230903_0_p001_heatmap.png,patch_heatmap,"Lake Dianchi (Yunnan, China)",2023-09-03,12.05,256x256
+lake_chaohu_2024-08-23_50SNA_20240823_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2024-08-23,5.33,343x343
+lake_chaohu_2024-08-23_50SNA_20240823_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2024-08-23,5.33,343x343
+lake_chaohu_2024-08-23_50SNA_20240823_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2024-08-23,5.33,343x343
+lake_chaohu_2024-08-23_50SNA_20240823_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2024-08-23,5.33,256x256
+lake_chaohu_2024-08-23_50SNA_20240823_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2024-08-23,5.33,256x256
+lake_dianchi_2023-07-18_48RTN_20230718_0_rgb.jpg,true_color_rgb,"Lake Dianchi (Yunnan, China)",2023-07-18,3.79,343x343
+lake_dianchi_2023-07-18_48RTN_20230718_0_heatmap.png,algae_density_heatmap,"Lake Dianchi (Yunnan, China)",2023-07-18,3.79,343x343
+lake_dianchi_2023-07-18_48RTN_20230718_0_overlay.jpg,bloom_overlay_blend,"Lake Dianchi (Yunnan, China)",2023-07-18,3.79,343x343
+lake_dianchi_2023-07-18_48RTN_20230718_0_p001_rgb.jpg,patch_rgb,"Lake Dianchi (Yunnan, China)",2023-07-18,3.79,256x256
+lake_dianchi_2023-07-18_48RTN_20230718_0_p001_heatmap.png,patch_heatmap,"Lake Dianchi (Yunnan, China)",2023-07-18,3.79,256x256
+lake_dianchi_2023-09-03_47RRH_20230903_0_rgb.jpg,true_color_rgb,"Lake Dianchi (Yunnan, China)",2023-09-03,12.39,343x343
+lake_dianchi_2023-09-03_47RRH_20230903_0_heatmap.png,algae_density_heatmap,"Lake Dianchi (Yunnan, China)",2023-09-03,12.39,343x343
+lake_dianchi_2023-09-03_47RRH_20230903_0_overlay.jpg,bloom_overlay_blend,"Lake Dianchi (Yunnan, China)",2023-09-03,12.39,343x343
+lake_dianchi_2023-09-03_47RRH_20230903_0_p001_rgb.jpg,patch_rgb,"Lake Dianchi (Yunnan, China)",2023-09-03,12.39,256x256
+lake_dianchi_2023-09-03_47RRH_20230903_0_p001_heatmap.png,patch_heatmap,"Lake Dianchi (Yunnan, China)",2023-09-03,12.39,256x256
+lake_chaohu_2023-09-08_50RNV_20230908_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2023-09-08,5.1,343x343
+lake_chaohu_2023-09-08_50RNV_20230908_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2023-09-08,5.1,343x343
+lake_chaohu_2023-09-08_50RNV_20230908_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2023-09-08,5.1,343x343
+lake_chaohu_2023-09-08_50RNV_20230908_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2023-09-08,5.1,256x256
+lake_chaohu_2023-09-08_50RNV_20230908_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2023-09-08,5.1,256x256
+lake_chaohu_2024-08-23_50RNV_20240823_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2024-08-23,0.39,343x343
+lake_chaohu_2024-08-23_50RNV_20240823_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2024-08-23,0.39,343x343
+lake_chaohu_2024-08-23_50RNV_20240823_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2024-08-23,0.39,343x343
+lake_chaohu_2024-08-23_50RNV_20240823_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2024-08-23,0.39,256x256
+lake_chaohu_2024-08-23_50RNV_20240823_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2024-08-23,0.39,256x256
+lake_chaohu_2023-08-04_50RNV_20230804_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2023-08-04,12.97,343x343
+lake_chaohu_2023-08-04_50RNV_20230804_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2023-08-04,12.97,343x343
+lake_chaohu_2023-08-04_50RNV_20230804_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2023-08-04,12.97,343x343
+lake_chaohu_2023-08-04_50RNV_20230804_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2023-08-04,12.97,256x256
+lake_chaohu_2023-08-04_50RNV_20230804_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2023-08-04,12.97,256x256
+lake_chaohu_2024-09-22_50SNA_20240922_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2024-09-22,2.87,343x343
+lake_chaohu_2024-09-22_50SNA_20240922_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2024-09-22,2.87,343x343
+lake_chaohu_2024-09-22_50SNA_20240922_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2024-09-22,2.87,343x343
+lake_chaohu_2024-09-22_50SNA_20240922_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2024-09-22,2.87,256x256
+lake_chaohu_2024-09-22_50SNA_20240922_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2024-09-22,2.87,256x256
+lake_chaohu_2024-09-22_50RNV_20240922_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2024-09-22,12.65,343x343
+lake_chaohu_2024-09-22_50RNV_20240922_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2024-09-22,12.65,343x343
+lake_chaohu_2024-09-22_50RNV_20240922_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2024-09-22,12.65,343x343
+lake_chaohu_2024-09-22_50RNV_20240922_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2024-09-22,12.65,256x256
+lake_chaohu_2024-09-22_50RNV_20240922_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2024-09-22,12.65,256x256
+lake_chaohu_2023-07-05_50SNA_20230705_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2023-07-05,4.71,343x343
+lake_chaohu_2023-07-05_50SNA_20230705_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2023-07-05,4.71,343x343
+lake_chaohu_2023-07-05_50SNA_20230705_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2023-07-05,4.71,343x343
+lake_chaohu_2023-07-05_50SNA_20230705_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2023-07-05,4.71,256x256
+lake_chaohu_2023-07-05_50SNA_20230705_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2023-07-05,4.71,256x256
+lake_chaohu_2023-08-04_50SNA_20230804_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2023-08-04,15.27,343x343
+lake_chaohu_2023-08-04_50SNA_20230804_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2023-08-04,15.27,343x343
+lake_chaohu_2023-08-04_50SNA_20230804_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2023-08-04,15.27,343x343
+lake_chaohu_2023-08-04_50SNA_20230804_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2023-08-04,15.27,256x256
+lake_chaohu_2023-08-04_50SNA_20230804_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2023-08-04,15.27,256x256
+lake_chaohu_2023-06-10_50RNV_20230610_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2023-06-10,0.39,343x343
+lake_chaohu_2023-06-10_50RNV_20230610_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2023-06-10,0.39,343x343
+lake_chaohu_2023-06-10_50RNV_20230610_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2023-06-10,0.39,343x343
+lake_chaohu_2023-06-10_50RNV_20230610_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2023-06-10,0.39,256x256
+lake_chaohu_2023-06-10_50RNV_20230610_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2023-06-10,0.39,256x256
+lake_chaohu_2023-06-10_50SNA_20230610_0_rgb.jpg,true_color_rgb,"Lake Chaohu (Anhui, China)",2023-06-10,0.02,343x343
+lake_chaohu_2023-06-10_50SNA_20230610_0_heatmap.png,algae_density_heatmap,"Lake Chaohu (Anhui, China)",2023-06-10,0.02,343x343
+lake_chaohu_2023-06-10_50SNA_20230610_0_overlay.jpg,bloom_overlay_blend,"Lake Chaohu (Anhui, China)",2023-06-10,0.02,343x343
+lake_chaohu_2023-06-10_50SNA_20230610_0_p001_rgb.jpg,patch_rgb,"Lake Chaohu (Anhui, China)",2023-06-10,0.02,256x256
+lake_chaohu_2023-06-10_50SNA_20230610_0_p001_heatmap.png,patch_heatmap,"Lake Chaohu (Anhui, China)",2023-06-10,0.02,256x256
+lake_maracaibo_2024-09-16_19PBL_20240916_0_rgb.jpg,true_color_rgb,Lake Maracaibo (Venezuela),2024-09-16,17.44,343x343
+lake_maracaibo_2024-09-16_19PBL_20240916_0_heatmap.png,algae_density_heatmap,Lake Maracaibo (Venezuela),2024-09-16,17.44,343x343
+lake_maracaibo_2024-09-16_19PBL_20240916_0_overlay.jpg,bloom_overlay_blend,Lake Maracaibo (Venezuela),2024-09-16,17.44,343x343
+lake_maracaibo_2024-09-16_19PBL_20240916_0_p001_rgb.jpg,patch_rgb,Lake Maracaibo (Venezuela),2024-09-16,17.44,256x256
+lake_maracaibo_2024-09-16_19PBL_20240916_0_p001_heatmap.png,patch_heatmap,Lake Maracaibo (Venezuela),2024-09-16,17.44,256x256
+lake_maracaibo_2024-09-16_19PBM_20240916_0_rgb.jpg,true_color_rgb,Lake Maracaibo (Venezuela),2024-09-16,11.55,343x343
+lake_maracaibo_2024-09-16_19PBM_20240916_0_heatmap.png,algae_density_heatmap,Lake Maracaibo (Venezuela),2024-09-16,11.55,343x343
+lake_maracaibo_2024-09-16_19PBM_20240916_0_overlay.jpg,bloom_overlay_blend,Lake Maracaibo (Venezuela),2024-09-16,11.55,343x343
+lake_maracaibo_2024-09-16_19PBM_20240916_0_p001_rgb.jpg,patch_rgb,Lake Maracaibo (Venezuela),2024-09-16,11.55,256x256
+lake_maracaibo_2024-09-16_19PBM_20240916_0_p001_heatmap.png,patch_heatmap,Lake Maracaibo (Venezuela),2024-09-16,11.55,256x256
+lake_maracaibo_2024-08-12_19PBL_20240812_0_rgb.jpg,true_color_rgb,Lake Maracaibo (Venezuela),2024-08-12,12.19,343x343
+lake_maracaibo_2024-08-12_19PBL_20240812_0_heatmap.png,algae_density_heatmap,Lake Maracaibo (Venezuela),2024-08-12,12.19,343x343
+lake_maracaibo_2024-08-12_19PBL_20240812_0_overlay.jpg,bloom_overlay_blend,Lake Maracaibo (Venezuela),2024-08-12,12.19,343x343
+lake_maracaibo_2024-08-12_19PBL_20240812_0_p001_rgb.jpg,patch_rgb,Lake Maracaibo (Venezuela),2024-08-12,12.19,256x256
+lake_maracaibo_2024-08-12_19PBL_20240812_0_p001_heatmap.png,patch_heatmap,Lake Maracaibo (Venezuela),2024-08-12,12.19,256x256
+lake_maracaibo_2024-08-12_18PZR_20240812_0_rgb.jpg,true_color_rgb,Lake Maracaibo (Venezuela),2024-08-12,10.48,343x343
+lake_maracaibo_2024-08-12_18PZR_20240812_0_heatmap.png,algae_density_heatmap,Lake Maracaibo (Venezuela),2024-08-12,10.48,343x343
+lake_maracaibo_2024-08-12_18PZR_20240812_0_overlay.jpg,bloom_overlay_blend,Lake Maracaibo (Venezuela),2024-08-12,10.48,343x343
+lake_maracaibo_2024-08-12_18PZR_20240812_0_p001_rgb.jpg,patch_rgb,Lake Maracaibo (Venezuela),2024-08-12,10.48,256x256
+lake_maracaibo_2024-08-12_18PZR_20240812_0_p001_heatmap.png,patch_heatmap,Lake Maracaibo (Venezuela),2024-08-12,10.48,256x256

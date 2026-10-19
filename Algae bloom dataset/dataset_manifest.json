@@ -1,0 +1,5428 @@
+{
+  "dataset_name": "Massive Harmful Algal Bloom (HAB) Satellite Imagery & Heatmap Dataset",
+  "satellite_sensor": "Copernicus Sentinel-2 L2A (10m Resolution)",
+  "total_images_generated": 675,
+  "image_types": {
+    "true_color_rgb": "Full scene True-Color Optical Satellite Image (RGB)",
+    "algae_density_heatmap": "Full scene Algae/Chlorophyll Density Heatmap (Turbo Colormap)",
+    "bloom_overlay_blend": "Full scene Satellite photo with glowing bloom overlay",
+    "patch_rgb": "Tiled 256x256 RGB optical image patch for machine learning",
+    "patch_heatmap": "Tiled 256x256 Algae Density Heatmap for segmentation/training"
+  },
+  "hotspots_included": [
+    "Lake Erie (USA/Canada)",
+    "Lake Taihu (China)",
+    "Baltic Sea (Northern Europe)",
+    "Lake Okeechobee (Florida, USA)",
+    "Utah Lake (Utah, USA)",
+    "Lake Winnipeg (Canada)",
+    "Clear Lake (California, USA)",
+    "Lake Dianchi (Yunnan, China)",
+    "Lake Chaohu (Anhui, China)",
+    "Lake Maracaibo (Venezuela)",
+    "Green Bay - Lake Michigan (Wisconsin, USA)",
+    "Salton Sea (California, USA)"
+  ],
+  "files": [
+    {
+      "filename": "lake_erie_2022-09-14_17TLG_20220914_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_17TLG_20220914_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_17TLG_20220914_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_17TLG_20220914_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_17TLG_20220914_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-19_17TLG_20230919_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-19",
+      "cloud_cover_pct": 12.69,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-19_17TLG_20230919_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-19",
+      "cloud_cover_pct": 12.69,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-19_17TLG_20230919_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-19",
+      "cloud_cover_pct": 12.69,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-19_17TLG_20230919_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-19",
+      "cloud_cover_pct": 12.69,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-19_17TLG_20230919_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-19",
+      "cloud_cover_pct": 12.69,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-04_17TLG_20230904_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-04",
+      "cloud_cover_pct": 3.95,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-04_17TLG_20230904_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-04",
+      "cloud_cover_pct": 3.95,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-04_17TLG_20230904_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-04",
+      "cloud_cover_pct": 3.95,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-04_17TLG_20230904_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-04",
+      "cloud_cover_pct": 3.95,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-04_17TLG_20230904_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-04",
+      "cloud_cover_pct": 3.95,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-19_17TLG_20220919_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-19",
+      "cloud_cover_pct": 4.13,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-19_17TLG_20220919_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-19",
+      "cloud_cover_pct": 4.13,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-19_17TLG_20220919_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-19",
+      "cloud_cover_pct": 4.13,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-19_17TLG_20220919_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-19",
+      "cloud_cover_pct": 4.13,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-19_17TLG_20220919_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-19",
+      "cloud_cover_pct": 4.13,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_17TLG_20230924_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_17TLG_20230924_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_17TLG_20230924_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_17TLG_20230924_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.01,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_17TLG_20230924_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.01,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-01_16TGL_20230901_1_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-01",
+      "cloud_cover_pct": 0.03,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-01_16TGL_20230901_1_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-01",
+      "cloud_cover_pct": 0.03,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-01_16TGL_20230901_1_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-01",
+      "cloud_cover_pct": 0.03,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-01_16TGL_20230901_1_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-01",
+      "cloud_cover_pct": 0.03,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-01_16TGL_20230901_1_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-01",
+      "cloud_cover_pct": 0.03,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_16TGM_20220914_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.19,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_16TGM_20220914_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.19,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_16TGM_20220914_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.19,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_16TGM_20220914_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.19,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_16TGM_20220914_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.19,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_17TKF_20240920_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 5.07,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_17TKF_20240920_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 5.07,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_17TKF_20240920_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 5.07,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_17TKF_20240920_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 5.07,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_17TKF_20240920_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 5.07,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_17TKG_20230924_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_17TKG_20230924_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_17TKG_20230924_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_17TKG_20230924_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_17TKG_20230924_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-15_17TKF_20240915_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-15",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-15_17TKF_20240915_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-15",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-15_17TKF_20240915_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-15",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-15_17TKF_20240915_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-15",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-15_17TKF_20240915_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-15",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_16TGM_20240920_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 14.28,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_16TGM_20240920_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 14.28,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_16TGM_20240920_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 14.28,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_16TGM_20240920_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 14.28,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_16TGM_20240920_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 14.28,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_17TKG_20240920_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 13.41,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_17TKG_20240920_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 13.41,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_17TKG_20240920_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 13.41,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_17TKG_20240920_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 13.41,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_17TKG_20240920_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 13.41,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_17TKG_20220914_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.19,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_17TKG_20220914_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.19,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_17TKG_20220914_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.19,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_17TKG_20220914_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.19,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-14_17TKG_20220914_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-14",
+      "cloud_cover_pct": 0.19,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_16TGL_20240920_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 2.94,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_16TGL_20240920_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 2.94,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_16TGL_20240920_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 2.94,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_16TGL_20240920_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 2.94,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-20_16TGL_20240920_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-20",
+      "cloud_cover_pct": 2.94,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-15_16TGL_20240915_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-15",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-15_16TGL_20240915_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-15",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-15_16TGL_20240915_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-15",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2024-09-15_16TGL_20240915_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-15",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2024-09-15_16TGL_20240915_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2024-09-15",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_16TGM_20230924_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_16TGM_20230924_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_16TGM_20230924_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_16TGM_20230924_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2023-09-24_16TGM_20230924_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TLG_20210929_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 1.07,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TLG_20210929_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 1.07,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TLG_20210929_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 1.07,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TLG_20210929_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 1.07,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TLG_20210929_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 1.07,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-09_17TLG_20220909_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-09",
+      "cloud_cover_pct": 4.46,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-09_17TLG_20220909_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-09",
+      "cloud_cover_pct": 4.46,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-09_17TLG_20220909_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-09",
+      "cloud_cover_pct": 4.46,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-09_17TLG_20220909_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-09",
+      "cloud_cover_pct": 4.46,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-09_17TLG_20220909_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-09",
+      "cloud_cover_pct": 4.46,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TLG_20210929_1_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TLG_20210929_1_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TLG_20210929_1_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TLG_20210929_1_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TLG_20210929_1_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2023-08-21_51RTQ_20230821_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-21",
+      "cloud_cover_pct": 7.12,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-21_51RTQ_20230821_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-21",
+      "cloud_cover_pct": 7.12,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-21_51RTQ_20230821_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-21",
+      "cloud_cover_pct": 7.12,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-21_51RTQ_20230821_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-21",
+      "cloud_cover_pct": 7.12,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2023-08-21_51RTQ_20230821_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-21",
+      "cloud_cover_pct": 7.12,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-30_51RTQ_20240830_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-30",
+      "cloud_cover_pct": 15.67,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-30_51RTQ_20240830_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-30",
+      "cloud_cover_pct": 15.67,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-30_51RTQ_20240830_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-30",
+      "cloud_cover_pct": 15.67,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-30_51RTQ_20240830_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-30",
+      "cloud_cover_pct": 15.67,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-30_51RTQ_20240830_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-30",
+      "cloud_cover_pct": 15.67,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-01_16TGL_20220901_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-01",
+      "cloud_cover_pct": 0.21,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-01_16TGL_20220901_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-01",
+      "cloud_cover_pct": 0.21,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-01_16TGL_20220901_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-01",
+      "cloud_cover_pct": 0.21,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2022-09-01_16TGL_20220901_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-01",
+      "cloud_cover_pct": 0.21,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2022-09-01_16TGL_20220901_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2022-09-01",
+      "cloud_cover_pct": 0.21,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_16TGM_20210929_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.3,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_16TGM_20210929_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.3,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_16TGM_20210929_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.3,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_16TGM_20210929_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.3,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_16TGM_20210929_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.3,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_50SQA_20240825_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 17.58,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_50SQA_20240825_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 17.58,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_50SQA_20240825_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 17.58,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_50SQA_20240825_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 17.58,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_50SQA_20240825_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 17.58,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TKG_20210929_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TKG_20210929_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TKG_20210929_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TKG_20210929_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.29,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TKG_20210929_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.29,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-05_50RQV_20240805_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-05",
+      "cloud_cover_pct": 16.87,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-05_50RQV_20240805_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-05",
+      "cloud_cover_pct": 16.87,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-05_50RQV_20240805_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-05",
+      "cloud_cover_pct": 16.87,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-05_50RQV_20240805_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-05",
+      "cloud_cover_pct": 16.87,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-05_50RQV_20240805_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-05",
+      "cloud_cover_pct": 16.87,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2023-08-16_50RQV_20230816_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-16",
+      "cloud_cover_pct": 7.66,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-16_50RQV_20230816_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-16",
+      "cloud_cover_pct": 7.66,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-16_50RQV_20230816_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-16",
+      "cloud_cover_pct": 7.66,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-16_50RQV_20230816_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-16",
+      "cloud_cover_pct": 7.66,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2023-08-16_50RQV_20230816_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-16",
+      "cloud_cover_pct": 7.66,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_50RQV_20240825_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 4.46,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_50RQV_20240825_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 4.46,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_50RQV_20240825_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 4.46,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_50RQV_20240825_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 4.46,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_50RQV_20240825_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 4.46,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_51RTQ_20240825_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 15.14,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_51RTQ_20240825_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 15.14,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_51RTQ_20240825_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 15.14,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_51RTQ_20240825_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 15.14,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-25_51RTQ_20240825_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-25",
+      "cloud_cover_pct": 15.14,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-30_50RQV_20240830_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-30",
+      "cloud_cover_pct": 9.23,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-30_50RQV_20240830_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-30",
+      "cloud_cover_pct": 9.23,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-30_50RQV_20240830_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-30",
+      "cloud_cover_pct": 9.23,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2024-08-30_50RQV_20240830_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-30",
+      "cloud_cover_pct": 9.23,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2024-08-30_50RQV_20240830_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2024-08-30",
+      "cloud_cover_pct": 9.23,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TKG_20210929_1_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.05,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TKG_20210929_1_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.05,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TKG_20210929_1_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.05,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TKG_20210929_1_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.05,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_17TKG_20210929_1_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.05,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_16TGM_20210929_1_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.06,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_16TGM_20210929_1_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.06,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_16TGM_20210929_1_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.06,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_16TGM_20210929_1_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.06,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_erie_2021-09-29_16TGM_20210929_1_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Erie (USA/Canada)",
+      "date": "2021-09-29",
+      "cloud_cover_pct": 0.06,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50RQV_20220811_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 14.87,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50RQV_20220811_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 14.87,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50RQV_20220811_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 14.87,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50RQV_20220811_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 14.87,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50RQV_20220811_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 14.87,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-13_34VCK_20240813_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-13",
+      "cloud_cover_pct": 16.36,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-13_34VCK_20240813_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-13",
+      "cloud_cover_pct": 16.36,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-13_34VCK_20240813_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-13",
+      "cloud_cover_pct": 16.36,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-13_34VCK_20240813_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-13",
+      "cloud_cover_pct": 16.36,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-13_34VCK_20240813_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-13",
+      "cloud_cover_pct": 16.36,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50SQA_20220811_1_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 12.15,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50SQA_20220811_1_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 12.15,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50SQA_20220811_1_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 12.15,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50SQA_20220811_1_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 12.15,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50SQA_20220811_1_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 12.15,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_33VXD_20240812_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_33VXD_20240812_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_33VXD_20240812_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_33VXD_20240812_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.01,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_33VXD_20240812_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.01,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2023-08-14_33VXE_20230814_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-14",
+      "cloud_cover_pct": 14.75,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-14_33VXE_20230814_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-14",
+      "cloud_cover_pct": 14.75,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-14_33VXE_20230814_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-14",
+      "cloud_cover_pct": 14.75,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-14_33VXE_20230814_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-14",
+      "cloud_cover_pct": 14.75,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2023-08-14_33VXE_20230814_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-14",
+      "cloud_cover_pct": 14.75,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VCJ_20240812_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VCJ_20240812_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VCJ_20240812_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VCJ_20240812_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.01,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VCJ_20240812_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.01,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VDJ_20240812_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.1,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VDJ_20240812_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.1,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VDJ_20240812_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.1,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VDJ_20240812_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.1,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VDJ_20240812_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 0.1,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_33VXC_20240812_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 1.32,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_33VXC_20240812_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 1.32,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_33VXC_20240812_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 1.32,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_33VXC_20240812_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 1.32,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_33VXC_20240812_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 1.32,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2023-08-16_51RTQ_20230816_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-16",
+      "cloud_cover_pct": 12.3,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-16_51RTQ_20230816_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-16",
+      "cloud_cover_pct": 12.3,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-16_51RTQ_20230816_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-16",
+      "cloud_cover_pct": 12.3,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-16_51RTQ_20230816_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-16",
+      "cloud_cover_pct": 12.3,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2023-08-16_51RTQ_20230816_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-16",
+      "cloud_cover_pct": 12.3,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-21_50SQA_20220821_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-21",
+      "cloud_cover_pct": 13.61,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-21_50SQA_20220821_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-21",
+      "cloud_cover_pct": 13.61,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-21_50SQA_20220821_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-21",
+      "cloud_cover_pct": 13.61,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-21_50SQA_20220821_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-21",
+      "cloud_cover_pct": 13.61,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-21_50SQA_20220821_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-21",
+      "cloud_cover_pct": 13.61,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2023-08-11_50RQV_20230811_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-11",
+      "cloud_cover_pct": 17.66,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-11_50RQV_20230811_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-11",
+      "cloud_cover_pct": 17.66,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-11_50RQV_20230811_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-11",
+      "cloud_cover_pct": 17.66,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2023-08-11_50RQV_20230811_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-11",
+      "cloud_cover_pct": 17.66,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2023-08-11_50RQV_20230811_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2023-08-11",
+      "cloud_cover_pct": 17.66,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VCH_20240812_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 5.91,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VCH_20240812_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 5.91,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VCH_20240812_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 5.91,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VCH_20240812_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 5.91,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2024-08-12_34VCH_20240812_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 5.91,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_51RTQ_20220811_1_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 12.65,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_51RTQ_20220811_1_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 12.65,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_51RTQ_20220811_1_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 12.65,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_51RTQ_20220811_1_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 12.65,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_51RTQ_20220811_1_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 12.65,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-21_50RQV_20220821_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-21",
+      "cloud_cover_pct": 14.22,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-21_50RQV_20220821_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-21",
+      "cloud_cover_pct": 14.22,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-21_50RQV_20220821_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-21",
+      "cloud_cover_pct": 14.22,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-21_50RQV_20220821_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-21",
+      "cloud_cover_pct": 14.22,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-21_50RQV_20220821_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-21",
+      "cloud_cover_pct": 14.22,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50RQV_20220811_1_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 7.31,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50RQV_20220811_1_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 7.31,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50RQV_20220811_1_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 7.31,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50RQV_20220811_1_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 7.31,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_taihu_2022-08-11_50RQV_20220811_1_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Taihu (China)",
+      "date": "2022-08-11",
+      "cloud_cover_pct": 7.31,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2023-08-14_34VCK_20230814_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-14",
+      "cloud_cover_pct": 5.09,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-14_34VCK_20230814_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-14",
+      "cloud_cover_pct": 5.09,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-14_34VCK_20230814_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-14",
+      "cloud_cover_pct": 5.09,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-14_34VCK_20230814_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-14",
+      "cloud_cover_pct": 5.09,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2023-08-14_34VCK_20230814_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-14",
+      "cloud_cover_pct": 5.09,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2023-08-13_34VEH_20230813_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-13",
+      "cloud_cover_pct": 8.26,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-13_34VEH_20230813_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-13",
+      "cloud_cover_pct": 8.26,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-13_34VEH_20230813_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-13",
+      "cloud_cover_pct": 8.26,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-13_34VEH_20230813_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-13",
+      "cloud_cover_pct": 8.26,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2023-08-13_34VEH_20230813_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-13",
+      "cloud_cover_pct": 8.26,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2023-08-11_34VCH_20230811_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-11",
+      "cloud_cover_pct": 10.86,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-11_34VCH_20230811_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-11",
+      "cloud_cover_pct": 10.86,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-11_34VCH_20230811_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-11",
+      "cloud_cover_pct": 10.86,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-08-11_34VCH_20230811_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-11",
+      "cloud_cover_pct": 10.86,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2023-08-11_34VCH_20230811_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-08-11",
+      "cloud_cover_pct": 10.86,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2023-07-31_34VCH_20230731_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-07-31",
+      "cloud_cover_pct": 7.51,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-07-31_34VCH_20230731_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-07-31",
+      "cloud_cover_pct": 7.51,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-07-31_34VCH_20230731_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-07-31",
+      "cloud_cover_pct": 7.51,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "baltic_sea_2023-07-31_34VCH_20230731_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-07-31",
+      "cloud_cover_pct": 7.51,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "baltic_sea_2023-07-31_34VCH_20230731_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Baltic Sea (Northern Europe)",
+      "date": "2023-07-31",
+      "cloud_cover_pct": 7.51,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-19_17RML_20220719_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-19",
+      "cloud_cover_pct": 13.5,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-19_17RML_20220719_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-19",
+      "cloud_cover_pct": 13.5,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-19_17RML_20220719_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-19",
+      "cloud_cover_pct": 13.5,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-19_17RML_20220719_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-19",
+      "cloud_cover_pct": 13.5,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-19_17RML_20220719_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-19",
+      "cloud_cover_pct": 13.5,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-14_17RML_20220714_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-14",
+      "cloud_cover_pct": 17.53,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-14_17RML_20220714_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-14",
+      "cloud_cover_pct": 17.53,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-14_17RML_20220714_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-14",
+      "cloud_cover_pct": 17.53,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-14_17RML_20220714_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-14",
+      "cloud_cover_pct": 17.53,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-14_17RML_20220714_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-14",
+      "cloud_cover_pct": 17.53,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-29_17RML_20220729_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-29",
+      "cloud_cover_pct": 6.34,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-29_17RML_20220729_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-29",
+      "cloud_cover_pct": 6.34,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-29_17RML_20220729_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-29",
+      "cloud_cover_pct": 6.34,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-29_17RML_20220729_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-29",
+      "cloud_cover_pct": 6.34,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-29_17RML_20220729_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-29",
+      "cloud_cover_pct": 6.34,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2023-06-27_17RNL_20230627_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-06-27",
+      "cloud_cover_pct": 11.75,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-06-27_17RNL_20230627_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-06-27",
+      "cloud_cover_pct": 11.75,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-06-27_17RNL_20230627_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-06-27",
+      "cloud_cover_pct": 11.75,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-06-27_17RNL_20230627_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-06-27",
+      "cloud_cover_pct": 11.75,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2023-06-27_17RNL_20230627_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-06-27",
+      "cloud_cover_pct": 11.75,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2023-07-04_17RML_20230704_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-07-04",
+      "cloud_cover_pct": 2.69,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-07-04_17RML_20230704_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-07-04",
+      "cloud_cover_pct": 2.69,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-07-04_17RML_20230704_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-07-04",
+      "cloud_cover_pct": 2.69,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-07-04_17RML_20230704_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-07-04",
+      "cloud_cover_pct": 2.69,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2023-07-04_17RML_20230704_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-07-04",
+      "cloud_cover_pct": 2.69,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-09_17RMK_20220709_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-09",
+      "cloud_cover_pct": 16.21,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-09_17RMK_20220709_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-09",
+      "cloud_cover_pct": 16.21,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-09_17RMK_20220709_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-09",
+      "cloud_cover_pct": 16.21,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-09_17RMK_20220709_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-09",
+      "cloud_cover_pct": 16.21,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-09_17RMK_20220709_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-09",
+      "cloud_cover_pct": 16.21,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2023-06-27_17RML_20230627_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-06-27",
+      "cloud_cover_pct": 3.15,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-06-27_17RML_20230627_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-06-27",
+      "cloud_cover_pct": 3.15,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-06-27_17RML_20230627_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-06-27",
+      "cloud_cover_pct": 3.15,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-06-27_17RML_20230627_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-06-27",
+      "cloud_cover_pct": 3.15,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2023-06-27_17RML_20230627_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-06-27",
+      "cloud_cover_pct": 3.15,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2023-07-04_17RMK_20230704_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-07-04",
+      "cloud_cover_pct": 5.83,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-07-04_17RMK_20230704_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-07-04",
+      "cloud_cover_pct": 5.83,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-07-04_17RMK_20230704_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-07-04",
+      "cloud_cover_pct": 5.83,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2023-07-04_17RMK_20230704_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-07-04",
+      "cloud_cover_pct": 5.83,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2023-07-04_17RMK_20230704_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2023-07-04",
+      "cloud_cover_pct": 5.83,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-09-01_12TVK_20240901_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-01",
+      "cloud_cover_pct": 6.22,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-01_12TVK_20240901_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-01",
+      "cloud_cover_pct": 6.22,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-01_12TVK_20240901_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-01",
+      "cloud_cover_pct": 6.22,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-01_12TVK_20240901_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-01",
+      "cloud_cover_pct": 6.22,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-09-01_12TVK_20240901_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-01",
+      "cloud_cover_pct": 6.22,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-09-06_12TVK_20240906_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-06_12TVK_20240906_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-06_12TVK_20240906_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-06_12TVK_20240906_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-09-06_12TVK_20240906_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-19_17RNL_20220719_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-19",
+      "cloud_cover_pct": 13.7,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-19_17RNL_20220719_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-19",
+      "cloud_cover_pct": 13.7,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-19_17RNL_20220719_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-19",
+      "cloud_cover_pct": 13.7,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-19_17RNL_20220719_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-19",
+      "cloud_cover_pct": 13.7,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-19_17RNL_20220719_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-19",
+      "cloud_cover_pct": 13.7,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-29_17RNL_20220729_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-29",
+      "cloud_cover_pct": 4.68,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-29_17RNL_20220729_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-29",
+      "cloud_cover_pct": 4.68,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-29_17RNL_20220729_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-29",
+      "cloud_cover_pct": 4.68,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-29_17RNL_20220729_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-29",
+      "cloud_cover_pct": 4.68,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_okeechobee_2022-07-29_17RNL_20220729_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Okeechobee (Florida, USA)",
+      "date": "2022-07-29",
+      "cloud_cover_pct": 4.68,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-08-29_12TVK_20240829_1_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-08-29",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-08-29_12TVK_20240829_1_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-08-29",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-08-29_12TVK_20240829_1_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-08-29",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-08-29_12TVK_20240829_1_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-08-29",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-08-29_12TVK_20240829_1_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-08-29",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-09-13_12TVK_20240913_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-13",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-13_12TVK_20240913_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-13",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-13_12TVK_20240913_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-13",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-13_12TVK_20240913_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-13",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-09-13_12TVK_20240913_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-13",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-09-23_12TVK_20240923_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-23",
+      "cloud_cover_pct": 9.63,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-23_12TVK_20240923_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-23",
+      "cloud_cover_pct": 9.63,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-23_12TVK_20240923_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-23",
+      "cloud_cover_pct": 9.63,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-23_12TVK_20240923_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-23",
+      "cloud_cover_pct": 9.63,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-09-23_12TVK_20240923_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-23",
+      "cloud_cover_pct": 9.63,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-09-28_12TVK_20240928_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-28",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-28_12TVK_20240928_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-28",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-28_12TVK_20240928_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-28",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2024-09-28_12TVK_20240928_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-28",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2024-09-28_12TVK_20240928_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2024-09-28",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-17_12TVK_20230917_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-17",
+      "cloud_cover_pct": 12.5,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-17_12TVK_20230917_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-17",
+      "cloud_cover_pct": 12.5,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-17_12TVK_20230917_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-17",
+      "cloud_cover_pct": 12.5,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-17_12TVK_20230917_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-17",
+      "cloud_cover_pct": 12.5,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-17_12TVK_20230917_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-17",
+      "cloud_cover_pct": 12.5,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-09_12TVK_20230909_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-09",
+      "cloud_cover_pct": 1.23,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-09_12TVK_20230909_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-09",
+      "cloud_cover_pct": 1.23,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-09_12TVK_20230909_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-09",
+      "cloud_cover_pct": 1.23,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-09_12TVK_20230909_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-09",
+      "cloud_cover_pct": 1.23,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-09_12TVK_20230909_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-09",
+      "cloud_cover_pct": 1.23,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-22_12TVK_20220922_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-22",
+      "cloud_cover_pct": 3.48,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-22_12TVK_20220922_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-22",
+      "cloud_cover_pct": 3.48,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-22_12TVK_20220922_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-22",
+      "cloud_cover_pct": 3.48,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-22_12TVK_20220922_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-22",
+      "cloud_cover_pct": 3.48,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-22_12TVK_20220922_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-22",
+      "cloud_cover_pct": 3.48,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-07_12TVK_20230907_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-07",
+      "cloud_cover_pct": 0.62,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-07_12TVK_20230907_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-07",
+      "cloud_cover_pct": 0.62,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-07_12TVK_20230907_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-07",
+      "cloud_cover_pct": 0.62,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-07_12TVK_20230907_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-07",
+      "cloud_cover_pct": 0.62,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-07_12TVK_20230907_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-07",
+      "cloud_cover_pct": 0.62,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-27_12TVK_20220927_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-27",
+      "cloud_cover_pct": 4.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-27_12TVK_20220927_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-27",
+      "cloud_cover_pct": 4.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-27_12TVK_20220927_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-27",
+      "cloud_cover_pct": 4.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-27_12TVK_20220927_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-27",
+      "cloud_cover_pct": 4.29,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-27_12TVK_20220927_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-27",
+      "cloud_cover_pct": 4.29,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-14_14UPC_20240914_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-14",
+      "cloud_cover_pct": 9.53,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-14_14UPC_20240914_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-14",
+      "cloud_cover_pct": 9.53,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-14_14UPC_20240914_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-14",
+      "cloud_cover_pct": 9.53,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-14_14UPC_20240914_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-14",
+      "cloud_cover_pct": 9.53,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-14_14UPC_20240914_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-14",
+      "cloud_cover_pct": 9.53,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-24_12TVK_20230924_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-24_12TVK_20230924_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-24_12TVK_20230924_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-24_12TVK_20230924_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-24_12TVK_20230924_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-29_12TVK_20230929_1_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-29",
+      "cloud_cover_pct": 0.04,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-29_12TVK_20230929_1_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-29",
+      "cloud_cover_pct": 0.04,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-29_12TVK_20230929_1_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-29",
+      "cloud_cover_pct": 0.04,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-29_12TVK_20230929_1_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-29",
+      "cloud_cover_pct": 0.04,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-29_12TVK_20230929_1_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-29",
+      "cloud_cover_pct": 0.04,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-19_12TVK_20220919_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-19",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-19_12TVK_20220919_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-19",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-19_12TVK_20220919_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-19",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-19_12TVK_20220919_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-19",
+      "cloud_cover_pct": 0.01,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-19_12TVK_20220919_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-19",
+      "cloud_cover_pct": 0.01,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-12_12TVK_20220912_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-12_12TVK_20220912_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-12_12TVK_20220912_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-12_12TVK_20220912_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.29,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-12_12TVK_20220912_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.29,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UND_20240911_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 8.26,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UND_20240911_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 8.26,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UND_20240911_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 8.26,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UND_20240911_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 8.26,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UND_20240911_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 8.26,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-19_12TVK_20230919_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-19",
+      "cloud_cover_pct": 12.92,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-19_12TVK_20230919_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-19",
+      "cloud_cover_pct": 12.92,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-19_12TVK_20230919_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-19",
+      "cloud_cover_pct": 12.92,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2023-09-19_12TVK_20230919_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-19",
+      "cloud_cover_pct": 12.92,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2023-09-19_12TVK_20230919_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2023-09-19",
+      "cloud_cover_pct": 12.92,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UNC_20240911_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 4.99,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UNC_20240911_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 4.99,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UNC_20240911_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 4.99,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UNC_20240911_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 4.99,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UNC_20240911_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 4.99,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UPC_20240911_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 2.06,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UPC_20240911_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 2.06,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UPC_20240911_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 2.06,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UPC_20240911_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 2.06,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UPC_20240911_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 2.06,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-09_12TVK_20220909_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-09",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-09_12TVK_20220909_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-09",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-09_12TVK_20220909_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-09",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-09_12TVK_20220909_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-09",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-09_12TVK_20220909_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-09",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-24_12TVK_20220924_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-24_12TVK_20220924_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-24_12TVK_20220924_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "utah_lake_2022-09-24_12TVK_20220924_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "utah_lake_2022-09-24_12TVK_20220924_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Utah Lake (Utah, USA)",
+      "date": "2022-09-24",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-02_14UNC_20230902_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-02",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-02_14UNC_20230902_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-02",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-02_14UNC_20230902_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-02",
+      "cloud_cover_pct": 0.01,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-02_14UNC_20230902_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-02",
+      "cloud_cover_pct": 0.01,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-02_14UNC_20230902_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-02",
+      "cloud_cover_pct": 0.01,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UND_20230912_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 5.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UND_20230912_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 5.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UND_20230912_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 5.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UND_20230912_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 5.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UND_20230912_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 5.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UNC_20230912_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 0.57,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UNC_20230912_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 0.57,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UNC_20230912_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 0.57,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UNC_20230912_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 0.57,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UNC_20230912_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 0.57,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-09_14UNC_20240909_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-09",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-09_14UNC_20240909_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-09",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-09_14UNC_20240909_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-09",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-09_14UNC_20240909_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-09",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-09_14UNC_20240909_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-09",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UPC_20220912_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.89,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UPC_20220912_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.89,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UPC_20220912_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.89,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UPC_20220912_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.89,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UPC_20220912_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.89,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-02_14UPC_20230902_1_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-02",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-02_14UPC_20230902_1_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-02",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-02_14UPC_20230902_1_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-02",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-02_14UPC_20230902_1_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-02",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-02_14UPC_20230902_1_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-02",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UND_20220912_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 13.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UND_20220912_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 13.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UND_20220912_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 13.29,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UND_20220912_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 13.29,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UND_20220912_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 13.29,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UNC_20220912_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.03,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UNC_20220912_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.03,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UNC_20220912_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.03,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UNC_20220912_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.03,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-12_14UNC_20220912_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-12",
+      "cloud_cover_pct": 0.03,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UPD_20240911_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 1.15,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UPD_20240911_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 1.15,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UPD_20240911_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 1.15,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UPD_20240911_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 1.15,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2024-09-11_14UPD_20240911_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2024-09-11",
+      "cloud_cover_pct": 1.15,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-15_14UNC_20220915_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-15",
+      "cloud_cover_pct": 10.56,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-15_14UNC_20220915_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-15",
+      "cloud_cover_pct": 10.56,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-15_14UNC_20220915_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-15",
+      "cloud_cover_pct": 10.56,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-15_14UNC_20220915_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-15",
+      "cloud_cover_pct": 10.56,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-15_14UNC_20220915_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-15",
+      "cloud_cover_pct": 10.56,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UPD_20230912_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 2.91,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UPD_20230912_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 2.91,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UPD_20230912_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 2.91,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UPD_20230912_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 2.91,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UPD_20230912_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 2.91,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-15_14UPD_20220915_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-15",
+      "cloud_cover_pct": 1.95,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-15_14UPD_20220915_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-15",
+      "cloud_cover_pct": 1.95,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-15_14UPD_20220915_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-15",
+      "cloud_cover_pct": 1.95,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-15_14UPD_20220915_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-15",
+      "cloud_cover_pct": 1.95,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-15_14UPD_20220915_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-15",
+      "cloud_cover_pct": 1.95,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-15_10SDJ_20241015_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-15",
+      "cloud_cover_pct": 0.07,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-15_10SDJ_20241015_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-15",
+      "cloud_cover_pct": 0.07,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-15_10SDJ_20241015_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-15",
+      "cloud_cover_pct": 0.07,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-15_10SDJ_20241015_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-15",
+      "cloud_cover_pct": 0.07,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-15_10SDJ_20241015_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-15",
+      "cloud_cover_pct": 0.07,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-07_14UNC_20220907_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-07",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-07_14UNC_20220907_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-07",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-07_14UNC_20220907_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-07",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-07_14UNC_20220907_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-07",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2022-09-07_14UNC_20220907_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2022-09-07",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UPC_20230912_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 0.94,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UPC_20230912_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 0.94,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UPC_20230912_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 0.94,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UPC_20230912_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 0.94,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_winnipeg_2023-09-12_14UPC_20230912_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Winnipeg (Canada)",
+      "date": "2023-09-12",
+      "cloud_cover_pct": 0.94,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-15_10SEJ_20241015_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-15",
+      "cloud_cover_pct": 0.05,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-15_10SEJ_20241015_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-15",
+      "cloud_cover_pct": 0.05,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-15_10SEJ_20241015_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-15",
+      "cloud_cover_pct": 0.05,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-15_10SEJ_20241015_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-15",
+      "cloud_cover_pct": 0.05,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-15_10SEJ_20241015_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-15",
+      "cloud_cover_pct": 0.05,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-06_10SDJ_20231006_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-06_10SDJ_20231006_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-06_10SDJ_20231006_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-06_10SDJ_20231006_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-06_10SDJ_20231006_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-11_10SDJ_20231011_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-11",
+      "cloud_cover_pct": 8.09,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-11_10SDJ_20231011_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-11",
+      "cloud_cover_pct": 8.09,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-11_10SDJ_20231011_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-11",
+      "cloud_cover_pct": 8.09,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-11_10SDJ_20231011_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-11",
+      "cloud_cover_pct": 8.09,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-11_10SDJ_20231011_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-11",
+      "cloud_cover_pct": 8.09,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-08_10SEJ_20241008_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-08",
+      "cloud_cover_pct": 5.13,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-08_10SEJ_20241008_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-08",
+      "cloud_cover_pct": 5.13,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-08_10SEJ_20241008_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-08",
+      "cloud_cover_pct": 5.13,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-08_10SEJ_20241008_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-08",
+      "cloud_cover_pct": 5.13,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-08_10SEJ_20241008_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-08",
+      "cloud_cover_pct": 5.13,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-11_10SEJ_20231011_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-11",
+      "cloud_cover_pct": 1.68,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-11_10SEJ_20231011_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-11",
+      "cloud_cover_pct": 1.68,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-11_10SEJ_20231011_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-11",
+      "cloud_cover_pct": 1.68,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-11_10SEJ_20231011_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-11",
+      "cloud_cover_pct": 1.68,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-11_10SEJ_20231011_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-11",
+      "cloud_cover_pct": 1.68,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-06_10SEJ_20231006_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-06_10SEJ_20231006_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-06_10SEJ_20231006_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-06_10SEJ_20231006_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-06_10SEJ_20231006_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-06",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-13_10SDJ_20241013_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-13",
+      "cloud_cover_pct": 16.69,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-13_10SDJ_20241013_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-13",
+      "cloud_cover_pct": 16.69,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-13_10SDJ_20241013_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-13",
+      "cloud_cover_pct": 16.69,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-13_10SDJ_20241013_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-13",
+      "cloud_cover_pct": 16.69,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-13_10SDJ_20241013_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-13",
+      "cloud_cover_pct": 16.69,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-08_10SDJ_20241008_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-08",
+      "cloud_cover_pct": 9.93,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-08_10SDJ_20241008_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-08",
+      "cloud_cover_pct": 9.93,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-08_10SDJ_20241008_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-08",
+      "cloud_cover_pct": 9.93,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-08_10SDJ_20241008_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-08",
+      "cloud_cover_pct": 9.93,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-08_10SDJ_20241008_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-08",
+      "cloud_cover_pct": 9.93,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-13_10SEJ_20241013_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-13",
+      "cloud_cover_pct": 13.81,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-13_10SEJ_20241013_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-13",
+      "cloud_cover_pct": 13.81,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-13_10SEJ_20241013_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-13",
+      "cloud_cover_pct": 13.81,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2024-10-13_10SEJ_20241013_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-13",
+      "cloud_cover_pct": 13.81,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2024-10-13_10SEJ_20241013_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2024-10-13",
+      "cloud_cover_pct": 13.81,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-04_10SDJ_20231004_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-04_10SDJ_20231004_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-04_10SDJ_20231004_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-04_10SDJ_20231004_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-04_10SDJ_20231004_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-06_10SDJ_20221006_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-06",
+      "cloud_cover_pct": 10.53,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-06_10SDJ_20221006_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-06",
+      "cloud_cover_pct": 10.53,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-06_10SDJ_20221006_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-06",
+      "cloud_cover_pct": 10.53,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-06_10SDJ_20221006_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-06",
+      "cloud_cover_pct": 10.53,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-06_10SDJ_20221006_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-06",
+      "cloud_cover_pct": 10.53,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-11_10SDJ_20221011_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-11",
+      "cloud_cover_pct": 1.8,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-11_10SDJ_20221011_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-11",
+      "cloud_cover_pct": 1.8,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-11_10SDJ_20221011_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-11",
+      "cloud_cover_pct": 1.8,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-11_10SDJ_20221011_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-11",
+      "cloud_cover_pct": 1.8,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-11_10SDJ_20221011_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-11",
+      "cloud_cover_pct": 1.8,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-01_10SDJ_20221001_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-01",
+      "cloud_cover_pct": 13.28,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-01_10SDJ_20221001_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-01",
+      "cloud_cover_pct": 13.28,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-01_10SDJ_20221001_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-01",
+      "cloud_cover_pct": 13.28,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-01_10SDJ_20221001_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-01",
+      "cloud_cover_pct": 13.28,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-01_10SDJ_20221001_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-01",
+      "cloud_cover_pct": 13.28,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-04_10SEJ_20231004_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-04_10SEJ_20231004_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-04_10SEJ_20231004_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2023-10-04_10SEJ_20231004_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2023-10-04_10SEJ_20231004_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2023-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-14_10SEJ_20221014_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-14",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-14_10SEJ_20221014_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-14",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-14_10SEJ_20221014_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-14",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-14_10SEJ_20221014_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-14",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-14_10SEJ_20221014_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-14",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-04_10SEJ_20221004_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-04_10SEJ_20221004_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-04_10SEJ_20221004_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-04_10SEJ_20221004_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-04_10SEJ_20221004_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-04",
+      "cloud_cover_pct": 0.0,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-11_10SEJ_20221011_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-11",
+      "cloud_cover_pct": 4.46,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-11_10SEJ_20221011_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-11",
+      "cloud_cover_pct": 4.46,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-11_10SEJ_20221011_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-11",
+      "cloud_cover_pct": 4.46,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "clear_lake_2022-10-11_10SEJ_20221011_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-11",
+      "cloud_cover_pct": 4.46,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "clear_lake_2022-10-11_10SEJ_20221011_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Clear Lake (California, USA)",
+      "date": "2022-10-11",
+      "cloud_cover_pct": 4.46,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-07_50SNA_20240907_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-07",
+      "cloud_cover_pct": 13.63,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-07_50SNA_20240907_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-07",
+      "cloud_cover_pct": 13.63,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-07_50SNA_20240907_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-07",
+      "cloud_cover_pct": 13.63,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-07_50SNA_20240907_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-07",
+      "cloud_cover_pct": 13.63,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-07_50SNA_20240907_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-07",
+      "cloud_cover_pct": 13.63,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-07_50RNV_20240907_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-07",
+      "cloud_cover_pct": 11.09,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-07_50RNV_20240907_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-07",
+      "cloud_cover_pct": 11.09,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-07_50RNV_20240907_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-07",
+      "cloud_cover_pct": 11.09,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-07_50RNV_20240907_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-07",
+      "cloud_cover_pct": 11.09,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-07_50RNV_20240907_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-07",
+      "cloud_cover_pct": 11.09,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_dianchi_2023-07-18_47RRH_20230718_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-07-18",
+      "cloud_cover_pct": 4.43,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-07-18_47RRH_20230718_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-07-18",
+      "cloud_cover_pct": 4.43,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-07-18_47RRH_20230718_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-07-18",
+      "cloud_cover_pct": 4.43,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-07-18_47RRH_20230718_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-07-18",
+      "cloud_cover_pct": 4.43,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_dianchi_2023-07-18_47RRH_20230718_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-07-18",
+      "cloud_cover_pct": 4.43,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_dianchi_2023-09-03_48RTN_20230903_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-09-03",
+      "cloud_cover_pct": 12.05,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-09-03_48RTN_20230903_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-09-03",
+      "cloud_cover_pct": 12.05,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-09-03_48RTN_20230903_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-09-03",
+      "cloud_cover_pct": 12.05,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-09-03_48RTN_20230903_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-09-03",
+      "cloud_cover_pct": 12.05,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_dianchi_2023-09-03_48RTN_20230903_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-09-03",
+      "cloud_cover_pct": 12.05,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-08-23_50SNA_20240823_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-08-23",
+      "cloud_cover_pct": 5.33,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-08-23_50SNA_20240823_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-08-23",
+      "cloud_cover_pct": 5.33,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-08-23_50SNA_20240823_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-08-23",
+      "cloud_cover_pct": 5.33,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-08-23_50SNA_20240823_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-08-23",
+      "cloud_cover_pct": 5.33,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-08-23_50SNA_20240823_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-08-23",
+      "cloud_cover_pct": 5.33,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_dianchi_2023-07-18_48RTN_20230718_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-07-18",
+      "cloud_cover_pct": 3.79,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-07-18_48RTN_20230718_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-07-18",
+      "cloud_cover_pct": 3.79,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-07-18_48RTN_20230718_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-07-18",
+      "cloud_cover_pct": 3.79,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-07-18_48RTN_20230718_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-07-18",
+      "cloud_cover_pct": 3.79,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_dianchi_2023-07-18_48RTN_20230718_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-07-18",
+      "cloud_cover_pct": 3.79,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_dianchi_2023-09-03_47RRH_20230903_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-09-03",
+      "cloud_cover_pct": 12.39,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-09-03_47RRH_20230903_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-09-03",
+      "cloud_cover_pct": 12.39,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-09-03_47RRH_20230903_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-09-03",
+      "cloud_cover_pct": 12.39,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_dianchi_2023-09-03_47RRH_20230903_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-09-03",
+      "cloud_cover_pct": 12.39,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_dianchi_2023-09-03_47RRH_20230903_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Dianchi (Yunnan, China)",
+      "date": "2023-09-03",
+      "cloud_cover_pct": 12.39,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-09-08_50RNV_20230908_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-09-08",
+      "cloud_cover_pct": 5.1,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-09-08_50RNV_20230908_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-09-08",
+      "cloud_cover_pct": 5.1,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-09-08_50RNV_20230908_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-09-08",
+      "cloud_cover_pct": 5.1,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-09-08_50RNV_20230908_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-09-08",
+      "cloud_cover_pct": 5.1,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-09-08_50RNV_20230908_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-09-08",
+      "cloud_cover_pct": 5.1,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-08-23_50RNV_20240823_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-08-23",
+      "cloud_cover_pct": 0.39,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-08-23_50RNV_20240823_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-08-23",
+      "cloud_cover_pct": 0.39,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-08-23_50RNV_20240823_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-08-23",
+      "cloud_cover_pct": 0.39,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-08-23_50RNV_20240823_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-08-23",
+      "cloud_cover_pct": 0.39,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-08-23_50RNV_20240823_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-08-23",
+      "cloud_cover_pct": 0.39,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-08-04_50RNV_20230804_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-08-04",
+      "cloud_cover_pct": 12.97,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-08-04_50RNV_20230804_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-08-04",
+      "cloud_cover_pct": 12.97,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-08-04_50RNV_20230804_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-08-04",
+      "cloud_cover_pct": 12.97,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-08-04_50RNV_20230804_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-08-04",
+      "cloud_cover_pct": 12.97,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-08-04_50RNV_20230804_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-08-04",
+      "cloud_cover_pct": 12.97,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-22_50SNA_20240922_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-22",
+      "cloud_cover_pct": 2.87,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-22_50SNA_20240922_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-22",
+      "cloud_cover_pct": 2.87,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-22_50SNA_20240922_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-22",
+      "cloud_cover_pct": 2.87,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-22_50SNA_20240922_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-22",
+      "cloud_cover_pct": 2.87,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-22_50SNA_20240922_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-22",
+      "cloud_cover_pct": 2.87,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-22_50RNV_20240922_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-22",
+      "cloud_cover_pct": 12.65,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-22_50RNV_20240922_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-22",
+      "cloud_cover_pct": 12.65,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-22_50RNV_20240922_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-22",
+      "cloud_cover_pct": 12.65,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-22_50RNV_20240922_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-22",
+      "cloud_cover_pct": 12.65,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2024-09-22_50RNV_20240922_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2024-09-22",
+      "cloud_cover_pct": 12.65,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-07-05_50SNA_20230705_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-07-05",
+      "cloud_cover_pct": 4.71,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-07-05_50SNA_20230705_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-07-05",
+      "cloud_cover_pct": 4.71,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-07-05_50SNA_20230705_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-07-05",
+      "cloud_cover_pct": 4.71,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-07-05_50SNA_20230705_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-07-05",
+      "cloud_cover_pct": 4.71,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-07-05_50SNA_20230705_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-07-05",
+      "cloud_cover_pct": 4.71,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-08-04_50SNA_20230804_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-08-04",
+      "cloud_cover_pct": 15.27,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-08-04_50SNA_20230804_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-08-04",
+      "cloud_cover_pct": 15.27,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-08-04_50SNA_20230804_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-08-04",
+      "cloud_cover_pct": 15.27,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-08-04_50SNA_20230804_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-08-04",
+      "cloud_cover_pct": 15.27,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-08-04_50SNA_20230804_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-08-04",
+      "cloud_cover_pct": 15.27,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-06-10_50RNV_20230610_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-06-10",
+      "cloud_cover_pct": 0.39,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-06-10_50RNV_20230610_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-06-10",
+      "cloud_cover_pct": 0.39,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-06-10_50RNV_20230610_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-06-10",
+      "cloud_cover_pct": 0.39,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-06-10_50RNV_20230610_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-06-10",
+      "cloud_cover_pct": 0.39,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-06-10_50RNV_20230610_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-06-10",
+      "cloud_cover_pct": 0.39,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-06-10_50SNA_20230610_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-06-10",
+      "cloud_cover_pct": 0.02,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-06-10_50SNA_20230610_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-06-10",
+      "cloud_cover_pct": 0.02,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-06-10_50SNA_20230610_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-06-10",
+      "cloud_cover_pct": 0.02,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_chaohu_2023-06-10_50SNA_20230610_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-06-10",
+      "cloud_cover_pct": 0.02,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_chaohu_2023-06-10_50SNA_20230610_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Chaohu (Anhui, China)",
+      "date": "2023-06-10",
+      "cloud_cover_pct": 0.02,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_maracaibo_2024-09-16_19PBL_20240916_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-09-16",
+      "cloud_cover_pct": 17.44,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-09-16_19PBL_20240916_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-09-16",
+      "cloud_cover_pct": 17.44,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-09-16_19PBL_20240916_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-09-16",
+      "cloud_cover_pct": 17.44,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-09-16_19PBL_20240916_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-09-16",
+      "cloud_cover_pct": 17.44,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_maracaibo_2024-09-16_19PBL_20240916_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-09-16",
+      "cloud_cover_pct": 17.44,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_maracaibo_2024-09-16_19PBM_20240916_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-09-16",
+      "cloud_cover_pct": 11.55,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-09-16_19PBM_20240916_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-09-16",
+      "cloud_cover_pct": 11.55,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-09-16_19PBM_20240916_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-09-16",
+      "cloud_cover_pct": 11.55,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-09-16_19PBM_20240916_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-09-16",
+      "cloud_cover_pct": 11.55,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_maracaibo_2024-09-16_19PBM_20240916_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-09-16",
+      "cloud_cover_pct": 11.55,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_maracaibo_2024-08-12_19PBL_20240812_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 12.19,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-08-12_19PBL_20240812_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 12.19,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-08-12_19PBL_20240812_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 12.19,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-08-12_19PBL_20240812_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 12.19,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_maracaibo_2024-08-12_19PBL_20240812_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 12.19,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_maracaibo_2024-08-12_18PZR_20240812_0_rgb.jpg",
+      "type": "true_color_rgb",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 10.48,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-08-12_18PZR_20240812_0_heatmap.png",
+      "type": "algae_density_heatmap",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 10.48,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-08-12_18PZR_20240812_0_overlay.jpg",
+      "type": "bloom_overlay_blend",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 10.48,
+      "resolution": "343x343"
+    },
+    {
+      "filename": "lake_maracaibo_2024-08-12_18PZR_20240812_0_p001_rgb.jpg",
+      "type": "patch_rgb",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 10.48,
+      "resolution": "256x256"
+    },
+    {
+      "filename": "lake_maracaibo_2024-08-12_18PZR_20240812_0_p001_heatmap.png",
+      "type": "patch_heatmap",
+      "location": "Lake Maracaibo (Venezuela)",
+      "date": "2024-08-12",
+      "cloud_cover_pct": 10.48,
+      "resolution": "256x256"
+    }
+  ]
+}

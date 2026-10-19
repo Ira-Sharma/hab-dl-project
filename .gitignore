@@ -1,0 +1,13 @@
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Bulk raw binary/CSV climate files (21+ GB, stored locally / on external storage)
+International Comprehensive Ocean-Atmosphere Data Set (ICOADS) - Climate Detection/icoads_dataset/
+International Comprehensive Ocean-Atmosphere Data Set (ICOADS) - Climate Detection/icoads_extracted/
+International Comprehensive Ocean-Atmosphere Data Set (ICOADS) - Climate Detection/icoads_csv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class

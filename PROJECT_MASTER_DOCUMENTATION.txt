@@ -1,0 +1,696 @@
+================================================================================
+PROJECT MASTER DOCUMENTATION: BLOOMWATCH
+Toward Generalizable, Severity-Aware Satellite Detection and Multimodal Modeling 
+of Harmful Algal Blooms (HABs)
+================================================================================
+Generated Date: October 2026
+Workspace: /Users/maankumawat15/DL Project Datasets
+
+--------------------------------------------------------------------------------
+TABLE OF CONTENTS
+--------------------------------------------------------------------------------
+1. PROJECT OVERVIEW & EXECUTIVE SUMMARY
+   1.1 Project Title & Core Mission
+   1.2 Problem Statement & Human-Facing Motivation
+   1.3 Real-World Impact (The Toledo 2014 Crisis & Beyond)
+   1.4 Critical Research Gaps Targeted
+
+2. DOMAIN KNOWLEDGE & TERMINOLOGY (HABs & AQUATIC ECOSYSTEMS)
+   2.1 Biology & Classification of Harmful Algal Blooms
+   2.2 Eutrophication & Limiting Nutrient Dynamics (N & P)
+   2.3 Physical & Limnological Drivers (Temperature, Stratification, Wind)
+   2.4 Toxicological Profile & Health Hazards (Cyanotoxins, Saxitoxins, etc.)
+   2.5 Ecological & Societal Consequences (Hypoxia, Dead Zones, Economic Shock)
+
+3. COMPREHENSIVE DATASET REGISTRY & PIPELINE AUDIT
+   3.1 Satellite Imagery Dataset (Sentinel-2 L2A Optical & Heatmaps)
+   3.2 Dataset Reconstruction, Curation & Blank Image Filtering Pipeline
+   3.3 Biological Ground Truth: IOC-UNESCO HAEDAT Database Mapping
+   3.4 Environmental & Climate Datasets (ICOADS Marine & Supplemental ERA5)
+   3.5 Location-by-Location Multi-Modal Inventory Table
+   3.6 NetCDF Climate Evaluation: The Ocean Carbon (pCO2) Analysis
+
+4. SYSTEMATIC RESEARCH LITERATURE REVIEW (FROM DL PROJECT PAPERS)
+   4.1 Summary Analysis of 9 Core Research Papers
+   4.2 Deep-Dive Extraction: Methodology, Datasets, Architectures & Findings
+   4.3 Cross-Paper Research Gap Synthesis
+
+5. METHODOLOGICAL NOVELTY & EXPERIMENTAL FRAMEWORK
+   5.1 Physics-Inspired Spatial Priors: Ising & Potts Energy Regularization
+   5.2 Pilot Experiment Findings (MODIS SIT-FUSE Boundary Analysis)
+   5.3 Physics- & Structure-Constrained Adversarial Perturbations (Robustness)
+   5.4 Multimodal Physical Consistency Losses (RGB, Spectral, NDCI, Climate)
+   5.5 Four-Stage Research Progression & Core Hypotheses (H1 - H4)
+
+6. PROPOSED DEEP LEARNING ARCHITECTURES & SYSTEM ROADMAP
+   6.1 Multimodal Dual-Stream Fusion Architecture (Vision + Tabular)
+   6.2 Multi-Task Output Heads (Detection, Severity Regression, Species/Toxin)
+   6.3 Geographic Generalization Benchmark & Evaluation Protocol
+   6.4 Interactive Dashboard, Early-Warning System & REST API Pipeline
+
+7. CODEBASE & ARTIFACT INVENTORY
+   7.1 Script Catalog & Functional Descriptions
+   7.2 Coordinate Bridging & Preprocessing Pipeline
+================================================================================
+
+
+================================================================================
+1. PROJECT OVERVIEW & EXECUTIVE SUMMARY
+================================================================================
+
+1.1 Project Title & Core Mission
+--------------------------------
+Title: "BloomWatch: Toward Generalizable, Severity-Aware Satellite Detection of 
+Harmful Algal Blooms"
+
+Mission: To develop a robust, multimodal deep learning framework that couples 
+high-resolution optical satellite imagery (Sentinel-2) with terrestrial and 
+marine meteorological reanalysis (ERA5 / ICOADS) and biological ground-truth 
+records (HAEDAT). BloomWatch overcomes the twin failures of current Earth-
+observation AI: (1) poor geographic generalization to unseen water bodies, and 
+(2) reduction of a nuanced, continuous ecological hazard into a brittle binary 
+("bloom vs. no-bloom") classification.
+
+1.2 Problem Statement & Human-Facing Motivation
+-----------------------------------------------
+Harmful algal blooms (HABs) contaminate municipal drinking water, decimate 
+coastal and inland fisheries, and inflict catastrophic economic disruption on 
+freshwater lakes and coastal margins globally. 
+
+Existing detection methods suffer from a severe operational dichotomy:
+- In-situ surveillance: Highly accurate (cell counts, ELISA toxin assays), but 
+  prohibitively expensive, labor-intensive, and geographically restricted to a 
+  tiny fraction of high-income municipal lakes.
+- Current Satellite AI models: Overfitted to a handful of well-instrumented 
+  "poster-child" lakes (e.g., Lake Erie or Lake Taihu). When evaluated on 
+  unseen lakes with different bathymetry, turbidity, or phytoplankton optical 
+  signatures, model performance collapses.
+
+Water safety decisions cannot wait for post-hoc lab confirmation. Most lakes and 
+reservoirs worldwide have zero continuous sensor buoys. Free, public Earth 
+observation satellites (Sentinel-2, Landsat) pass overhead every 5 to 10 days, 
+providing the only realistic global surveillance layer. 
+
+1.3 Real-World Impact (The Toledo 2014 Crisis & Beyond)
+------------------------------------------------------
+In August 2014, an intense bloom of cyanobacteria (Microcystis aeruginosa) in the 
+western basin of Lake Erie inundated the drinking water intake crib for Toledo, 
+Ohio. Intact cyanotoxins (microcystins) broke through conventional water 
+treatment filtration, forcing a sudden 3-day "Do Not Drink" ban that deprived 
+over 500,000 citizens of safe municipal water with almost zero advance warning. 
+
+Similar recurring emergencies strike:
+- Lake Taihu and Lake Chaohu (China): Threatening drinking water intakes for 
+  millions across Jiangsu and Anhui provinces.
+- Clear Lake and Salton Sea (California): Creating severe public health hazards, 
+  toxic aerosolization, and agricultural/livestock fatalities.
+- Lake Okeechobee and Florida Estuaries: Generating extensive hypoxic events, 
+  massive manatee and fish kills, and decimating tourism.
+
+1.4 Critical Research Gaps Targeted
+-----------------------------------
+1. Geographic Generalization: Models must generalize out-of-distribution (OOD) 
+   to geographically diverse, unseen lakes without catastrophic skill loss.
+2. Severity-Aware Prediction: Replacing binary flags with quantitative biomass, 
+   spatial area, and severity gradations (No -> Low -> Moderate -> Severe) 
+   aligned with public health action thresholds.
+3. Multimodal Physical Coherence: Fusing optical satellite imagery with 
+   atmospheric and oceanographic covariates (wind, temperature, pressure) while 
+   enforcing physical consistency across derived optical indices.
+4. Robustness to Artifacts: Developing physics-guided spatial regularizers (Ising/
+   Potts priors) to prevent noisy, speckled false alarms and improve adversarial 
+   robustness against atmospheric distortions.
+
+
+================================================================================
+2. DOMAIN KNOWLEDGE & TERMINOLOGY (HABs & AQUATIC ECOSYSTEMS)
+================================================================================
+
+2.1 Biology & Classification of Harmful Algal Blooms
+----------------------------------------------------
+Phytoplankton form the foundational base of aquatic food webs. Under specific 
+environmental conditions, certain species proliferate explosively into blooms. 
+HABs are classified into two broad biological categories:
+- Freshwater / Inland Cyanobacterial HABs (CyanoHABs): Dominated by blue-green 
+  prokaryotic algae such as Microcystis, Anabaena (Dolichospermum), Aphanizomenon, 
+  and Planktothrix. They thrive in warm, stagnant, nutrient-rich waters and form 
+  thick surface scums.
+- Marine / Coastal HABs ("Red Tides"): Dominated by eukaryotic dinoflagellates 
+  and diatoms such as Karenia brevis, Pseudo-nitzschia spp., Alexandrium, and 
+  Dinophysis, causing water discoloration (red, brown, golden).
+
+2.2 Eutrophication & Limiting Nutrient Dynamics (N & P)
+-------------------------------------------------------
+- Eutrophication: The nutrient enrichment of a water body leading to excessive 
+  plant and algal biomass accumulation. While natural eutrophication occurs over 
+  centuries, "cultural eutrophication" is driven rapidly by agricultural runoff 
+  (fertilizer), livestock waste, and municipal sewage effluent.
+- Limiting Nutrient Principle (Liebig's Law): In freshwater lakes, Phosphorus (P) 
+  is almost universally the primary limiting nutrient; in marine systems, 
+  Nitrogen (N) is typically limiting. When excess soluble reactive phosphorus 
+  enters a lake, cyanobacterial blooms explode. Recent research confirms Total 
+  Phosphorus (TP) concentrations exceeding 0.05 - 0.06 mg/L trigger recurrent, 
+  uncontrolled bloom episodes.
+- Nutrient Loading: The gross mass influx of N and P into a catchment area per 
+  unit time from non-point and point sources.
+
+2.3 Physical & Limnological Drivers
+-----------------------------------
+- Water Temperature: Thermal thresholding is critical; cyanobacteria growth rates 
+  peak at temperatures above 20-25 deg C, outcompeting green algae and diatoms.
+- Thermal Stratification: Summer heating creates distinct water density layers 
+  (epilimnion, thermocline, hypolimnion). Cyanobacteria equipped with gas vesicles 
+  regulate their buoyancy to float to the well-lit surface layer while bottom 
+  waters become stagnant.
+- Wind Speed & Turbulence: A wind speed threshold around 3.0 - 4.0 m/s is 
+  decisive. At wind speeds < 3.5 m/s, water column turbulence is insufficient to 
+  disrupt buoyancy, allowing thick surface scums to aggregate. At higher wind 
+  speeds, mechanical mixing disperses cells throughout the water column.
+- Turbidity & Photic Depth: Suspended sediment and decaying matter decrease light 
+  penetration (Secchi depth), yet surface-accumulating cyanobacteria shade out 
+  submerged macrophytes, creating positive feedback loops for bloom persistence.
+
+2.4 Toxicological Profile & Health Hazards
+------------------------------------------
+Many HAB species biosynthesize potent secondary metabolites known as cyanotoxins:
+- Microcystins: Cyclic heptapeptides produced by Microcystis. Potent hepatotoxins 
+  that inhibit protein phosphatases 1 and 2A, causing acute liver hemorrhage, 
+  liver failure, and chronic tumor promotion. WHO drinking water provisional 
+  guideline limit is 1.0 ug/L.
+- Anatoxins (Anatoxin-a, Anatoxin-a(s)): Neurotoxins causing irreversible 
+  neuromuscular blockage, convulsions, respiratory paralysis, and rapid mortality 
+  in dogs, cattle, and wildlife.
+- Cylindrospermopsin: Cytotoxic alkaloid targeting kidney and liver tissue, 
+  inhibiting protein synthesis.
+- Brevetoxins: Marine neurotoxins (Karenia brevis) binding to voltage-gated sodium 
+  channels, responsible for Neurotoxic Shellfish Poisoning (NSP) and toxic 
+  aerosolization causing severe respiratory irritation along beaches.
+- Saxitoxins & Domoic Acid: Responsible for Paralytic Shellfish Poisoning (PSP) 
+  and Amnesic Shellfish Poisoning (ASP) via trophic bioaccumulation.
+
+2.5 Ecological & Societal Consequences
+--------------------------------------
+- Hypoxia and Dead Zones: Following bloom senescence, vast quantities of algal 
+  biomass sink to the benthic layer. Heterotrophic bacteria decompose the organic 
+  matter, stripping dissolved oxygen (DO < 2 mg/L) from the water column, 
+  creating extensive aquatic dead zones and mass fish suffocations.
+- Biomagnification & Bioaccumulation: Toxins concentrate upward through food 
+  webs—from filter-feeding shellfish to finfish, marine mammals, and humans.
+- Economic Losses: Billions lost annually in municipal water treatment 
+  flocculation/ozonation costs, commercial fisheries bans, property devaluation, 
+  and collapse of lake tourism.
+
+
+================================================================================
+3. COMPREHENSIVE DATASET REGISTRY & PIPELINE AUDIT
+================================================================================
+
+3.1 Satellite Imagery Dataset (Sentinel-2 L2A Optical & Heatmaps)
+----------------------------------------------------------------
+The visual modality consists of high-resolution Earth-observation imagery acquired 
+by the European Space Agency (ESA) Copernicus Sentinel-2 constellation:
+- Sensors: MultiSpectral Instrument (MSI) aboard Sentinel-2A and Sentinel-2B.
+- Processing Level: Level-2A (L2A) Bottom-of-Atmosphere (BOA) surface reflectance 
+  with scene classification and atmospheric correction.
+- Tile Dimensions: Standardized crops of 343 x 343 pixels centered over 
+  ecologically critical lake coordinates.
+- Spatial Resolution: 10 meters per pixel (covering ~3.43 km x 3.43 km footprint 
+  per tile).
+- Paired Modalities:
+  * Optical True-Color RGB (.jpg): Realistic 3-channel reflectance representation.
+  * Algae Density Heatmap (.png): Pre-computed chlorophyll/cyanobacteria index 
+    derived from the Normalized Green Excess Index (NGEI) and color-mapped with 
+    the scientific perceptual 'Turbo' palette for sharp visual feature extraction.
+
+3.2 Dataset Reconstruction, Curation & Blank Image Filtering Pipeline
+---------------------------------------------------------------------
+Initial data audits revealed that early automated downloads contained over 37% 
+blank or corrupted tiles (scenes masked entirely black due to orbital coverage 
+margins, orbit edge clipping, or 100% thick cloud masking).
+
+To resolve this, a rigorous from-scratch rebuild pipeline was executed 
+(rebuild_heatmap_dataset_from_scratch.py):
+- Mathematical Quality Filters:
+  * Variance / Standard Deviation Threshold: array.std() >= 14.0 (purges flat, 
+    monochromatic, black, or grey masked tiles).
+  * Valid Pixel Coverage Threshold: np.mean(array > 10) >= 0.70 (requires >= 70% 
+    of pixels to contain authentic surface reflectance).
+- Deduplication: Cross-matched historical folder raw_images_682 with newly pulled 
+  verified_raw_images_2022_2024 to eliminate duplicate scenes and establish an 
+  unbroken 2022-2024 temporal baseline.
+- Dataset Parity:
+  * Combined Raw Images (combined_raw_images/): 2,811 unique, high-quality .jpg files.
+  * Heatmap Dataset (massive_hab_satellite_dataset/): Exactly 2,811 paired .png files.
+  * Total Imagery Assets: 5,622 synchronized files with strict 1-to-1 parity.
+
+3.3 Biological Ground Truth: IOC-UNESCO HAEDAT Database Mapping
+---------------------------------------------------------------
+To provide ground-truth biological annotations beyond satellite proxies:
+- Source: The Harmful Algal Event Database (HAEDAT), maintained under the 
+  auspices of IOC-UNESCO and ICES.
+- Mapping Pipeline (update_haedat_mapped_csv.py):
+  * Geodesic Haversine spatial matching calculates distance between satellite 
+    hotspot centroid and recorded HAEDAT events.
+  * Spatial Threshold: Constrained within a maximum 250 km radius to ensure 
+    regional ecological relevance.
+- Output Catalog: haedat_mapped_satellite_dataset.csv (and .json) containing 
+  5,622 rows (2,811 raw + 2,811 heatmaps) enriched with:
+  * Causative_Species (e.g., Microcystis aeruginosa, Nodularia spumigena, 
+    Karenia brevis)
+  * Toxins_Documented (Microcystins, Phycotoxins, etc.)
+  * Syndrome_Impact (e.g., Fish mortality, cyanobacterial toxic events)
+  * Water_Discoloration (Reported surface discoloration flags)
+  * Cloud_Cover_Pct (Sentinel-2 scene metadata)
+  * HAEDAT_Distance_km (Geodesic distance to verified historical event)
+
+3.4 Environmental & Climate Datasets (ICOADS Marine & Supplemental ERA5)
+-----------------------------------------------------------------------
+A multimodal model requires continuous physical/atmospheric covariates. Two 
+complementary climate databases are integrated:
+
+A. ICOADS (International Comprehensive Ocean-Atmosphere Data Set):
+- In-situ marine dataset compiled from operational oceanic weather buoys, 
+  drifting buoys, coastal observation platforms, and commercial voluntary ships.
+- Structure: Over 26,679 extracted monthly CSV files with 14 standard columns:
+  [year, month, latitude, longitude, variable, qc_filter, mean, std_dev, n_obs, 
+   median, sextile_1, sextile_2, sextile_4, sextile_5]
+- Coverage: Native coverage over marine and major navigable waterways (Baltic 
+  Sea, Lake Erie, Green Bay, Lake Maracaibo).
+
+B. Supplemental Terrestrial Climate Dataset (ERA5 Reanalysis):
+- Discovery: Inland freshwater lakes (Clear Lake, Utah Lake, Lake Taihu, etc.) 
+  have near-zero marine buoy coverage in ICOADS.
+- Solution (scrape_era5_climate.py): High-resolution hourly ERA5 atmospheric 
+  reanalysis was scraped via the Open-Meteo API for 2022-2024 for all 8 inland 
+  lake coordinates.
+- Output: supplemental_inland_climate_2022_2024.csv
+  * Contains 1,152 monthly aggregated records (36 months x 4 variables x 8 locations).
+  * Exact statistical replication of the ICOADS format:
+    Variables: air_temp, wind_speed, sea_level_pressure, total_cloudiness.
+    Statistics per month: mean, std_dev, median, n_obs (~720-744 hourly obs), 
+    and precise sextiles (16.7%, 33.3%, 66.7%, 83.3%).
+
+3.5 Location-by-Location Multi-Modal Inventory Table
+----------------------------------------------------
+--------------------------------------------------------------------------------------------------
+Location                         Lat / Lon       Image Pairs  Climate Source
+--------------------------------------------------------------------------------------------------
+Lake Erie (USA/Canada)          42.0N, -81.0W    1,107 pairs  Marine ICOADS Buoy Network
+Clear Lake (California, USA)    39.0N, -123.0W     344 pairs  Supplemental ERA5 (144 rows, 36 mo)
+Baltic Sea (Northern Europe)    57.0N,  20.0E      341 pairs  Marine ICOADS Buoy Network
+Salton Sea (California, USA)    33.3N, -115.8W     300 pairs  Supplemental ERA5 (144 rows, 36 mo)
+Green Bay (Wisconsin, USA)      45.0N, -87.8W      283 pairs  Marine ICOADS Buoy Network
+Utah Lake (Utah, USA)           40.2N, -111.8W     217 pairs  Supplemental ERA5 (144 rows, 36 mo)
+Lake Taihu (Jiangsu, China)     31.0N,  120.0E      91 pairs  Supplemental ERA5 (144 rows, 36 mo)
+Lake Chaohu (Anhui, China)      31.5N,  117.5E      52 pairs  Supplemental ERA5 (144 rows, 36 mo)
+Lake Dianchi (Yunnan, China)    24.8N,  102.7E      48 pairs  Supplemental ERA5 (144 rows, 36 mo)
+Lake Okeechobee (Florida, USA)  27.0N,  -81.0W      28 pairs  Supplemental ERA5 (144 rows, 36 mo)
+--------------------------------------------------------------------------------------------------
+TOTAL: 10 Primary Global Hotspots | 2,811 Distinct Pairs (5,622 Images) | 100% Climate Synchronized
+
+3.6 NetCDF Climate Evaluation: The Ocean Carbon (pCO2) Analysis
+--------------------------------------------------------------
+The NetCDF file located in 'Ocean CO2 thingy/pCO2_CSIRML6_v2019a.nc' was audited 
+using xarray:
+- Contains: Sea surface pCO2 (pCO2sea), atmospheric pCO2 (pCO2air), air-sea CO2 
+  flux (FCO2) derived from the CSIR-ML6 machine learning product.
+- Audit Conclusion: Not integrated into the core 2022-2024 pipeline due to:
+  (1) Temporal mismatch: Record terminates in December 2016 (our imagery is 2022-2024).
+  (2) Domain mismatch: Global open-ocean grid only; completely masks inland freshwater lakes.
+
+
+================================================================================
+4. SYSTEMATIC RESEARCH LITERATURE REVIEW (FROM DL PROJECT PAPERS)
+================================================================================
+
+The research repository incorporates 9 benchmark papers spanning remote sensing, 
+deep learning architectures, physics-informed neural networks (PINNs), and 
+limnological modeling:
+
+--------------------------------------------------------------------------------
+PAPER 1: HABNet: Machine Learning, Remote Sensing-Based Detection of HABs
+--------------------------------------------------------------------------------
+- Authors: Paul Hill, Anurag Kumar, Marouane Temimi, David Bull
+- Citation/Venue: IEEE Journal of Selected Topics in Applied Earth Observations (2020) | 119 citations
+- Modality & Scope: Karenia brevis blooms in Florida coastal waters (2003-2018, 1,755 events) using MODIS.
+- Key Method: Formulated spatiotemporal "datacubes" combining 12 modalities (ocean color, SST, chlorophyll-a). 
+  Passed datacubes through individual CNN backbones (NASNet Mobile, Inception, VGG), concatenated 
+  feature vectors into a 2-layer LSTM (256 units), followed by classification heads.
+- Results: 91% detection accuracy, Kappa = 0.81. Forecasted HAB presence up to 8 days in future with 86% accuracy.
+- Gaps: Focused strictly on marine Karenia brevis; requires clean datacubes (discarded scenes with >50% missing data); 
+  lacks physical spatial regularizers or inland lake transferability.
+
+--------------------------------------------------------------------------------
+PAPER 2: Physics-Guided Neural Forecasts of Nearshore HABs in the California Current System
+--------------------------------------------------------------------------------
+- Authors: Anonymous (Under double-blind review, ICLR 2026)
+- Citation/Venue: ICLR 2026
+- Modality & Scope: 4 km-resolution, 8-day satellite & oceanographic reanalysis (2003-2021) along California upwelling coast.
+- Key Method: Evaluated ConvLSTM, Temporal Fusion Transformer (TFT), and a Physics-Informed ConvLSTM (PINN). 
+  The PINN incorporates the 2D Advection-Diffusion Equation as a soft training constraint:
+    Residual = dC/dt + u*(dC/dx) + v*(dC/dy) - K_h*(d^2C/dx^2 + d^2C/dy^2) - Source_Terms
+- Results: Adding the advection-diffusion loss produced modest RMSE gains (0.002-0.004), but markedly enhanced 
+  spatial fidelity, bloom boundary morphology, and physical consistency. TFT underperformed ConvLSTM. 
+  SHAP revealed Kd490, river discharge, and SST as top drivers.
+- Gaps: Did not address high-resolution optical imagery (Sentinel-2 10m); no adversarial robustness evaluation; 
+  no multimodal consistency loss between spectral bands and derived indices.
+
+--------------------------------------------------------------------------------
+PAPER 3: Operational Forecasting of HABs in Arabian Gulf and Sea of Oman
+--------------------------------------------------------------------------------
+- Authors: Kaltham A. Ismail, Roqaya A. Ismail, Mohammed Salim
+- Citation/Venue: Int. Journal of Applied Earth Observation and Geoinformation (2026)
+- Modality & Scope: Multi-sensor satellite ocean color and reanalysis fields (2002-2024) at 8-day resolution.
+- Key Method: Random Forest classifier operating on seasonally varying chlorophyll anomalies relative to 
+  historical baseline climatology.
+- Results: Independent evaluation F1 = 0.46-0.67; forward operational F1 = 0.79-0.97. Biomass anomalies 
+  outperformed raw concentration levels.
+- Gaps: Non-deep learning architecture; no spatial morphology modeling; coarse 8-day temporal grain; no transferability to inland freshwater lakes.
+
+--------------------------------------------------------------------------------
+PAPER 4: Dual-Stream Deep Learning with Physics-Informed Attention for Multispectral Satellite Image Classification
+--------------------------------------------------------------------------------
+- Authors: N. B. G. Kibria, H. B. Kibria, M. K. Morol, T. H. Liew, D. Nandi
+- Citation/Venue: Remote Sensing Applications: Society and Environment (2026) | 1 citation
+- Modality & Scope: EuroSAT multispectral dataset (13 Sentinel-2 spectral bands).
+- Key Method: Dual-stream architecture: Stream 1 processes RGB through pretrained MobileNetV2; Stream 2 processes 
+  Red Edge, NIR, and SWIR through a lightweight custom CNN. Introduced a "Physics-Informed Band Attention" 
+  module using wavelength-aware embeddings and inter-band spectral correlation modeling.
+- Results: 98.82% accuracy with only 3.86M parameters; faster inference (64.9 ms) than CBAM. Demonstrated that 
+  non-visible bands resolve classes that RGB alone confuses.
+- Gaps: Applied only to terrestrial land-use classification (EuroSAT), not aquatic/HABs; physics attention is 
+  purely architectural weighting, not a PDE or spatial energy loss; no adversarial robustness or temporal forecasting.
+
+--------------------------------------------------------------------------------
+PAPER 5: Fusing Multi- and Hyperspectral Satellite Data for HAB Monitoring with Self-Supervised and Hierarchical Deep Learning (SIT-FUSE)
+--------------------------------------------------------------------------------
+- Authors: Nicholas J. LaHaye, Kelly M. Luis, Michelle M. Gierach
+- Citation/Venue: Advancing Earth and Space Sciences (AGU / JGR Biogeosciences, 2026) | 1 citation
+- Modality & Scope: Fusing VIIRS, MODIS, OLCI, OCI, and TROPOMI Solar-Induced Fluorescence (SIF) over Gulf of Mexico and Southern California (2018-2025).
+- Key Method: Unsupervised self-supervised representation learning coupled with hierarchical deep clustering to 
+  partition phytoplankton abundance and speciation into interpretable classes without per-sensor manual labels.
+- Results: F1 ~ 0.97 for Karenia brevis abundance bins in Gulf of Mexico; successfully resolved broad ocean water 
+  masses down to fine bloom regimes.
+- Gaps: No explicit physics constraints (PDE or spatial energy); lacks adversarial robustness; relies on sparse 
+  in-situ matchups for post-hoc label validation; weaker on low-abundance nearshore turbid waters.
+
+--------------------------------------------------------------------------------
+PAPER 6: From Physics to Foundation Models: A Review of AI-Driven Quantitative Remote Sensing Inversion
+--------------------------------------------------------------------------------
+- Authors: Z. Yu, M. Y. Idris, H. Wang, P. Wang, J. Chen, K. Wang
+- Citation/Venue: arXiv preprint (2025) | 32 citations
+- Modality & Scope: Systematic review of physical inversion (PROSPECT, SCOPE) -> data-driven deep learning -> 
+  Foundation Models (SatMAE, GFM, mmEarth).
+- Core Insights: Foundation models excel in multi-task transferability and cross-sensor representations, but suffer 
+  from "physical hallucinations," lack of physical interpretability, and poor performance in out-of-distribution 
+  aquatic biogeochemistry. Identifies cross-domain generalization, physical consistency, and uncertainty 
+  quantification as the frontier of remote sensing AI.
+- Gaps: Lacks aquatic/HAB domain focus; omits discrete spatial energy priors (Ising/Potts) and adversarial defense.
+
+--------------------------------------------------------------------------------
+PAPER 7: Deep Learning-Based Algal Bloom Identification Method from Remote Sensing Images—Chaohu Lake
+--------------------------------------------------------------------------------
+- Authors: Shengyuan Zhu, Yinglei Wu, Xiaoshuang Ma
+- Citation/Venue: MDPI Remote Sensing (2023) | 36 citations
+- Modality & Scope: High-resolution satellite monitoring of severe recurrent blooms across Lake Chaohu, China.
+- Key Method: Semantic segmentation (U-Net variants) applied to remote sensing tiles to generate pixel-level 
+  algal bloom masks rather than coarse scene-level labels.
+- Core Insights: Confirmed that pixel-level semantic segmentation is superior to whole-tile classification because 
+  water utility operators require spatial boundary delineation and exact area coverage (AAB).
+- Gaps: Lacks cross-lake generalization (trained and tested only on Chaohu); sensitive to cloud fringe noise; 
+  does not incorporate atmospheric/meteorological forcing.
+
+--------------------------------------------------------------------------------
+PAPER 8: Explainable Deep Learning Identifies Patterns and Drivers of Freshwater HABs
+--------------------------------------------------------------------------------
+- Authors: Shengyue Chen, Jinliang Huang, Jiacong Huang, Peng Wang, Changyang Sun, Zhenyu Zhang, Shijie Jiang
+- Citation/Venue: Environmental Science and Ecotechnology (2025) | 26 citations
+- Modality & Scope: 102 freshwater lake/reservoir monitoring stations across China.
+- Key Method: LSTM network predicting cyanobacterial bloom thresholds (>10,000 cells/L) evaluated against 7 baseline 
+  models (RF, SVM, GBDT, etc.). Integrated SHAP global feature attributions and Transfer Learning (freezing LSTM 
+  backbone, fine-tuning dense heads on target lakes).
+- Results: Water Temperature identified as primary driver (7% - 31.9% global importance), exhibiting a critical 
+  non-linear inflection threshold at 20.9 deg C. Combined Chl-a, turbidity, EC, and CODMn contributed 44.2%. 
+  However, Transfer Learning resulted in 22.5% negative transfer (accuracy degradation on unseen lakes).
+- Gaps: Strictly tabular/in-situ time-series modeling (no satellite vision modality); transfer learning vulnerability 
+  highlights the acute need for better generalization frameworks.
+
+--------------------------------------------------------------------------------
+PAPER 9: Classification of Inland Lake Water Quality Levels Based on Sentinel-2 Images Using CNNs & Driving Factors
+--------------------------------------------------------------------------------
+- Authors: Haobin Meng, Jing Zhang, Zhen Zheng, Yongyu Song, Yuequn Lai
+- Citation/Venue: Ecological Informatics (2024) | 27 citations
+- Modality & Scope: Lake Dianchi, Kunming, China (59 Sentinel-2 L2A images, 465 in-situ matchups, 2020-2023).
+- Key Method: AlexNet-based CNN classifying water quality into Chinese GB3838-2002 tiers (Levels A, B, C) using 
+  optimal 21 x 21 pixel spatial patches (~420m radius around water stations). Algae Area of Bloom (AAB) extracted 
+  using combined NDVI > -0.1 or FAI > 0.003 thresholds. Redundancy Analysis (RDA) and Random Forest %IncMSE ranked drivers.
+- Results: CNN achieved 83.87% accuracy and 84.03% F1. Statistically proved that Total Phosphorus (TP) was the 
+  dominant driver of AAB (peaking at TP Level VI > 0.060 mg/L), while meteorological factors (RH, wind speed, 
+  precipitation) played secondary roles. Confirmed wind speed averaging 2.37 m/s (below the 4.0 m/s turbulence 
+  threshold) enabled persistent cyanobacterial scum accumulation.
+- Gaps: Legacy AlexNet architecture; restricted to single lake; patches manually centered around static buoy coordinates.
+
+
+================================================================================
+5. METHODOLOGICAL NOVELTY & EXPERIMENTAL FRAMEWORK
+================================================================================
+
+5.1 Physics-Inspired Spatial Priors: Ising & Potts Energy Regularization
+-----------------------------------------------------------------------
+Standard segmentation losses (Binary Cross-Entropy, Focal Loss, Dice Loss) evaluate 
+pixel predictions independently or purely against target masks, ignoring the intrinsic 
+spatial morphology of fluid-borne biological matter. Algal blooms are not isolated, 
+noisy pixels; they form coherent, advection-driven spatial patches with characteristic 
+correlation lengths.
+
+To enforce this, we introduce statistical physics priors as soft regularization terms:
+
+A. The Binary Ising Spatial Loss:
+In statistical mechanics, the 2D Ising model defines energy based on spin interactions:
+    H = - J * sum_{<i,j>} (s_i * s_j) - B * sum_{i} (s_i)
+Where s_i in {-1, +1} denotes spin state (Bloom vs. Non-Bloom), and <i,j> denotes 
+nearest-neighbor pixel pairs.
+- For ferromagnetism (J > 0), neighboring pixels with identical states decrease total energy.
+- In deep learning segmentation, let p_i in [0, 1] be the model's predicted probability:
+    s_i = 2 * p_i - 1
+    L_Ising = - sum_{<i,j>} ( (2*p_i - 1) * (2*p_j - 1) )
+- Effect: Penalizes high-frequency checkerboard noise and isolated false-positive pixels, 
+  encouraging the model to output spatially coherent bloom contours without blurring boundaries.
+
+B. The Multi-Class Potts Model (Ordered Severity):
+When categorizing blooms into continuous ordinal severity tiers:
+    S = {0: No Bloom, 1: Low, 2: Moderate, 3: Severe}
+The standard Potts model treats states as discrete and non-metric (delta_{s_i, s_j}). 
+We formulate an Ordered / Generalized Potts Loss that penalizes neighboring rank distance:
+    L_Potts = sum_{<i,j>} | y_hat_i - y_hat_j |^2
+This penalizes an abrupt spatial jump from 'No Bloom' directly adjacent to 'Severe Bloom' 
+unless supported by overwhelming optical evidence.
+
+5.2 Pilot Experiment Findings (MODIS SIT-FUSE Boundary Analysis)
+--------------------------------------------------------------
+A preliminary pilot study evaluated the effect of a spatial Potts prior on 10 daily 
+Aqua MODIS reflectance bands aligned to SIT-FUSE daily grids (222 x 316 pixels):
+- Spatial Coherence Proof: In 40 empirical bloom scenes, the boundary transition 
+  frequency between neighboring pixels had a median of 0.150, compared to 0.199 
+  in randomized/shuffled controls (p < 0.001). This mathematically proved that real 
+  blooms exhibit strong non-random spatial structure.
+- Regularization Balance (The lambda Trade-off):
+  * At high regularization (lambda = 0.30), boundary F1 dropped from 0.333 to 0.287. 
+    The loss over-smoothed genuine ecological boundaries, collapsing fine filamentary blooms.
+  * At intermediate regularization (lambda = 0.03 to 0.10), test F1 showed modest 
+    stability gains, but variance across random seeds was observed.
+- Core Takeaway: Spatial priors must be adaptively weighted and coupled with 
+  feature-space consistency rather than applied as brute-force spatial smoothers.
+
+5.3 Physics- & Structure-Constrained Adversarial Perturbations (Robustness)
+--------------------------------------------------------------------------
+Deep learning models deployed on satellite imagery are notoriously brittle against 
+out-of-distribution noise, atmospheric haze, thin cirrus clouds, sun glint, and 
+sensor calibration drift. 
+
+Standard adversarial attacks (e.g., FGSM, PGD) generate high-frequency, unconstrained 
+noise perturbations that easily fool neural networks. However, unconstrained noise 
+is physically unrealistic in Earth observation.
+
+BloomWatch Innovation: Structure-Constrained Adversarial Training:
+- We formulate an adversarial generator that solves a constrained optimization problem:
+  Maximize: L_task(f(x + delta), y)
+  Subject to:
+    1. || delta ||_inf <= epsilon (magnitude bound)
+    2. E_Ising(f(x + delta)) <= Threshold (adversarial mask must maintain realistic spatial coherence)
+    3. NDCI_consistency(x + delta) approx True_NDCI(x + delta)
+- By forcing adversarial attacks to remain within the "physically plausible bloom manifold," 
+  adversarial training immunizes the model against realistic atmospheric distortions and 
+  cloud fringe artifacts without sacrificing clean-image accuracy.
+
+5.4 Multimodal Physical Consistency Losses
+------------------------------------------
+When processing multiple data modalities (RGB imagery, derived vegetation indices, 
+environmental tabular variables), the predictions must not contradict fundamental physics:
+1. Spectral-Index Consistency:
+   If the model predicts a severe bloom from optical RGB, the underlying physics-based 
+   index (NDCI = (B5 - B4) / (B5 + B4) or Normalized Green Excess) must reflect high 
+   chlorophyll reflectance. 
+   Loss term: L_index = || pred_biomass - f_optical(Index) ||^2
+2. Environmental Plausibility Loss:
+   Limnological ground truth establishes that blooms cannot proliferate under freezing 
+   temperatures (Water Temp < 5 deg C) or extreme gale winds (Wind Speed > 10 m/s). 
+   Soft penalty terms penalize high-severity bloom predictions when meteorological 
+   covariates fall into biologically prohibitive regimes.
+
+5.5 Four-Stage Research Progression & Core Hypotheses
+----------------------------------------------------
+The BloomWatch research roadmap progresses through four rigorous, verifiable hypotheses:
+- Hypothesis 1 (H1: Spatial Structure Validation):
+  "Real-world satellite HAB masks exhibit spatial autocorrelation and domain boundary 
+  statistics that are significantly distinct from random or synthetic fields."
+- Hypothesis 2 (H2: Exploitation via Spatial Priors):
+  "Integrating an Ising/Potts spatial energy regularization loss into the segmentation 
+  objective improves boundary delineation and suppresses spurious false-positive artifacts."
+- Hypothesis 3 (H3: Multimodal Coherence):
+  "Jointly training an optical vision backbone with a climate MLP under cross-modal 
+  consistency losses outperforms unimodal satellite-only baselines on out-of-distribution lakes."
+- Hypothesis 4 (H4: Physically Constrained Robustness):
+  "Adversarial training constrained by spatial energy and spectral consistency enhances 
+  model transferability and robustness against atmospheric interference on unseen lakes."
+
+
+================================================================================
+6. PROPOSED DEEP LEARNING ARCHITECTURES & SYSTEM ROADMAP
+================================================================================
+
+6.1 Multimodal Dual-Stream Fusion Architecture (Vision + Tabular)
+-----------------------------------------------------------------
+To extract maximum predictive power from visual and environmental signals:
+
+Stream A (Visual Representation):
+- Input: 343 x 343 x 3 Sentinel-2 Optical Image (and/or paired Heatmap).
+- Backbone: Pretrained Vision Transformer (ViT-Small / Swin-Transformer) or 
+  lightweight ConvNeXt / MobileNetV2 backbone.
+- Output: 256-dimensional spatial visual embedding vector (v_vis).
+
+Stream B (Climate & Atmospheric Representation):
+- Input: 28 continuous monthly climate features from ICOADS / Supplemental ERA5 
+  (4 variables x 7 statistical descriptors: mean, std_dev, median, sextiles).
+- Backbone: 3-layer Multi-Layer Perceptron (MLP) with Batch Normalization, 
+  GELU activations, and 0.2 Dropout (or TabNet encoder).
+- Output: 64-dimensional environmental embedding vector (v_env).
+
+Fusion Neck:
+- Mid-Level Cross-Attention Fusion: Visual tokens attend to atmospheric covariates, 
+  allowing wind and temperature contexts to dynamically modulate visual feature weighting.
+- Combined Latent Vector: z = LayerNorm( [v_vis || v_env] )
+
+6.2 Multi-Task Output Heads
+---------------------------
+From the unified latent embedding z, three specialized prediction heads operate:
+1. Head 1 (Binary Detection / Presence):
+   Sigmoid output predicting bloom probability (P_bloom in [0, 1]).
+2. Head 2 (Severity Regressor / Area Bins):
+   Linear/Softmax head outputting continuous severity index (0.0 to 1.0) and 
+   ordinal classification (No, Low, Moderate, Severe).
+3. Head 3 (Biological HAEDAT Classifier):
+   Multi-label classification head predicting high-risk Causative Species 
+   (e.g., Microcystis vs. Dinophysis) and Toxin Probability where HAEDAT metadata permits.
+
+6.3 Geographic Generalization Benchmark & Evaluation Protocol
+------------------------------------------------------------
+To establish a definitive benchmark for the research community, evaluation is 
+conducted using strict Leave-One-Lake-Out Cross-Validation (LOLO-CV):
+- Train on 9 hotspots (e.g., Lake Erie, Baltic Sea, Taihu, Salton Sea, etc.); 
+  evaluate zero-shot inference on the 10th completely unseen lake (e.g., Clear Lake).
+- Metrics Evaluated:
+  * Spatial Boundary F1-Score (Dice Coefficient)
+  * Severity Mean Absolute Error (MAE)
+  * Out-of-Distribution Generalization Drop (Delta F1 = F1_in_dist - F1_out_dist)
+  * False Positive Rate under thin cloud cover / sunglint conditions.
+
+6.4 Interactive Dashboard, Early-Warning System & REST API Pipeline
+-------------------------------------------------------------------
+To translate research into a production-ready operational artifact:
+- Interactive Dashboard (Mini-CyFi / BloomWatch UI):
+  * Web interface allowing users to select any global lake, scrub across 2022-2024 
+    timeline, and inspect aligned true-color imagery alongside predicted bloom heatmaps.
+  * Direct tile upload tool: Users upload a raw Sentinel-2 GeoTIFF/JPG and receive 
+    instantaneous severity grading, bloom coverage percentage, and confidence metrics.
+- Automated Early-Warning Notification Worker:
+  * Scheduled cron job polling Copernicus Hub API for newly available Sentinel-2 
+    passes over municipal intake zones. Automatically flags blooms crossing Level-B/C 
+    thresholds and sends alerts.
+- REST API (FastAPI):
+  * High-throughput endpoints (/predict_tile, /lake_timeseries, /risk_assessment) 
+    returning clean JSON payloads for integration into municipal water utility scada systems.
+- Explainability Layer (Grad-CAM & SHAP):
+  * Produces visual heatmaps highlighting exact pixel clusters driving bloom classification.
+  * Displays bar charts of climate driver attributions (e.g., "78% risk driven by 
+    water temp > 22 deg C and wind speed < 2.5 m/s").
+
+
+================================================================================
+7. CODEBASE & ARTIFACT INVENTORY
+================================================================================
+
+7.1 Script Catalog & Functional Descriptions
+--------------------------------------------
+All pipeline workflows, curation algorithms, and evaluation scripts are preserved 
+in the workspace scratch environment (/Users/maankumawat15/.gemini/antigravity-ide/scratch/hab_dataset/):
+
+1. download_verified_satellite_dataset.py:
+   Automates STAC API queries against the Microsoft Planetary Computer / Sentinel Hub 
+   catalogs to pull cloud-screened Level-2A surface reflectance tiles for target GPS coordinates.
+
+2. rebuild_heatmap_dataset_from_scratch.py:
+   Core data cleaning engine. Enforces standard deviation (>= 14.0) and non-zero coverage 
+   (>= 70%) filters, eliminates 37% blank/corrupted images, and reconstitutes the 2,811 
+   pristine raw images paired with generated Turbo colormapped heatmaps.
+
+3. generate_heatmaps_and_consolidate.py:
+   Computes the Normalized Green Excess / Chlorophyll Index across raw optical bands 
+   and renders standardized 343 x 343 scientific color-mapped PNG heatmaps.
+
+4. update_haedat_mapped_csv.py:
+   Spatial indexing script. Implements vectorized Haversine geodesics to cross-reference 
+   every satellite acquisition against the UNESCO HAEDAT historical database within a 
+   250 km threshold, outputting haedat_mapped_satellite_dataset.csv and .json (5,622 records).
+
+5. scrape_era5_climate.py:
+   Terrestrial atmospheric scraper. Interfaces with Open-Meteo ERA5 Reanalysis API to 
+   pull hourly air_temp, wind_speed, sea_level_pressure, and cloud_cover for all inland 
+   freshwater lake coordinates across 2022-2024, calculating monthly means, std_devs, 
+   medians, and sextiles to match ICOADS structure (1,152 rows).
+
+6. explore_dataset.py & map_dataset_to_haedat.py:
+   Diagnostic exploratory data analysis scripts for auditing geographic coordinate bounding 
+   boxes, class balance, and sensor metadata distributions.
+
+7.2 Coordinate Bridging & Preprocessing Pipeline
+------------------------------------------------
+To join visual imagery with tabular climate data during training, the following master 
+coordinate lookup bridge is codified:
+
+LOCATION_COORDINATES_MAP = {
+    'Lake Erie (USA/Canada)':          (42.0,  -81.0),   # Source: ICOADS Marine
+    'Clear Lake (California, USA)':    (39.0, -123.0),   # Source: Supplemental ERA5
+    'Baltic Sea (Northern Europe)':    (57.0,   20.0),   # Source: ICOADS Marine
+    'Salton Sea (California, USA)':    (33.3, -115.8),   # Source: Supplemental ERA5
+    'Green Bay (Wisconsin, USA)':      (45.0,  -87.8),   # Source: ICOADS Marine
+    'Utah Lake (Utah, USA)':           (40.2, -111.8),   # Source: Supplemental ERA5
+    'Lake Taihu (Jiangsu, China)':     (31.0,  120.0),   # Source: Supplemental ERA5
+    'Lake Chaohu (Anhui, China)':      (31.5,  117.5),   # Source: Supplemental ERA5
+    'Lake Dianchi (Yunnan, China)':    (24.8,  102.7),   # Source: Supplemental ERA5
+    'Lake Okeechobee (Florida, USA)':  (27.0,  -81.0),   # Source: Supplemental ERA5
+    'Lake Winnipeg (Manitoba, Canada)':(52.5,  -97.5),   # Source: Supplemental ERA5
+    'Lake Maracaibo (Venezuela)':      (10.0,  -71.5)    # Source: ICOADS Marine
+}
+
+Multimodal Batch Assembly Workflow:
+1. Sample visual tile -> Extract lake string identifier and acquisition timestamp (YYYY-MM).
+2. Query LOCATION_COORDINATES_MAP for latitude and longitude.
+3. Fetch matching row from ICOADS or supplemental_inland_climate_2022_2024.csv 
+   matching (year, month, lat, lon).
+4. Construct tensor pair: X_img in R^(3 x 343 x 343), X_env in R^(28).
+5. Pass through dual-stream model to compute loss with Ising spatial energy regularization.
+
+================================================================================
+END OF MASTER PROJECT DOCUMENTATION
+================================================================================
