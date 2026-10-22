@@ -11,3 +11,6 @@ International Comprehensive Ocean-Atmosphere Data Set (ICOADS) - Climate Detecti
 __pycache__/
 *.py[cod]
 *$py.class
+
+# Miscallaneous
+*.txt
