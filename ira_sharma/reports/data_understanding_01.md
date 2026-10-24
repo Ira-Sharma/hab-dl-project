@@ -1,7 +1,7 @@
-# Data understanding 01 — repository audit
+# Data understanding 01 
 
-**Audit date:** 2026-10-23  
-**Scope:** checked-in data inventory, Maan's reconnaissance/alignment EDA, and the scripts that generate heatmaps, HAEDAT metadata, and climate features. This review is read-only; it does not alter shared data.
+**Date:** 2026-10-23  
+**Scope:** checked-in data inventory, alignment EDA, and the scripts that generate heatmaps, HAEDAT metadata, and climate features. This review is read-only; it does not alter shared data.
 
 ## Executive finding
 
@@ -78,4 +78,3 @@ The shared question is about uncertainty-aware, transferable HAB mapping from in
 - `scripts/scrape_era5_climate.py`
 - `README.md`
 
-This is a data-readiness audit, not a claim that all records or satellite source assets were independently re-downloaded and validated.
