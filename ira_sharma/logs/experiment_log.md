@@ -1,11 +1,11 @@
 # Ira Sharma — experiment log
 
-## 2026-10-23 — Repository data audit
+## 2026-10-23 
 
-**Question:** What checked-in data can support the shared HAB project and my physics-guided spatial-structure contribution?
+**Question:** What checked-in data can support the HAB project and my physics-guided spatial-structure contribution?
 
 **Completed**
-- Reviewed the repository structure and Maan's reconnaissance/alignment scripts, reports, issue file, and log.
+- Reviewed the repository structure and alignment scripts, reports, issue file, and log.
 - Traced RGB-to-heatmap generation, HAEDAT mapping, and climate feature generation to source code.
 - Recorded label provenance, metadata conflict, climate coverage, and target-leakage limitations in `reports/data_understanding_01.md`.
 
@@ -20,4 +20,4 @@
 3. Freeze grouped site/date splits before training.
 4. Then run a focused baseline and spatial-prior ablation.
 
-No raw files were changed and no model was trained in this audit.
+No raw files were changed and no model was trained in this.
