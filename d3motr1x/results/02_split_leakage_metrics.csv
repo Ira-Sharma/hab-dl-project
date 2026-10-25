@@ -1,0 +1,4 @@
+split_method,train_images,test_images,train_lakes,test_lakes,test_images_with_seen_lake_month_pct,test_images_with_identical_28feature_climate_pct
+random image 80/20,1367,342,8,8,100.0,100.0
+lake-month disjoint ~80/20,1361,348,8,7,0.0,0.0
+unseen lake: clear,1365,344,7,1,0.0,0.0
