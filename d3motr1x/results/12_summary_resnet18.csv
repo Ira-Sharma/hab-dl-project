@@ -1,0 +1,7 @@
+method,pooled_mse,equal_lake_mse,lakes_better_than_ridge
+mean,50.9651,71.8683,4
+ridge,55.6083,74.9946,0
+residual,131.6169,130.3197,2
+gaussian,113.6872,114.7056,2
+gan,145.8148,138.8859,1
+gan_curriculum,102.3233,102.1884,2

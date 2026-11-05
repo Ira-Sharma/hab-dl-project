@@ -170,3 +170,168 @@ Established a reproducible representation-learning pipeline and identified a mea
 Current contribution: diagnostic evidence and methodological groundwork.
 
 Next milestone: independently validated improvement through reliability-aware information transfer.
+
+
+---
+
+# 5 November 2026 — d3motr1x Research Log
+
+## Objective
+
+Evaluate whether pretrained image representations recover climate information across unseen lakes, and assess whether shared latent learning, reliability-weighted distillation, and curriculum learning improve image-only prediction.
+
+Focus: cross-lake recoverability, controlled model comparisons, training-only reliability estimation, and reproducible evaluation.
+
+## Experiments Completed
+
+### 10 — Cross-Lake Climate Recoverability
+
+Compared climate-mean, seasonal, and image-based regression models using six leave-one-training-lake-out folds.
+
+- Evaluation unit: 71 distinct lake-month groups.
+- Target: 28 monthly climate descriptors.
+- Image representations: RGB statistics and frozen ResNet18 embeddings.
+- Preprocessing and regression were fitted independently within each training fold.
+
+Pooled MSE across lake-months, in fold-training-standardized climate units:
+
+| Model | MSE |
+|---|---:|
+| Climate mean | 2.1547 |
+| Season only | 2.1690 |
+| RGB statistics + ridge | 2.0618 |
+| ResNet18 + ridge | 1.9595 |
+
+Finding:
+
+ResNet18 + ridge reduced pooled error by 9.06% relative to the climate mean and achieved lower error on all six held-out training lakes. This supports recoverability of monthly environmental information under the evaluated protocol.
+
+### 11 — Privileged Climate Distillation
+
+Tested an image-only student trained with a teacher receiving image features and wind, pressure, and cloud descriptors. Temperature-derived predictors were excluded from the teacher inputs.
+
+Target: monthly mean air temperature.
+
+| Model | Pooled MSE (°C²) |
+|---|---:|
+| Climate mean | 50.9651 |
+| Image-only student | 88.8685 |
+| Distilled student | 153.0935 |
+| Reliability-gated student | 123.3069 |
+
+Finding:
+
+Reliability gating reduced error relative to ungated distillation, but neither distilled model improved on the image-only student or climate-mean baseline.
+
+### 12 — Latent Augmentation and Curriculum
+
+Evaluated residual learning, Gaussian augmentation, GAN augmentation, and GAN augmentation with curriculum on the monthly temperature prediction task.
+
+| Model | Pooled MSE (°C²) |
+|---|---:|
+| Climate mean | 50.9651 |
+| Ridge regression | 55.6083 |
+| Residual student | 131.6169 |
+| Gaussian augmentation | 113.6872 |
+| GAN augmentation | 145.8148 |
+| GAN augmentation + curriculum | 102.3233 |
+
+Finding:
+
+Curriculum reduced error relative to GAN augmentation alone. However, the augmented models remained weaker than the simple baselines, providing no evidence that synthetic latent augmentation improved cross-lake generalization in this setting.
+
+### 13 — Scientific Visualization
+
+Prepared two figures for the project check-in:
+
+- Cross-lake image-feature baselines and incremental shared-Z model comparisons.
+- Image and paired pseudo-heatmap examples illustrating a loss, a middle case, and a gain.
+
+Exported both figures as 300-dpi PNG and PDF files. Clarified metric definitions, aggregation methods, example-selection criteria, and pseudo-label provenance.
+
+The heatmaps are deterministic RGB-derived transformations presented for visual context. They are not independent bloom labels or evidence of segmentation improvement.
+
+### 14 — Shared-Z Reliability-Aware Curriculum Distillation
+
+Implemented image and climate encoders with a common four-dimensional latent representation and reconstruction decoder. Transferred the learned representation to an image-only student.
+
+Compared four incremental configurations:
+
+- A: supervised image-only student.
+- B: A with shared-Z feature distillation.
+- C: B with reliability-weighted distillation.
+- D: C with an easy-to-hard curriculum.
+
+Reliability weights were derived from inner held-out-lake image-to-climate regression errors using outer-training data only. Each configuration used five fixed seeds and the same optimizer-step budget.
+
+MSE in fold-training-standardized climate units, averaged over seeds:
+
+| Model | Pooled lake-month MSE | Equal-lake MSE |
+|---|---:|---:|
+| Climate mean | 2.1547 | 3.4407 |
+| ResNet18 + ridge | 1.9595 | 3.2159 |
+| A — Supervised | 2.3897 | 3.4387 |
+| B — Shared Z | 2.3808 | 3.4524 |
+| C — Reliability weighting | 2.4543 | 3.5119 |
+| D — Curriculum | 2.1563 | 3.2787 |
+
+Finding:
+
+Configuration D reduced equal-lake MSE by 4.65% relative to A, improving five of six lakes after averaging over seeds. Improvement occurred in four of five seeds; individual reductions ranged from −4.71% to +9.61%.
+
+Shared-Z distillation alone and reliability weighting did not establish an improvement. ResNet18 + ridge remained the strongest evaluated model under both aggregation methods.
+
+### 15 — Reproducibility Verification
+
+Verified the saved predictions and evaluation boundaries.
+
+- Reproduced all 120 student checkpoint evaluations across six lakes, five seeds, and four configurations.
+- Recomputed both Experiment 10 image encoders and all four baseline methods across every fold, reproducing the saved scores.
+- Independently recomputed nested reliability estimates for one outer fold.
+- Checked that fitting and scoring groups were disjoint.
+- Confirmed successful figure regeneration and checkpoint verification after project organization.
+
+## Central Research Finding
+
+Frozen image representations contain recoverable monthly climate information across lakes. A regularized ridge model currently transfers this information more effectively than the evaluated neural distillation models.
+
+Curriculum learning provides a modest improvement over the supervised neural baseline, although the effect varies across seeds. The results support continued investigation of training strategy while retaining the simple regression model as the principal reference.
+
+## Presentation
+
+Prepared two check-in figures with consistent formatting and explicit scientific qualifications.
+
+- Quantitative comparisons report the evaluation unit and aggregation method.
+- Qualitative examples include both improvement and deterioration.
+- RGB-derived heatmaps are clearly identified as pseudo-targets.
+
+Organized scripts in `scripts/`, current experimental outputs in `results/`, and research logs and execution transcripts in `logs/`. Preserved superseded artifacts in archive subfolders and retained model checkpoints for reproducibility.
+
+## Current Limitations
+
+- Evaluation is based on six training lakes and 71 distinct lake-month groups.
+- Official validation and test lakes were excluded from the present experiments; the final test lake remains reserved.
+- Climate descriptors are monthly and correlated, rather than independent scene-level observations.
+- Independent scene-level HAB labels are not established.
+- Curriculum gains vary by seed and do not establish statistical significance.
+- Curriculum changes early sample exposure as well as ordering; the effects have not been isolated.
+- Reliability weights measure training-sample predictability, not calibrated model confidence.
+- No segmentation, bloom detection, toxicity prediction, or causal climate effect has been demonstrated.
+
+## Next Research Direction
+
+1. Retain ResNet18 + ridge as the primary reference for subsequent experiments.
+2. Assess whether the curriculum effect persists under a predefined evaluation protocol.
+3. Separate curriculum ordering from differences in sample exposure.
+4. Evaluate the contribution of shared-Z learning and reliability weighting through controlled ablations.
+5. Establish independent biological or segmentation targets before making downstream HAB-performance claims.
+
+## End-of-Day Assessment
+
+Experiments 10–15 completed and documented.
+
+Established reproducible cross-lake climate recoverability and implemented the proposed shared-Z distillation and curriculum pipeline.
+
+Current contribution: a verified image-to-climate baseline, controlled evidence on the limitations of distillation and augmentation, and a preliminary curriculum improvement over a neural reference.
+
+Next milestone: independently validated improvement over the strongest simple baseline, followed by evaluation against reliable downstream targets.

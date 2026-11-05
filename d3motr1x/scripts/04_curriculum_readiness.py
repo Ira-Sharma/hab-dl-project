@@ -22,7 +22,7 @@ def main():
     ap.add_argument('--manifest',type=Path,default=OUT/'01_multimodal_manifest.csv')
     ap.add_argument('--splits',type=Path,default=OUT/'02_lake_split_manifest.csv')
     ap.add_argument('--output',type=Path,default=OUT)
-    a=ap.parse_args(); out=a.output;plots=out/'plots';plots.mkdir(parents=True,exist_ok=True)
+    a=ap.parse_args(); out=a.output;plots=out;plots.mkdir(parents=True,exist_ok=True)
     master=pd.read_csv(a.manifest)
     split=pd.read_csv(a.splits)
     if split.sample_id.duplicated().any(): raise ValueError('Duplicate IDs in split manifest')

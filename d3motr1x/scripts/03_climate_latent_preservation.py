@@ -3,7 +3,7 @@
 
 Source: 01_multimodal_manifest.csv. Read-only. Does NOT fit or evaluate a HAB predictor.
 Each lake/year/month contributes once so repeated scene-level weather is not overweighted.
-PCA/scaler are refit within each leave-one-lake-out fold; plots go to results/plots.
+PCA/scaler are refit within each leave-one-lake-out fold; plots go to results.
 No automatic manual research logs.
 """
 from pathlib import Path
@@ -26,7 +26,7 @@ def main():
     p.add_argument('--manifest', type=Path, default=DEFAULT_MANIFEST)
     p.add_argument('--output', type=Path, default=OUT)
     args = p.parse_args()
-    out = args.output; plots = out / 'plots'; plots.mkdir(parents=True, exist_ok=True)
+    out = args.output; plots = out; plots.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(args.manifest)
     cols = [c for c in df if c.startswith('climate_') and c not in
             {'climate_lat','climate_lon','climate_join_status','climate_features_present','climate_grain'}

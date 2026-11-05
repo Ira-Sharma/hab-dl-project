@@ -8,7 +8,7 @@ Run from repo root:
     python d3motr1x/scripts/08_visual_storyboard.py --encoder resnet18
 
 Output: Three independent, slide-ready figures (PNG 240 dpi + PDF vector)
-under d3motr1x/results/plots/08_*. Requires numpy, pandas, matplotlib.
+under d3motr1x/results/08_*. Requires numpy, pandas, matplotlib.
 """
 from __future__ import annotations
 
@@ -192,7 +192,7 @@ def fig_transfer(base, codes, align, metrics, tag):
     style_axes(ax3,axis='x')
     fig.text(.055,.065,'Reading: training-only CCA alignment does not imply cross-lake information transfer.',
              fontsize=10.5,color=RED,weight='bold')
-    save(fig,base/'plots'/f'08_01_transfer_atlas_{tag}')
+    save(fig,base/f'08_01_transfer_atlas_{tag}')
 
 
 def fig_gate(base, val, tag):
@@ -242,7 +242,7 @@ def fig_gate(base, val, tag):
     style_axes(ax2,axis='y')
     fig.text(.063,.069,'IMPORTANT  |  The cutoff was selected using these validation labels; this is a diagnostic, not out-of-sample evidence.',
              fontsize=10.3,color=RED,weight='bold')
-    save(fig,base/'plots'/f'08_02_gate_frontier_{tag}')
+    save(fig,base/f'08_02_gate_frontier_{tag}')
 
 
 def fig_trace(base,val,tag):
@@ -288,7 +288,7 @@ def fig_trace(base,val,tag):
     style_axes(ax2,axis='x')
     fig.text(.06,.070,'Caution: the gated MSE is an in-validation optimum. A gate learned on training lakes must be tested on genuinely unseen lakes.',
              fontsize=10,color=RED,weight='bold')
-    save(fig,base/'plots'/f'08_03_prediction_story_{tag}')
+    save(fig,base/f'08_03_prediction_story_{tag}')
 
 
 def main():

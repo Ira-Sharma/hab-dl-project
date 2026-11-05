@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "groups": 71,
+  "lakes": 6,
+  "seeds": 5,
+  "checkpoint_replays": 120,
+  "maximum_native_prediction_difference": 1.1368683772161603e-13,
+  "baseline_recomputed": "both encoders, all six folds, four methods; matches saved Experiment 10",
+  "reliability_recomputed": "first outer fold, every inner lake and all preprocessing",
+  "official_validation_test": "not evaluated; no source images opened"
+}

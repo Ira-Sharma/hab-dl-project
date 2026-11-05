@@ -106,7 +106,7 @@ def main():
     if a.batch_size < 1:
         p.error('--batch-size must be positive')
     a.output.mkdir(parents=True, exist_ok=True)
-    plots = a.output/'plots'; plots.mkdir(exist_ok=True)
+    plots = a.output; plots.mkdir(exist_ok=True)
     df = load_data(a.manifest, a.splits)
     paths = [resolve_rgb(x, a.image_root) for x in df.rgb_path]
     missing = [str(q) for q in paths if not q.is_file()]

@@ -11,9 +11,9 @@ Inputs (existing results):
     d3motr1x/results/06_shared_private_codes_<encoder_tag>.npz
     d3motr1x/results/01_multimodal_manifest.csv
 Outputs (generated automatically in results):
-    plots/09_01_latent_atlas_<tag>.png + .pdf
-    plots/09_02_shift_fingerprint_<tag>.png + .pdf
-    plots/09_03_climate_fingerprint_<tag>.png + .pdf
+    09_01_latent_atlas_<tag>.png + .pdf
+    09_02_shift_fingerprint_<tag>.png + .pdf
+    09_03_climate_fingerprint_<tag>.png + .pdf
     09_representation_geometry_<tag>.csv
     09_geometry_readout_<tag>.md
 """
@@ -205,7 +205,7 @@ def fig_atlas(df, arrays, results, tag):
              'Reading: raw and private axes share a coordinate system; shared CCA coordinates do not. '
              'Dashed ellipses show 1.5-SD train covariance, not decision boundaries.',
              fontsize=9.1, color=MUTED)
-    save(fig, results / 'plots' / f'09_01_latent_atlas_{tag}')
+    save(fig, results / f'09_01_latent_atlas_{tag}')
 
 
 def calc_distances(df, arrays):
@@ -270,7 +270,7 @@ def fig_shift(dist, summary, results, tag):
     fig.text(.055, .07, 'Dots = independent lake-months; thick bars = IQR; white ticks = median. '
              'Distances are normalized within each representation, not directly comparable in original units.',
              fontsize=9.4, color=MUTED)
-    save(fig, results/'plots'/f'09_02_shift_fingerprint_{tag}')
+    save(fig, results/f'09_02_shift_fingerprint_{tag}')
 
 
 def safe_corr(a,b):
@@ -313,7 +313,7 @@ def fig_climate(df, results, tag):
     fig.text(.073,.065,'Correlation is descriptive, not independent information or causal signal. '
              'Unseen-lake sample is one location across 18 months; seasonality may drive associations.',
              fontsize=9.4,color=MUTED)
-    save(fig,results/'plots'/f'09_03_climate_fingerprint_{tag}')
+    save(fig,results/f'09_03_climate_fingerprint_{tag}')
     return matrices
 
 
@@ -344,9 +344,9 @@ def make_readout(results, tag, df, summary, matrices):
         '- Do not infer better unseen-lake performance solely from latent clustering or correlation.',
         '',
         '## Output files',
-        '- `plots/09_01_latent_atlas_*.png` and `.pdf`',
-        '- `plots/09_02_shift_fingerprint_*.png` and `.pdf`',
-        '- `plots/09_03_climate_fingerprint_*.png` and `.pdf`',
+        '- `09_01_latent_atlas_*.png` and `.pdf`',
+        '- `09_02_shift_fingerprint_*.png` and `.pdf`',
+        '- `09_03_climate_fingerprint_*.png` and `.pdf`',
         '- `09_representation_geometry_*.csv`',
     ]
     (results / f'09_geometry_readout_{tag}.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')

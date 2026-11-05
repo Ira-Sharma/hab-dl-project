@@ -230,7 +230,7 @@ def main():
         gated_pred.iloc[:best_k] = val_sorted.loc[:best_k-1, model_col].to_numpy()
     selected = val_sorted.head(best_k)['group_id'].tolist()
 
-    plots = results / 'plots'
+    plots = results
     plots.mkdir(parents=True, exist_ok=True)
     plot_curve(curve, clim_mse, plots / f'07_selective_mse_curve_{tag}.png',
                f'Selective proof of concept ({args.encoder})')

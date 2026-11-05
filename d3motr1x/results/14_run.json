@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    26010,
+    26011,
+    26012,
+    26013,
+    26014
+  ],
+  "epochs": 180,
+  "latent_dim": 4,
+  "pca_dim": 8,
+  "kd": 0.1,
+  "lr": 0.003,
+  "weight_decay": 0.05,
+  "ridge_alpha": 100.0,
+  "hashes": {
+    "01_multimodal_manifest.csv": "f849868f613f0f69f2f344a669fc252b39fed3c32a021947942db3b851ac2a61",
+    "02_lake_split_manifest.csv": "93f89e75b5a0a136ddfab3e690075606a672fabca2e9c66d724b0c34398fba3a",
+    "05_image_embeddings_resnet18.npz": "7c695d1f9c20747dbbf9adc8eb2e16b4f8fa4d1885249de345c12e0731c2d2b5"
+  },
+  "python": "3.11.16",
+  "torch": "2.14.1+cpu",
+  "train_groups": 71,
+  "train_lakes": [
+    "chaohu",
+    "dianchi",
+    "salton",
+    "taihu",
+    "utah",
+    "winnipeg"
+  ],
+  "policy": "fixed exploratory settings; no tuning or early stopping on outer lake; validation/test not evaluated"
+}

@@ -154,7 +154,7 @@ def run():
     if a.image_pc<2 or a.shared_dim<1 or a.alpha<=0:
         ap.error('--image-pc >= 2, --shared-dim >= 1, --alpha > 0 required')
     a.output.mkdir(parents=True,exist_ok=True)
-    plots = a.output/'plots';plots.mkdir(exist_ok=True)
+    plots = a.output;plots.mkdir(exist_ok=True)
     feat=a.features or (a.output / f'05_image_embeddings_{a.encoder.replace("-", "_")}.npz')
     if not feat.is_file(): raise FileNotFoundError(f'{feat} missing. Run Script 05 first.')
     df, X, Y, cols, encoder=load_groups(a.manifest,a.splits,feat)
