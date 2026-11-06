@@ -1,6 +1,6 @@
 # Clear Lake multimodal dataset, 2021–2025
 
-Prepared by Ira Sharma for the group DL project. This folder contains the data-only downloader and instructions. Images and measurement tables are distributed separately through Google Drive.
+ This folder contains the data-only downloader and instructions. Images and measurement tables are distributed separately through Google Drive.
 
 ## Download the shared data
 
