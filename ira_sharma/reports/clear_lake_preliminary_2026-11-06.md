@@ -1,6 +1,6 @@
 # Clear Lake: data preparation and preliminary H1 results
 
-Ira Sharma · 6 November 2026
+6 November 2026
 
 ## Data available
 
