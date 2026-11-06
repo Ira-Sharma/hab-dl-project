@@ -1,0 +1,17 @@
+# Keep large data and local retrieval outputs outside repository history.
+/data/
+/work/
+/ClearLake_Additional_Tables/
+/ClearLake_Selection_Logs/
+/clear_lake_wqp_samples.csv
+/clear_lake_s3_chl_pixels.parquet
+/clear_lake_2021_2025_exports.json
+/clear_lake_export_status.csv
+/clear_lake_field_retrieval.json
+*.tif
+*.tiff
+*.zip
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
