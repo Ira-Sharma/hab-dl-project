@@ -1,0 +1,56 @@
+{
+  "purpose": "Feasibility screen of independent chlorophyll records, NOT validated bloom labels or pixel matches.",
+  "rules": {
+    "concentration": "positive, finite, ug/L or ug/l; no detection condition",
+    "time": "declared PST/PDT offsets converted to UTC; absolute difference <=24 h primary, <=48 h sensitivity",
+    "space": "coordinate available and inside study rectangle ONLY; does not prove on-water location"
+  },
+  "chlorophyll_candidate_rows": 585,
+  "chlorophyll_candidate_images": 45,
+  "method_counts": {
+    "Probe_C": 547,
+    "missing": 27,
+    "00050": 10,
+    "445.0": 1
+  },
+  "screens": {
+    "core": {
+      "rows": 477,
+      "unique_source_records": 477,
+      "image_dates": 43,
+      "stations": 50,
+      "methods": {
+        "Probe_C": 469,
+        "00050": 8
+      }
+    },
+    "24h": {
+      "rows": 346,
+      "unique_source_records": 346,
+      "image_dates": 39,
+      "stations": 49,
+      "methods": {
+        "Probe_C": 338,
+        "00050": 8
+      }
+    },
+    "48h": {
+      "rows": 442,
+      "unique_source_records": 442,
+      "image_dates": 43,
+      "stations": 50,
+      "methods": {
+        "Probe_C": 434,
+        "00050": 8
+      }
+    }
+  },
+  "validated_pixel_matches": 0,
+  "limitations": [
+    "Field chlorophyll is evidence of biomass, not proof of harmfulness/toxicity.",
+    "Probe-reported ug/L needs calibration/method review; do not treat it as an extracted laboratory assay.",
+    "Rectangle inclusion is not water inclusion. Raw imagery and independent water geometry still required.",
+    "Read all candidate dates to assess feasibility; do not describe already inspected years as a pristine new test without protocol review.",
+    "No arbitrary bloom threshold or NDCI threshold is validated by this screen."
+  ]
+}

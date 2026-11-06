@@ -1,0 +1,75 @@
+{
+  "scope": "Local files only. All-split metadata checked; source image bytes read ONLY for official training IDs. No validation/test performance computed. No network or training.",
+  "python": "3.11.16",
+  "manifest_rows": 2811,
+  "split_rows": 1709,
+  "duplicate_manifest_ids": 0,
+  "duplicate_split_ids": 0,
+  "sites_crossing_splits": 0,
+  "groups_crossing_splits": 0,
+  "split_sizes": {
+    "test": {
+      "images": 344,
+      "groups": 13,
+      "lakes": 1
+    },
+    "train": {
+      "images": 1191,
+      "groups": 71,
+      "lakes": 6
+    },
+    "validation": {
+      "images": 174,
+      "groups": 18,
+      "lakes": 1
+    }
+  },
+  "train_site_provenance": {
+    "verified_stac_catalog": 1000,
+    "original_image_catalog": 191
+  },
+  "issue_counts": {
+    "location_conflict": 1496,
+    "no_climate_site": 1102
+  },
+  "location_conflict_unique_images": 748,
+  "train_location_conflicts": 483,
+  "train_conflict_groups": 38,
+  "climate_target_count": 28,
+  "train_nonfinite_climate_values": 0,
+  "groups_with_inconsistent_climate": 0,
+  "train_image_status": {
+    "ok": 1191
+  },
+  "train_images_under_50pct_nonpadding": 217,
+  "train_images_under_80pct_nonpadding": 363,
+  "exact_duplicate_train_hash_groups": 0,
+  "exact_duplicate_hashes_across_train_sites": 0,
+  "exact_duplicate_hashes_across_train_month_groups": 0,
+  "limits": [
+    "Coverage heuristic detects near-white/black padding only, not true cloud or water quality.",
+    "No cross-split image hashing: held-out source images remain unopened.",
+    "Byte-unique files can still overlap spatially, be reencoded duplicates, or contain wrong site/date metadata.",
+    "Metadata conflicts are provenance warnings, not proof the selected source is wrong; source scene identifiers need adjudication."
+  ],
+  "resnet18_training_feature_shape": [
+    1191,
+    512
+  ],
+  "resnet18_training_nonfinite_features": 0,
+  "rgb_stats_training_feature_shape": [
+    1191,
+    249
+  ],
+  "rgb_stats_training_nonfinite_features": 0,
+  "legacy_climate_explicit_model_parameter": false,
+  "legacy_surface_pressure_renamed_sea_level": true,
+  "ira_expected_data_directory_exists": false,
+  "ira_local_tiff_count": 0,
+  "input_hashes": {
+    "01_multimodal_manifest.csv": "f849868f613f0f69f2f344a669fc252b39fed3c32a021947942db3b851ac2a61",
+    "02_lake_split_manifest.csv": "93f89e75b5a0a136ddfab3e690075606a672fabca2e9c66d724b0c34398fba3a",
+    "01_alignment_issues.csv": "03331e38aa7f2a8cad9f7fdf3c8a600eb6afda2e03127c99ce7d6cf2b7c0c92a",
+    "clear_lake_preliminary_2026-11-06.md": "09df8655668398399626b39abf0c89933ed0a40e66c9d6236ce5c9bef8d12cde"
+  }
+}

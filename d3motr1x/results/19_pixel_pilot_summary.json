@@ -1,0 +1,35 @@
+{
+  "date": "2022-07-11",
+  "selection": "development-period date with largest count of screened <=24h records; selection did not use NDCI or outcome magnitude",
+  "image": "ClearLake_S2_20220711_90e7939b.tif",
+  "shape": [
+    1167,
+    955,
+    9
+  ],
+  "crs": 32610,
+  "pixel_size_m": [
+    20.0,
+    20.0
+  ],
+  "documented_bands": [
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B11",
+    "SCL"
+  ],
+  "candidate_records": 10,
+  "stations": 10,
+  "inside_pixels": 10,
+  "valid_SCL_water_pixels": 3,
+  "methods": {
+    "Probe_C": 10
+  },
+  "validation_status": "Geospatial/spectral screening only, not confirmed bloom labels. Independent water geometry, sample depth, probe calibration and station precision remain unresolved.",
+  "inference": "One date cannot establish predictive performance. No regression, correlation claim or threshold fitted."
+}
