@@ -1,0 +1,51 @@
+{
+  "question": "Does deliberate extended fitting followed by training-only nuisance-subspace removal improve sensitivity/accuracy under synthetic imaging perturbations?",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "overfit_steps": 3000,
+  "early_snapshot_step": 600,
+  "batch_size": 256,
+  "optimizer": "Adam lr=0.001; no weight decay",
+  "latent_size": 32,
+  "removed_dimensions": 2,
+  "posthoc_head": "Ridge alpha=10 on full, nuisance-removed and random-removed latents; equal-month weights",
+  "conditions": [
+    "clean",
+    "gain_minus10pct",
+    "gain_plus10pct",
+    "noise_1pct_iqr",
+    "noise_5pct_iqr",
+    "gain_plus10_noise5"
+  ],
+  "noise_draws": 3,
+  "noise_scale": "Per-band IQR from training cells only",
+  "ndci": "Preserve stored mean NDCI at clean input; update only by change in coarse B5/B4 ratio under perturbation",
+  "fit_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "development_evaluation_year": 2024,
+  "excluded_year": 2025,
+  "evaluation_status": "2024 has already been scored; this is exploratory development stress testing, not independent final validation",
+  "basis_fit": "Frozen extended-fit image encoder; leading 2 right singular vectors of paired training latent differences under specified synthetic nuisances; no evaluation targets used",
+  "controls": [
+    "Original neural head",
+    "Full-latent refitted ridge head",
+    "Random 2-dimensional subspace removal with identical ridge head",
+    "Simple spectral ridge",
+    "Previously fitted supervised/shared-private/distillation/curriculum students"
+  ],
+  "limitations": [
+    "Aggregate spectral-feature perturbations, not cloud simulation or calibrated sensor errors",
+    "Reference labels held fixed by experimental assumption, not physical verification",
+    "No field HAB labels or bloom detection",
+    "No proof of biologically meaningful factor separation",
+    "No unseen-lake claim",
+    "Shared/private climate decomposition and posthoc synthetic-nuisance decomposition are distinct methods"
+  ],
+  "stop_rule": "Fixed budget; report every method even when decomposition fails; no evaluation-based model or severity selection"
+}

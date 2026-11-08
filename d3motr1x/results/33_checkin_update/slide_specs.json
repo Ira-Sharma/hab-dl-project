@@ -1,0 +1,89 @@
+[
+  {
+    "number": 40,
+    "title": "What the current evidence supports",
+    "table": [
+      [
+        "Hypothesis component",
+        "Observed evidence",
+        "Current status"
+      ],
+      [
+        "Spectral information",
+        "Spectral ridge: 42.75% lower MSE\nthan a constant predictor on 2024 Taihu.",
+        "Supported for this\nsatellite-reference task."
+      ],
+      [
+        "Curriculum pipeline",
+        "Full pipeline: 3.66% lower MSE than\nthe supervised neural baseline.",
+        "Preliminary support:\n4/5 seeds; 4/5 months."
+      ],
+      [
+        "Climate +\ndecomposition",
+        "Shared/private and image + climate\nmodels did not beat spectral ridge.",
+        "Added value is not established\nin this configuration."
+      ],
+      [
+        "HAB detection +\nunseen-lake transfer",
+        "No independent field HAB evaluation\nor held-out-lake test in this study.",
+        "Not yet validated."
+      ]
+    ],
+    "footer": "Taihu: train 2021–23 (13 months), evaluate 2024 (5 months); 2025 excluded from fitting/scoring.\nSome components have support; the complete combined hypothesis remains unconfirmed.",
+    "notes": "Recomputed from saved 28_predictions_2024.csv using equal-month log10 MSE. Spectral ridge 0.0224304 versus training mean 0.0391813; full curriculum 0.0246236 versus supervised 0.0255580. Exact scores retained in 28_summary.csv. Five neural seeds and five evaluation months are not independent datasets. This is single-lake temporal development evaluation against OLCI CHL_NN satellite retrievals, not actual field bloom labels. The 3.66% contrast is full pipeline D versus supervised A; it does not isolate curriculum by itself. See 29_baseline_report.md and 32_literature_refined_plan.md."
+  },
+  {
+    "number": 41,
+    "title": "Lake-only baseline and curriculum results",
+    "image": "33_01_comparison.png",
+    "footer": "Same water-only cells for every method; 10,714 training and 4,916 evaluation cell-months.\nSatellite chlorophyll reference; five evaluation months. Seed variation is not independent biological validation.",
+    "notes": "All plot values recomputed from 28_predictions_2024.csv; 33_evidence_verification.json confirms agreement with stored scores. Primary metric is mean over months of cell-wise log10 chlorophyll MSE, then mean across seeds for neural models. Both compared students share their architecture and matched optimizer update budgets. 42.75% uses the training mean denominator; 3.66% uses the supervised neural denominator. The simple ridge model still wins on clean development data."
+  },
+  {
+    "number": 42,
+    "title": "Lake-only chlorophyll-reference maps",
+    "image": "33_02_maps.png",
+    "footer": "Taihu, August 2024: approx. 1 km cells; five-seed mean predictions. Land and islands excluded.\nGrey water cells lack qualified paired observations. These are satellite-reference estimates, not validated HAB masks.",
+    "notes": "Same saved map-date and matched cells as 29_02_lake_only_maps.png. Independent HydroLAKES shoreline includes island holes; valid source water pixels and cell gates are applied. Reference is monthly satellite CHL_NN, approximately 1 km spatial bins, not field ground truth. S2 monthly composites and reference dates are not simultaneous overpasses. Reference/estimate colour limits 0–35 micrograms per litre. No segmentation or toxin inference."
+  },
+  {
+    "number": 43,
+    "title": "Decomposition: less drift, but higher stressed error",
+    "image": "33_03_decomposition.png",
+    "footer": "Two nuisance directions removed after extended fitting; comparison uses the same refitted ridge-head control.\nStress: +10% reflectance gain + noise at 5% of training IQR; three seeds. Synthetic feature test, not cloud validation.",
+    "notes": "Completed Experiment 30. Combined stress is coherent +10% reflectance gain plus independent noise at 5% of training per-band IQR; three common noise draws. Paired training latent differences identify two directions, with no 2024 data used to fit the basis. MSE changes: clean -5.906%, combined stress +5.774%; prediction drift MSE -35.826%, against full-latent refitted ridge. Random-direction and original neural-head controls retained in 30_summary.csv. Training for 3000 rather than 600 updates improved both training and development error in all three seeds, so progressive overfitting and a rescue were not established. Reused 2024 results are exploratory. These synthetic feature changes are not calibrated cloud/sensor errors or field validation."
+  },
+  {
+    "number": 44,
+    "title": "Refined experiment and remaining validation",
+    "table": [
+      [
+        "Medical-imaging idea",
+        "Next controlled comparison",
+        "Required check"
+      ],
+      [
+        "Task-preserving\ndecomposition",
+        "Learn task and nuisance factors jointly;\nkeep chlorophyll prediction anchored.",
+        "Preserve clean accuracy.\nDo not discard spectral signal."
+      ],
+      [
+        "Uncertainty-aware\nteacher",
+        "Supervised → augmentation only →\nuniform → reliability-guided consistency.",
+        "Teacher uncertainty must\npredict held-out errors."
+      ],
+      [
+        "Weak supervision",
+        "Later: aggregate water-patch evidence\nto the support of a coarse reference.",
+        "Attention maps are not\nverified bloom boundaries."
+      ],
+      [
+        "Independent validation",
+        "Obtain defensible field collocations\nand a compatible second-lake cohort.",
+        "Keep reserved data closed\nuntil the protocol is fixed."
+      ]
+    ],
+    "footer": "Proposed next experiment; no medicine-inspired model has been trained yet.\nSources: Chartsias et al., MIA 2019; Yu et al., MICCAI 2019; Lu et al., Nature Biomedical Engineering 2021.",
+    "notes": "Literature: SDNet https://pmc.ncbi.nlm.nih.gov/articles/PMC6815716/ ; uncertainty-aware mean teacher https://arxiv.org/abs/1907.07034 ; CLAM https://www.nature.com/articles/s41551-020-00682-w . These papers establish results in their own medical settings. Adaptation to waterborne chlorophyll regression is proposed, not demonstrated. Specific development folds, matched budgets, augmentation/uncertainty prerequisite checks and advancement/stop rules are recorded in 32_literature_refined_plan.md. Climate teacher and GAN deferred pending incremental evidence. No promise of improved HAB detection."
+  }
+]

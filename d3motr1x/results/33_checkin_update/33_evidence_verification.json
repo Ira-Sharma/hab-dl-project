@@ -1,0 +1,12 @@
+{
+  "ridge_gain_vs_mean_pct": 42.75210054573915,
+  "curriculum_gain_vs_supervised_pct": 3.655974655466021,
+  "stress_changes_pct": [
+    -5.906257061792653,
+    5.7740446539936485,
+    -35.826186277042225
+  ],
+  "baseline_scores_recomputed_from_predictions": true,
+  "map_date_fixed": "2024-08",
+  "map_semantics": "Satellite-reference estimates; not field HAB masks"
+}

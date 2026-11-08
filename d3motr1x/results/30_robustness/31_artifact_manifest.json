@@ -1,0 +1,28 @@
+{
+  "saved_utc": "2026-11-08T04:13:04.366735+00:00",
+  "checks": {
+    "metrics_recomputed": true,
+    "same_4916_evaluation_cells": true,
+    "previous_47_artifact_hashes_unchanged": true,
+    "new_training_runs_after_literature_review": 0
+  },
+  "files": {
+    "results/30_robustness/30_early_late_fit.csv": "47d5d363f8293fb1e8681811c9f21ca95a3362b3cbe3ef3e96b7b8d372240e59",
+    "results/30_robustness/30_monthly_stress_metrics.csv": "50f2b1c575d75b1b6fd52a9b82561c62a7afa323062da1102a9d78312945f4d1",
+    "results/30_robustness/30_overfit_seed11.pt": "dd4e980d9d9b6137c2696937dcdf7b9aae41e3d5724963c96008790be9d229a5",
+    "results/30_robustness/30_overfit_seed22.pt": "ad6b823c41afa690f2b40fd0fd16e8a18558daff8d2dbf3ca15b9641109bb23f",
+    "results/30_robustness/30_overfit_seed33.pt": "4c2c9809c186af886c7c404a19db52a9c2d5cc033532da6d56d023f5d13f5455",
+    "results/30_robustness/30_perturbation_inputs.npz": "95ac57ca0e19061fd1060e30cf2520b315ff9e188223489ca81b918873f6915a",
+    "results/30_robustness/30_protocol.json": "7fbb888ea6166f3eaecf2b5d4edb4d6fcf76adbfce2328e6bbe0293445cbe96c",
+    "results/30_robustness/30_summary.csv": "32310a3a9e690e41e193b4056914e756934b9b8c5a39fdc82102ed6fb8e780df",
+    "results/30_robustness/30_training_history.csv": "87c4f8ea4c93011e1d0b254da86d70889f11036374cef5651514bb930cc4f756",
+    "results/30_robustness/30_verification.json": "f3b95d772e9b41f253e234e3afd390a8001a14e39943a6d7a33174e6c51beade",
+    "results/30_robustness/31_report_verification.json": "54a8a87f60621e637e548bb8397aa804c57248ceaf3a7b88d54cf5b135664684",
+    "results/30_robustness/31_robustness_report.md": "7159744ea83a7dce70f0a2a7bb174c6cf1c4f45aecfeec68845da998decd67e1",
+    "results/30_robustness/31_robustness_summary.pdf": "4fcb5196f6d57077d323f0c838a493189b1ebe4e921e0484c4c39a387837d8f8",
+    "results/30_robustness/31_robustness_summary.png": "63e7b867948999ff32bae062cad5852af67b75324fa35fd01b3189b55b31737d",
+    "results/30_robustness/32_literature_refined_plan.md": "f8eac23500fdce8df791e5386e47142d60c86e6e8eb7ff478be537a6c096eb3d",
+    "scripts/30_overfit_decomposition_stress.py": "b124b31dc4088e72408fc4df103e465319e65063a7667c5dd5ddd68ec79ff9ea",
+    "scripts/31_close_robustness_report.py": "482f6e6d953188f780e0c42ee453ee05a308112f31247ec6956e1f06eb5a7b48"
+  }
+}

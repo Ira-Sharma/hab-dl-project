@@ -1,0 +1,52 @@
+{
+  "design_id": "DAHY_ome2yU",
+  "existing_page_count_verified": 39,
+  "proposed_new_pages": [
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "status": "Saved in original Canva presentation; session closed",
+  "assets": {
+    "33_01_comparison.png": "MAHaTLPLdx0",
+    "33_02_maps.png": "MAHaTMHDgCc",
+    "33_03_decomposition.png": "MAHaTOtltS8"
+  },
+  "operation_plan": [
+    {
+      "type": "insert_pages",
+      "after_page_number": 39,
+      "source": {
+        "type": "design",
+        "design_id": "DAHaTNZAHrc",
+        "page_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  ],
+  "apply_plan": "Completed direct insertion of the exact reviewed five-slide file; no original deck pages altered",
+  "local_preview_notes": "Presenter notes imported with the approved five-slide file and read back after insertion",
+  "saved_utc": "2026-11-08T04:30:19.767714+00:00",
+  "final_page_count": 44,
+  "saved_pages": [
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "original_39_page_ids_unchanged": true,
+  "approved_source_design_id": "DAHaTNZAHrc",
+  "merge_job_id": "15b74c44-62b9-4cd0-843c-fbe6ac557da9",
+  "previous_template_operation": {
+    "status": "Rejected without modifying the deck",
+    "reason": "Would initially insert five copies of page 39 rather than the reviewed slides"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "NOT_READY_FOR_PLANNED_MODEL_COMPARISON",
+  "reason": "Fewer than 30 training station-date observations; minimum recorded before audit. Probe calibration/depth and independent water geometry also unresolved.",
+  "training_raw_records": 21,
+  "training_unique_station_dates": 20,
+  "training_dates": 13,
+  "training_stations": 4,
+  "validation_raw_records": 39,
+  "validation_unique_station_dates": 29,
+  "validation_dates": 7,
+  "validation_stations": 12,
+  "replicate_rows_beyond_unique_station_dates": 11,
+  "models_fitted": 0,
+  "validation_scores_computed": 0,
+  "reserved_2025_pixels_opened": 0
+}

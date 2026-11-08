@@ -1,0 +1,8 @@
+{
+  "nuisance_removal_clean_mse_change_pct": -5.906257061792653,
+  "nuisance_removal_combined_stress_mse_change_pct": 5.7740446539936485,
+  "nuisance_removal_combined_stress_drift_change_pct": -35.826186277042225,
+  "later_fit_training_improved_seeds": 3,
+  "later_fit_development_improved_seeds": 3,
+  "interpretation": "Nuisance removal reduces sensitivity but does not improve combined-stress accuracy; longer fitting did not demonstrate development deterioration at this budget."
+}

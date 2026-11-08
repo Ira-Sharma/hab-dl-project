@@ -1,0 +1,38 @@
+{
+  "experiment": 27,
+  "target": "Monthly median satellite OLCI CHL_NN retrieval, log10(ug/L)",
+  "task": "Retrospective cross-sensor chlorophyll-reference estimation; not measured blooms or forecasting",
+  "lake": "Taihu",
+  "train_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "evaluation_year": 2024,
+  "reserved_year": 2025,
+  "scope": "Single-lake temporal development comparison; no claim of held-out-lake generalization",
+  "grid_degrees": 0.01,
+  "grid_origin": [
+    0,
+    0
+  ],
+  "water_gate": "HydroLAKES polygon including island holes; all 25 cell checks inside; valid JRC-water-masked S2 pixels only",
+  "image_gate": "At least 100 valid S2 pixels and 25% cell coverage; no fill or extrapolation",
+  "reference_gate": "Remove exact duplicates; reject every conflicting scene-coordinate group; exclude high glint; positive finite CHL; at least 2 dates and 4 unique positions per cell-month",
+  "aggregation": "Median pixels within scene-cell, median scenes within date-cell, then median dates within month-cell; S2 monthly composite averaged inside cell",
+  "evaluation": "Equal-month log10 MSE primary; log10 MAE and ug/L MAE secondary; paired month differences; no random pixel split",
+  "training": "All scalers and teacher reliability fit on 2021-23 only; fixed hyperparameters; five matched seeds; no tuning to 2024",
+  "limitations": [
+    "Satellite reference is not independent field ground truth",
+    "Monthly composites are not exact overpass pairs",
+    "Only one lake and few evaluation months",
+    "Monthly climate has only 18 or fewer independent training months"
+  ],
+  "not_run": [
+    "GAN",
+    "Clear Lake reserved test",
+    "2025 image pixels",
+    "Any use of 2025 reference rows in fitting or scoring",
+    "Any bloom accuracy claim"
+  ]
+}

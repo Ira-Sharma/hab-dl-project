@@ -1,0 +1,24 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "steps_each": 600,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "ridge_alpha": 10,
+  "reconstruction_weight": 0.05,
+  "alignment_weight": 0.05,
+  "orthogonality_weight": 0.01,
+  "distillation_weight": 0.25,
+  "distillation_teacher": "Ridge on image+ERA5; full-training teacher targets; leave-year-out training residuals determine confidence",
+  "curriculum": "Rank by cross-fitted teacher confidence times normalized image coverage and reference date support; first third, then two thirds, then all; equal updates",
+  "inference": "S2 features only for all neural students",
+  "model_selection": "None; all methods reported; 2024 never used for training or early stopping",
+  "field_ground_truth": false,
+  "forecast": false
+}

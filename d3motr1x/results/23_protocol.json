@@ -1,0 +1,20 @@
+{
+  "task": "Exploratory prediction of probe-reported chlorophyll concentrations at screened field locations; not verified bloom/ harmfulness mapping.",
+  "train_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "validation_years": [
+    2024
+  ],
+  "reserved_years": [
+    2025
+  ],
+  "qualification": "2025 availability and team H1 proxy statistics have previously been explored; not pristine. No 2025 image pixels, targets or performance used in this fitting run. Single-lake temporal study, not cross-lake transfer.",
+  "matching": "positive finite ug/L chlorophyll, no detection note, original declared PST/PDT offset, abs(sample UTC - acquisition UTC)<=24h; no missing-zone inference; inside rectangle then containing pixel SCL6, all 8 bands finite/not nodata, B4/B5 positive",
+  "method": "Primary method Probe_C only. Other method identifiers counted separately. No claim of lab calibration, known sampling depth or biological ground truth.",
+  "quality": "No relocating stations. 3x3 all-water assessed separately, not chosen using prediction scores.",
+  "baseline_plan": "Training-date mean, NDCI ridge, 8-band ridge, 8-band plus antecedent weather ridge. log1p target; alpha grid 1,10,100 chosen by leave-one-year-out training CV. Equal total weight per acquisition. 2024 evaluated once after selection; 2025 reserved.",
+  "gate": "At least 12 training acquisition dates and 4 validation dates, >=30/10 station-date observations respectively for exploratory modelling. Pragmatic feasibility threshold, not statistical power proof."
+}

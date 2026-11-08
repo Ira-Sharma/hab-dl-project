@@ -1,0 +1,105 @@
+{
+  "archive_bytes": 2637097308,
+  "tiffs_in_inventory": 60,
+  "context_dates": 60,
+  "development_candidate_rows": 784,
+  "opened_development_images": 48,
+  "reserved_images_unopened": 12,
+  "development_images_with_any_SCL_cloud_or_shadow": 44,
+  "max_development_flagged_fraction": 0.15152142339070354,
+  "screen_counts": {
+    "all_candidates": {
+      "records": 178,
+      "dates": 28,
+      "by_year": {
+        "2021": {
+          "records": 27,
+          "dates": 8
+        },
+        "2022": {
+          "records": 52,
+          "dates": 9
+        },
+        "2023": {
+          "records": 12,
+          "dates": 2
+        },
+        "2024": {
+          "records": 87,
+          "dates": 9
+        }
+      }
+    },
+    "water": {
+      "records": 68,
+      "dates": 21,
+      "by_year": {
+        "2021": {
+          "records": 16,
+          "dates": 7
+        },
+        "2022": {
+          "records": 9,
+          "dates": 6
+        },
+        "2023": {
+          "records": 4,
+          "dates": 1
+        },
+        "2024": {
+          "records": 39,
+          "dates": 7
+        }
+      }
+    },
+    "strict_water": {
+      "records": 41,
+      "dates": 14,
+      "by_year": {
+        "2021": {
+          "records": 11,
+          "dates": 4
+        },
+        "2022": {
+          "records": 3,
+          "dates": 3
+        },
+        "2023": {
+          "records": 1,
+          "dates": 1
+        },
+        "2024": {
+          "records": 26,
+          "dates": 6
+        }
+      }
+    },
+    "probe_water": {
+      "records": 60,
+      "dates": 20,
+      "by_year": {
+        "2021": {
+          "records": 8,
+          "dates": 6
+        },
+        "2022": {
+          "records": 9,
+          "dates": 6
+        },
+        "2023": {
+          "records": 4,
+          "dates": 1
+        },
+        "2024": {
+          "records": 39,
+          "dates": 7
+        }
+      }
+    }
+  },
+  "reference_table_hashes": {
+    "field_image_date_candidates.csv": "88938332f122b62564cb14b55b414a2322b6c77325c85d28440f9c73cea22f9a",
+    "image_context_60_dates.csv": "8bf95bc7c6322ad5a924c6ae078923097abf3b1700c9c6e7d9897d745b508075",
+    "clear_lake_2021_2025_exports.json": "e6f2d6635e84d8b41887e449ba46d475064e320648c5015afcb2e6ef7a069b95"
+  }
+}

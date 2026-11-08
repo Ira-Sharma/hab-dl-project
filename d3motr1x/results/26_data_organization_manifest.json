@@ -1,0 +1,256 @@
+{
+  "date": "2026-11-08",
+  "source_files": 31,
+  "source_bytes": 4076036456,
+  "verification": "SHA-256 recorded before same-volume moves; each move preserved size, file identity and mtime. No raw files deleted or rewritten.",
+  "files": [
+    {
+      "filename": "baltic_sea_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/baltic_sea_s3_chl_pixels.parquet",
+      "bytes": 9706888,
+      "sha256": "bf8fa2cdbac1e01565c813cf8f5a043e52c3c89a6e94f0b88e30a37e705b6342",
+      "previous_path": "baltic_sea_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "baltic_sea_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/baltic_sea_s3_hotspots.csv",
+      "bytes": 6906,
+      "sha256": "c2738d732a7c21663222cd58c8f30fe4bb70fa31e61fca719044c59717a7c860",
+      "previous_path": "baltic_sea_s3_hotspots.csv"
+    },
+    {
+      "filename": "clear_lake_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/clear_lake_s3_chl_pixels.parquet",
+      "bytes": 1154712,
+      "sha256": "b8a5603848fd066eebfb114101418e2d631faf2296498fcfe566dd8cf9944110",
+      "previous_path": "clear_lake_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "clear_lake_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/clear_lake_s3_hotspots.csv",
+      "bytes": 7377,
+      "sha256": "0a75f38b915c2ad40c45e5b786f40f84d6176e3fb4a2bccdd2e2bde64b5e6800",
+      "previous_path": "clear_lake_s3_hotspots.csv"
+    },
+    {
+      "filename": "clear_lake_wqp_samples.csv",
+      "category": "field/wqp",
+      "relative_path": "field/wqp/clear_lake_wqp_samples.csv",
+      "bytes": 704652,
+      "sha256": "a1250015e81a643fa3b22132a10b5b704ead536bfc42677c7ce98911473a77f9",
+      "previous_path": "clear_lake_wqp_samples.csv"
+    },
+    {
+      "filename": "ClearLake_2021_2025_shared.zip",
+      "category": "archives",
+      "relative_path": "archives/ClearLake_2021_2025_shared.zip",
+      "bytes": 2637097308,
+      "sha256": "36cba6da39f80765135f504f970579028119c6d8715544e1b7ab9a7f6c97ae42",
+      "previous_path": "ClearLake_2021_2025_shared.zip"
+    },
+    {
+      "filename": "DL.zip",
+      "category": "archives",
+      "relative_path": "archives/DL.zip",
+      "bytes": 850907397,
+      "sha256": "e2b4859d40be952c85ea38569361f064aa36d139aab3e6c8f40551c63444d9f9",
+      "previous_path": "DL.zip"
+    },
+    {
+      "filename": "green_bay_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/green_bay_s3_chl_pixels.parquet",
+      "bytes": 4028336,
+      "sha256": "c1980bbef98bbd5a7c6023cb05991797e324a6ff234cfcf401276fb9d49ee2da",
+      "previous_path": "green_bay_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "green_bay_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/green_bay_s3_hotspots.csv",
+      "bytes": 6982,
+      "sha256": "ffab52c5d4a33ac7da76a2e9290e15812722b3c0e7a7c568226267bd0ab4d6be",
+      "previous_path": "green_bay_s3_hotspots.csv"
+    },
+    {
+      "filename": "green_bay_wqp_samples.csv",
+      "category": "field/wqp",
+      "relative_path": "field/wqp/green_bay_wqp_samples.csv",
+      "bytes": 545,
+      "sha256": "1fe847831c126bf3d3556cacf75bc04ccdd5d76e32373aef9289d870f3928b29",
+      "previous_path": "green_bay_wqp_samples.csv"
+    },
+    {
+      "filename": "lake_chaohu_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/lake_chaohu_s3_chl_pixels.parquet",
+      "bytes": 2208857,
+      "sha256": "6e19161ee6c14e9d9105570c6553eaba9141a9a14c1e7855ba457126e8670a2b",
+      "previous_path": "lake_chaohu_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "lake_chaohu_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/lake_chaohu_s3_hotspots.csv",
+      "bytes": 4858,
+      "sha256": "408b80ea36d06701ecb94b548c611caaade416da7057ecbc1253e48f4521a0df",
+      "previous_path": "lake_chaohu_s3_hotspots.csv"
+    },
+    {
+      "filename": "lake_dianchi_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/lake_dianchi_s3_chl_pixels.parquet",
+      "bytes": 949461,
+      "sha256": "dd8be83ac765a58e3803f4f92bc1537f0515045ea4ef1aaf18eb6a11c12c784a",
+      "previous_path": "lake_dianchi_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "lake_dianchi_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/lake_dianchi_s3_hotspots.csv",
+      "bytes": 4702,
+      "sha256": "877f014c9f4bfe4adb4895186026a858c5182c482530ec61386ab5a67e98cd09",
+      "previous_path": "lake_dianchi_s3_hotspots.csv"
+    },
+    {
+      "filename": "lake_erie_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/lake_erie_s3_chl_pixels.parquet",
+      "bytes": 11140416,
+      "sha256": "f7bcd28fce3957c5a8c8db669ce4372ce09a1f1e14e696a16ae0d788145fe055",
+      "previous_path": "lake_erie_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "lake_erie_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/lake_erie_s3_hotspots.csv",
+      "bytes": 5998,
+      "sha256": "3e28c00a5c77b5fb997442e252f4d88e19babb78164cad588435d82d3a9acedf",
+      "previous_path": "lake_erie_s3_hotspots.csv"
+    },
+    {
+      "filename": "lake_erie_wqp_samples.csv",
+      "category": "field/wqp",
+      "relative_path": "field/wqp/lake_erie_wqp_samples.csv",
+      "bytes": 7428,
+      "sha256": "751d78aebbfcd8af1f6a8b9cb618cae41f523d53ea2828b51876b7ca1ed9e967",
+      "previous_path": "lake_erie_wqp_samples.csv"
+    },
+    {
+      "filename": "lake_okeechobee_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/lake_okeechobee_s3_chl_pixels.parquet",
+      "bytes": 5150767,
+      "sha256": "ed30641350da6c572473d3760c6c271adc202ab43e5455bbd1692579b0052b64",
+      "previous_path": "lake_okeechobee_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "lake_okeechobee_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/lake_okeechobee_s3_hotspots.csv",
+      "bytes": 7417,
+      "sha256": "3731ac4cd5bb2ea5eb86b7171e7537bb375a055a0c96969383d1b9859ad8fa45",
+      "previous_path": "lake_okeechobee_s3_hotspots.csv"
+    },
+    {
+      "filename": "lake_okeechobee_wqp_samples.csv",
+      "category": "field/wqp",
+      "relative_path": "field/wqp/lake_okeechobee_wqp_samples.csv",
+      "bytes": 286032,
+      "sha256": "dd2362f9695cc2830f2885a06f22b6cc64cfa2e6cf3ab6d9ad1c82236ba62813",
+      "previous_path": "lake_okeechobee_wqp_samples.csv"
+    },
+    {
+      "filename": "lake_taihu_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/lake_taihu_s3_chl_pixels.parquet",
+      "bytes": 3494119,
+      "sha256": "f4520b3da5840fa65971cc22a9213a30e32a14a06dd8105b9a4f915c0e2bd880",
+      "previous_path": "lake_taihu_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "lake_taihu_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/lake_taihu_s3_hotspots.csv",
+      "bytes": 6606,
+      "sha256": "1a7d4ef3926a1f08350eb70509d80065d678eb02710df9ecfda0aa4fd8eb7359",
+      "previous_path": "lake_taihu_s3_hotspots.csv"
+    },
+    {
+      "filename": "lake_winnipeg_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/lake_winnipeg_s3_chl_pixels.parquet",
+      "bytes": 8521186,
+      "sha256": "5cc2bcd79299aa561b7a62b6e3d3c2a7fd8cbab1f01af9b8600581b7ace823ea",
+      "previous_path": "lake_winnipeg_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "lake_winnipeg_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/lake_winnipeg_s3_hotspots.csv",
+      "bytes": 5702,
+      "sha256": "eaf61bf4d2bd64e83f86ed37b472d1888392c09e6bf6e15ad4bdf7b90634382d",
+      "previous_path": "lake_winnipeg_s3_hotspots.csv"
+    },
+    {
+      "filename": "salton_sea_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/salton_sea_s3_chl_pixels.parquet",
+      "bytes": 6634624,
+      "sha256": "dd318eed60d1a09d730f7005c83729d9ac2399fcee4f6d59ad7e7e8ff2e51f77",
+      "previous_path": "salton_sea_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "salton_sea_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/salton_sea_s3_hotspots.csv",
+      "bytes": 7727,
+      "sha256": "1d9570ce1c69dc0dc500c0c0a1a5f184684680e8be07e7efe795a91563e057e8",
+      "previous_path": "salton_sea_s3_hotspots.csv"
+    },
+    {
+      "filename": "Sentinel 2 and 3.zip",
+      "category": "archives",
+      "relative_path": "archives/Sentinel 2 and 3.zip",
+      "bytes": 531626294,
+      "sha256": "f5c45063972100707d0cfcfdfd13f25d678d2a4b2308ed5dd9a78a367c0f38ae",
+      "previous_path": "Sentinel 2 and 3.zip"
+    },
+    {
+      "filename": "sites.csv",
+      "category": "metadata",
+      "relative_path": "metadata/sites.csv",
+      "bytes": 2117,
+      "sha256": "73844d0cd53427d3fc5084eabc7d706b2cde37359a6d14cb62dbca0ab8ca5c63",
+      "previous_path": "sites.csv"
+    },
+    {
+      "filename": "utah_lake_s3_chl_pixels.parquet",
+      "category": "sentinel3/chlorophyll_pixels",
+      "relative_path": "sentinel3/chlorophyll_pixels/utah_lake_s3_chl_pixels.parquet",
+      "bytes": 2238482,
+      "sha256": "9a07cf26ac59c67c4c1d4b90265e1542783d223275225a551a24147b1582e52b",
+      "previous_path": "utah_lake_s3_chl_pixels.parquet"
+    },
+    {
+      "filename": "utah_lake_s3_hotspots.csv",
+      "category": "sentinel3/hotspots",
+      "relative_path": "sentinel3/hotspots/utah_lake_s3_hotspots.csv",
+      "bytes": 7082,
+      "sha256": "05ca701ec12835d9d5ee8d524b7102d2386526e5b26992ba3f044336ccacec21",
+      "previous_path": "utah_lake_s3_hotspots.csv"
+    },
+    {
+      "filename": "utah_lake_wqp_samples.csv",
+      "category": "field/wqp",
+      "relative_path": "field/wqp/utah_lake_wqp_samples.csv",
+      "bytes": 105478,
+      "sha256": "7055fa4f2deda1a2f1a501558daa5cddb196918ba6da4e4efb8edba54612728d",
+      "previous_path": "utah_lake_wqp_samples.csv"
+    }
+  ]
+}

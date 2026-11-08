@@ -1,0 +1,30 @@
+{
+  "development_reference_rows": 848984,
+  "after_exact_deduplication": 708237,
+  "conflict_rows_removed": 2210,
+  "quality_and_water_rows": 525389,
+  "reference_cell_months": 17994,
+  "split_cells": {
+    "evaluation": 4916,
+    "train": 10714
+  },
+  "split_months": {
+    "evaluation": 5,
+    "train": 13
+  },
+  "samples_sha256": "e3c355f290a0857f7eae4eee4797b79a86d27e20a2ecf46003b32161b8d5b21f",
+  "band_descriptions_checked": [
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B11",
+    "NDCI"
+  ],
+  "2025_image_pixels_read": false,
+  "2025_target_rows_used_for_fitting_or_scoring": false,
+  "archive_reference_parquet_loaded_before_year_filter": true
+}

@@ -466,3 +466,150 @@ Inspected all three final page previews and saved the approved Canva editing tra
 
 ### Appendix addition
 Added the original illustrative climate-prediction case-study figure as Canva page 34 at the user's request. Preserved the existing three progress slides. Explicitly labelled the appendix as supporting context with unvalidated RGB proxies and unresolved provenance. No new modelling or result changes.
+
+## 7 November 2026 — Presentation Overview and Closing Summary
+
+### Completed
+
+Edited the existing shared Canva presentation directly. Inserted a concise progress overview at page 33 and a final summary with next steps at page 38, reusing the deck's existing table layout. The previous figure pages 33–36 now occupy pages 34–37 in their original order. No separate design, branch or deck copy was created.
+
+### Content and Validation
+
+The overview distinguishes preliminary climate recoverability, shared-Z/curriculum experiments, unsuccessful latent augmentation and provisional field matching. It identifies the curriculum percentage as equal-lake MSE relative to the supervised neural baseline. The closing page prioritizes field-method checks, source provenance and a fixed evaluation protocol before fitting a spectral chlorophyll baseline. Both pages retain the limitation that biological bloom performance remains unvalidated. Reviewed page previews for text fit and style, committed the edits, and read back the saved sequence.
+
+## 8 November 2026 — Data Organization and Script Maintenance
+
+### Objective
+
+Establish a consistent local data layout and simplify file resolution before baseline modelling.
+
+### Completed
+
+- Organized 31 raw source files into Data/archives/, Data/sentinel3/chlorophyll_pixels/, Data/sentinel3/hotspots/, Data/field/wqp/ and Data/metadata/.
+- Retained original filenames and archive contents. No numerical cleaning, dataset merging or source deletion was performed.
+- Created Data/catalog.csv with relative paths, file sizes and SHA-256 fingerprints, and Data/README.md describing the layout.
+- Updated Scripts 23 and 24 with project-relative default paths and command-line output options. Removed code comments and module commentary while retaining factual report content and required parsing logic.
+- Preserved the original scripts under scripts/archive/before_data_organization_2026-11-08/.
+
+### Validation
+
+Verified the SHA-256 checksum and size of every relocated source file. Both scripts passed syntax inspection and their help commands completed successfully. No audit or model training was rerun during this maintenance step. The organization manifest is results/26_data_organization_manifest.json.
+
+### Current Status
+
+Data organization is complete. Scientific quality and reference-label limitations remain as recorded in the EDA. Baseline training remains pending.
+
+## 8 November 2026 — Taihu Lake-Only Baseline and Component Comparison
+
+### Objective
+
+Establish a reproducible multispectral baseline against the newly supplied satellite chlorophyll reference and evaluate the proposed training components on a fixed temporal development split.
+
+### Completed
+
+- Prepared water-only Taihu samples using the HydroLAKES shoreline with island holes excluded. Verified all nine TIFF band descriptions, including the NDCI band.
+- Removed exact reference duplicates, rejected conflicting scene-coordinate groups, excluded high-glint observations and required multiple dates and positions for each approximately 1 km cell-month target.
+- Fixed 2021–2023 for training (10,714 cell-months, 13 months) and 2024 for evaluation (4,916 cell-months, five months). Retained the same evaluation cohort for every method.
+- Retrieved explicitly specified ERA5 development-year weather and retained request provenance, returned coordinates and units.
+- Trained simple controls and 20 neural models across five matched seeds: supervised, shared/private decomposition, reliability-weighted teacher distillation and curriculum. Students use imagery alone at inference; training confidence uses leave-year-out teacher errors from training years only.
+- Produced two reviewed figures: method/month comparisons and lake-only RGB/reference/prediction maps. Saved scripts in scripts/, all derived artifacts in results/27_taihu_baseline/, and downloaded references separately in Data/reference/taihu/.
+
+### Results
+
+Spectral ridge achieved equal-month log10 MSE 0.02243, a 42.75% reduction relative to the training-mean predictor. The full curriculum student achieved 0.02462 versus 0.02556 for the supervised neural baseline, a 3.66% reduction with improvements in four of five seeds and four of five evaluation months. It remained 9.78% worse than spectral ridge. Decomposition alone did not improve the comparison; the image-plus-climate ridge teacher also underperformed image-only ridge.
+
+### Validation
+
+Recomputed reported metrics from saved predictions and checked unique cell-month keys, disjoint month splits, identical evaluation cohorts, finite predictions and source image fingerprints. Preprocessing, teacher confidence and normalization use training years only. Hyperparameters were fixed before scoring; no model selection or early stopping used 2024. A descriptive paired-month bootstrap is retained with an explicit five-month dependence caveat.
+
+### Limitations and Current Status
+
+This is a single-lake temporal development comparison against a satellite retrieval, not independent field validation, bloom detection or held-out-lake validation. The spatial cells are not independent temporal replicates. Monthly composites and reference dates are not simultaneous overpass pairs. Raw WQSF/SCL layers are unavailable for an independent audit of original cloud/shadow screening. Uniform versus reliability-weighted distillation has not yet been isolated. GAN augmentation was not run.
+
+The combined reference parquet was loaded and then filtered; 2025 reference coverage had already been inventoried in the earlier EDA. No 2025 reference rows enter fitting or scoring, no 2025 image pixels were opened, and Clear Lake reserved test data were not used. The complete hypothesis remains unconfirmed: spectral signal is supported and the neural curriculum gain is modest, while simple ridge remains the strongest model.
+
+### Next Session
+
+Retain spectral ridge as the baseline. Prioritize independent field collocations and compatible second-lake evaluation. Add uniform-distillation and shuffled-climate controls before attributing benefits to reliability weighting or climate. Freeze the final protocol before accessing any reserved-year or Clear Lake test data.
+
+**Status:** Baseline comparison completed and documented. No final-test or biological bloom-performance claim is made.
+
+## 8 November 2026 — Robustness Diagnostic and Literature-Informed Session Closure
+
+### Objective
+
+Evaluate the proposed extended-fitting/posthoc-decomposition idea within a fixed budget, and refine the next experiment using methods from medical imaging.
+
+### Completed
+
+- Reproduced clean predictions from the existing spectral baseline and all four neural variants for three matched seeds.
+- Evaluated predeclared coherent brightness and training-IQR-scaled spectral-noise perturbations on the same water-only 2024 development cohort. Shared identical perturbations and noise draws across methods.
+- Trained three larger image-only networks for 3,000 fixed updates, recorded early/late errors, and compared training-only nuisance-subspace removal against original-head, full-latent refitted-head and random-subspace controls.
+- Saved complete metrics, perturbation inputs, histories, checkpoints, verification artifacts and one reviewed diagnostic figure in results/30_robustness/. Saved Scripts 30 and 31 in scripts/.
+- Reviewed primary literature on task-anchored cardiac decomposition (SDNet), uncertainty-aware mean teachers and weakly supervised pathology aggregation (CLAM). Recorded an application-specific, staged protocol in results/30_robustness/32_literature_refined_plan.md.
+
+### Results
+
+Against the same full-latent ridge-head control, nuisance removal lowered combined-stress prediction drift by 35.83% but increased combined-stress chlorophyll-reference MSE by 5.77%; clean MSE decreased by 5.91%. The nuisance-removed model did not consistently outperform its original neural prediction head. Stability alone therefore did not establish useful factor separation or improved prediction.
+
+Longer fitting reduced training and development error in all three seeds. The selected budget did not demonstrate progressive overfitting, and no claim is made that decomposition rescued a memorizing model. These findings justify revising the experiment, rather than extending the same unconstrained projection approach.
+
+### Validation and Limitations
+
+Recomputed summary metrics from saved monthly records, verified identical cohort counts and perturbations, checked finite metrics and reproduced existing clean predictions. Verified the earlier baseline artifact hashes remained unchanged. Perturbation scales, normalization, latent bases and refitted heads used training years only.
+
+The 2024 cohort has already been used for model comparisons; this is exploratory development stress testing. Perturbations act on aggregated spectral features and are not a calibrated cloud, atmospheric or sensor-error model. Treating the reference label as invariant is an assumption. Reducing latent sensitivity can remove task information, and synthetic changes can accidentally correct model bias. 2025 image/target fitting or scoring and Clear Lake reserved data were not accessed. Biological HAB detection and unseen-lake generalization remain unvalidated.
+
+### Refined Next Experiment
+
+Prioritize task-preserving teacher–student consistency, comparing supervised training, augmentation alone, uniform consistency and reliability-guided consistency separately. Check whether teacher uncertainty predicts held-out training-year error before using it as a weight. Include spectral ridge and ratio-invariant NDCI controls. Require justified nuisance transformations and joint clean/stressed accuracy gates before adding decomposition. Future decomposition must preserve chlorophyll prediction while learning known acquisition variation; spatial weak supervision is a later step when reference support and data coverage permit it.
+
+The medicine-inspired protocol is proposed, not trained. It includes year-held-out decisions within the development training period, matched budgets, explicit advancement thresholds and a stop rule. Paper results from medical tasks are not treated as evidence of gains on this dataset.
+
+### Check-In Status
+
+The session adds a cleaned and audited spectral dataset, water-only chlorophyll-reference prediction, controlled component comparisons and a robustness diagnostic to the earlier climate-recoverability work. These are sufficient for a progress check-in with explicit limitations. Field validation, held-out-lake testing, isolated climate/reliability controls and confirmation of the complete project hypothesis remain outstanding. No additional presentation edits were made during this session.
+
+**Status:** Session closed. Completed work, negative findings and a literature-informed next-experiment protocol are saved. Further training awaits the stated data and assumption checks.
+
+## 8 November 2026 — Check-In Presentation Update Prepared
+
+### Objective
+
+Prepare a concise, evidence-based update for the existing Canva presentation, including a qualified assessment of the hypothesis.
+
+### Completed
+
+Recomputed baseline scores from saved evaluation predictions and confirmed agreement with the existing report. Prepared presentation-sized baseline/seed-comparison, water-only chlorophyll-reference maps and decomposition tradeoff figures. The five proposed pages cover hypothesis status, baseline results, lake-only maps, robustness limitations and a literature-informed next experiment. Preserved the deck's table style, colours and dimensions in the review previews. Local presentation integrity, layout and import checks passed; all five previews were visually reviewed.
+
+### Claim Boundaries
+
+The status slide supports spectral-reference signal and a modest full-pipeline gain over the supervised neural baseline. Climate/decomposition benefit remains unestablished, simple spectral ridge remains strongest on clean data, and field HAB detection/unseen-lake transfer remain unvalidated. Robustness figures explicitly show that lower drift coincided with higher combined-stress error. Literature-inspired models are labelled proposed rather than completed.
+
+### Current Status
+
+The existing Canva design has 39 pages. Five reviewed pages are prepared for append as pages 40–44; the three evidence figures are uploaded. The connector requires explicit approval of the previews and page operations before insertion and saving. No existing deck pages have been changed. Review artifacts and pending-operation details are in results/33_checkin_update/.
+
+## 8 November 2026 — Presentation Saved and Session Closed
+
+### Objective
+
+Finalize the approved check-in update in the existing shared presentation and close the day's work with a complete experimental record.
+
+### Completed
+
+Appended the five reviewed slides directly to the existing Canva presentation as pages 40–44: current hypothesis evidence, lake-only baseline and curriculum results, water-only chlorophyll-reference maps, the decomposition robustness tradeoff, and the literature-informed next experiment with remaining validation requirements. Imported the exact reviewed slide file, including its source notes, rather than modifying existing team pages. The presentation now contains 44 pages.
+
+### Validation
+
+Confirmed that all original 39 page identifiers and their order were preserved. Read back the saved titles, table content, quantitative results, figure captions and source notes. The local five-slide review file passed integrity, layout and import validation, and every local preview was visually reviewed. Baseline chart values were independently recomputed from saved predictions; the maps and robustness comparison retain their existing verified inputs. No model was retrained during presentation finalization.
+
+### Scientific Position
+
+The slides support useful spectral information for the selected satellite chlorophyll-reference task and a modest full-pipeline improvement over the supervised neural baseline. They also retain the findings that simple spectral ridge is strongest on clean development data, climate/decomposition value is not established, and lower nuisance sensitivity did not imply better stressed prediction accuracy. Field HAB detection, harmfulness, segmentation accuracy and unseen-lake transfer remain unvalidated. The medicine-inspired next experiment is explicitly proposed, not completed. Reserved evaluation data were not accessed.
+
+### Next Session
+
+Follow the prerequisite checks and controlled comparisons in results/30_robustness/32_literature_refined_plan.md. Verify task-preserving acquisition variations and the relationship between teacher uncertainty and held-out error before initiating further training. Prioritize independent field references and a compatible second-lake evaluation.
+
+**Status:** Session closed. Experiments, figures, presentation updates, limitations and next steps are saved in the established scripts, results and log folders.

@@ -1,0 +1,15 @@
+{
+  "source_dataset_sha256": "e3c355f290a0857f7eae4eee4797b79a86d27e20a2ecf46003b32161b8d5b21f",
+  "source_2024_predictions_reproduced": true,
+  "same_perturbations_every_model": true,
+  "finite_metrics": true,
+  "all_expected_months_each_condition": true,
+  "2025_and_clear_lake_accessed": false,
+  "overfit_diagnosis_not_assumed": true,
+  "training_environment": {
+    "python": "3.11.16 | packaged by conda-forge | (main, Sep  2 2026, 23:31:17) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.4.6",
+    "platform": "Windows-10-10.0.26300-SP0"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "spectral_ridge_reduction_vs_training_mean_pct": 42.75210054573907,
+  "curriculum_reduction_vs_supervised_pct": 3.6559746554661987,
+  "curriculum_mse_above_spectral_ridge_pct": 9.777719649507555,
+  "curriculum_seed_wins": 4,
+  "curriculum_month_wins": 4,
+  "paired_month_bootstrap_gain_95pct_interval": [
+    0.9176114695637875,
+    6.6088893854529545
+  ],
+  "bootstrap_caveat": "Exploratory only: five temporally dependent months; seeds are not independent datasets",
+  "checks": {
+    "unique_samples": true,
+    "disjoint_month_splits": true,
+    "2025_excluded_from_samples": true,
+    "same_evaluation_cells_every_method_seed": true,
+    "finite_predictions": true,
+    "recomputed_log_mse_matches_summary": true,
+    "no_duplicate_image_arrays": true
+  }
+}

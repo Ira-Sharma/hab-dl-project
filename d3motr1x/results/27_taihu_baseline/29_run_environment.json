@@ -1,0 +1,22 @@
+{
+  "python": "3.11.16 | packaged by conda-forge | (main, Sep  2 2026, 23:31:17) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\auniy\\anaconda3\\envs\\physiodecomp\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.14.1",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.1",
+    "pyarrow": "25.0.0"
+  },
+  "final_script_sha256": {
+    "27_taihu_lake_only_dataset.py": "de0fc9eb3ba6268bec586752fe499d1e62a74e973022efc45a56e1330ec9d74a",
+    "28_taihu_hypothesis_baseline.py": "70c45a028a0d295a9844553553b1fc2104ac5edf4f38c6442ac8d4b67793924f",
+    "29_taihu_baseline_report.py": "d9fe6033b63b87b7d689663737776711e2f1faf9b0d8f8de73e55c10295abbbe"
+  },
+  "training_command": "physiodecomp/python.exe scripts/28_taihu_hypothesis_baseline.py; PATH includes physiodecomp/Library/bin",
+  "evaluation_policy": "2024 development evaluation only; fixed configuration, no search or early stopping",
+  "steps_per_model": 600,
+  "num_models": 20
+}
