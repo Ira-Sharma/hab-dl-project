@@ -7,7 +7,7 @@
 **Completed**
 - Reviewed the repository structure and alignment scripts, reports, issue file, and log.
 - Traced RGB-to-heatmap generation, HAEDAT mapping, and climate feature generation to source code.
-- Recorded label provenance, metadata conflict, climate coverage, and target-leakage limitations in `reports/data_understanding_01.md`.
+- Recorded label provenance, metadata conflict, climate coverage, and target-leakage limitations in [`checkin1/reports/data_understanding_01.md`](../checkin1/reports/data_understanding_01.md).
 
 **Current conclusion**
 - The repository's RGB heatmaps are derived from the same RGB input, and HAEDAT is regional/historical metadata; neither is independent pixel-level HAB ground truth.

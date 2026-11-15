@@ -2,17 +2,22 @@
 
 To establish what the checked-in data can and cannot support before fitting a model.
 
-## Clear Lake multimodal data — 2021–2025
+## Check-in 1 — SIT-FUSE physics pilot
 
-- **[Dataset download, file guide and downloader instructions](clear_lake/README.md)**
-- **[Data-only Clear Lake downloader](clear_lake/ClearLake_pipeline.py)**
-- **[Preliminary H1 results and limitations](reports/clear_lake_preliminary_2026-11-06.md)**
+- [Physics-track notebook](checkin1/HAB_physicstrack.ipynb)
+- [Data understanding](checkin1/reports/data_understanding_01.md)
+
+## Check-in 2 — Clear Lake multimodal data — 2021–2025
+
+- **[Dataset download, file guide and downloader instructions](checkin2/clear_lake/README.md)**
+- **[Data-only Clear Lake downloader](checkin2/clear_lake/ClearLake_pipeline.py)**
+- **[Preliminary H1 results and limitations](checkin2/reports/clear_lake_preliminary_2026-11-06.md)**
 
 The shared package contains 60 monthly selected Sentinel-2 acquisitions, weather context and available field records. The large ZIP is on Drive; it is not stored in Git. NDCI masks remain exploratory proxy labels. The downloader contains no mask generation, hypothesis analysis or model training.
 
 ## Earlier RGB study
 
-- [Data understanding](reports/data_understanding_01.md)
+- [Data understanding](checkin1/reports/data_understanding_01.md)
 - The current RGB/heatmap collection is useful for image and representation experiments, but its heatmaps are RGB-derived pseudo-targets, not independent HAB labels. A genuine segmentation claim needs independent masks or validated observations.
 
 ## Planned sequence
