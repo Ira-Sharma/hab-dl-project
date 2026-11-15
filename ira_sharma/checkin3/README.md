@@ -1,7 +1,7 @@
 # BloomWatch · Check-in 3
 **Ira Sharma — Deep Learning Course Project**
 
-[Written PDF report with all eight figures](BloomWatch_Checkin3_Report.pdf) · [Code and output upload guide](CODE_UPLOAD_GUIDE.md)
+[Written PDF report with all eight figures](BloomWatch_Checkin3_Report.pdf)
 
 ## 1. Five-region data exploration
 
