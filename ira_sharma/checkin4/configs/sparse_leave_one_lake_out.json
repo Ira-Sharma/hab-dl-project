@@ -1,0 +1,171 @@
+{
+  "name": "sparse_leave_one_lake_out",
+  "scope": "0.1% fixed training proxy labels. Dense proxy validation/test. LOLO is a single-seed pilot. Repeat execution and confirmation remain separate tables.",
+  "jobs": [
+    {
+      "split": "leave_one_lake_out",
+      "lake": "clear_lake",
+      "method": "Baseline",
+      "lambda": 0,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "clear_lake",
+      "method": "H2",
+      "lambda": 0.1,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "clear_lake",
+      "method": "H3",
+      "lambda": 3,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "dianchi_lake",
+      "method": "Baseline",
+      "lambda": 0,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "dianchi_lake",
+      "method": "H2",
+      "lambda": 0.1,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "dianchi_lake",
+      "method": "H3",
+      "lambda": 3,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "northern_lake_okeechobee",
+      "method": "Baseline",
+      "lambda": 0,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "northern_lake_okeechobee",
+      "method": "H2",
+      "lambda": 0.1,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "northern_lake_okeechobee",
+      "method": "H3",
+      "lambda": 3,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "northern_taihu",
+      "method": "Baseline",
+      "lambda": 0,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "northern_taihu",
+      "method": "H2",
+      "lambda": 0.1,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "northern_taihu",
+      "method": "H3",
+      "lambda": 3,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "western_lake_erie",
+      "method": "Baseline",
+      "lambda": 0,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "western_lake_erie",
+      "method": "H2",
+      "lambda": 0.1,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "western_lake_erie",
+      "method": "H3",
+      "lambda": 3,
+      "loss_family": "BCE",
+      "condition": "sparse0.001",
+      "seed": 1,
+      "epochs": 16,
+      "checkpoints": []
+    }
+  ]
+}

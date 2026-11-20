@@ -1,0 +1,8103 @@
+{
+  "already_seen": [
+    42,
+    7,
+    21
+  ],
+  "arms": {
+    "Baseline": "Ira's U-Net and loss family (LOLO BCE; per_lake/yearwise BCE+Dice), no prior",
+    "H2": "Ira's H2 smoothness prior at her Batch 2 lambda",
+    "H3": "Ira's H3 reflectance-guided prior at her Batch 2 lambda"
+  },
+  "band_set": "no_B4B5",
+  "checkpoint_states": "At epoch E: 'best_so_far' = best validation epoch up to E (earliest wins ties), exactly what an E-epoch run returns (constant learning rate, no schedule); 'current' = the model after epoch E (no early stopping). Test (and LOLO dev) per-scene counts at cutoff 0.50.",
+  "checkpoints": [
+    2,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "deadline_minutes": 170.0,
+  "epochs": {
+    "leave_one_lake_out": 32,
+    "per_lake": 64,
+    "yearwise": 64
+  },
+  "ira_lambda": {
+    "leave_one_lake_out": {
+      "H2": 0.1,
+      "H3": 3.0
+    },
+    "per_lake": {
+      "H2": 0.3,
+      "H3": 0.1
+    },
+    "yearwise": {
+      "H2": 0.3,
+      "H3": 0.3
+    }
+  },
+  "jobs": [
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 16,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 17,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 18,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 19,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 20,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 22,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 23,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 0.1,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32
+        ],
+        "epochs": 32,
+        "lam": 3.0,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.1,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.0,
+        "method": "Baseline",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H2",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ],
+        "epochs": 64,
+        "lam": 0.3,
+        "method": "H3",
+        "seed": 24,
+        "use_target": false,
+        "warmup": 0
+      }
+    ]
+  ],
+  "kind": "Ira's Batches 4-5, extended: training length (descriptive curves) and many seeds (two confirmatory families)",
+  "order": "Seed-major; within a seed LOLO, per_lake, yearwise; lakes in fixed order. A bundle = Baseline/H2/H3 of one (protocol, lake, seed). No bundle starts after the deadline; a seed cut off by it counts only through its complete (lake, seed) bundles.",
+  "primary_endpoint": "Per protocol and arm: equal-weight mean over lakes of pooled test macro-F1 (cutoff 0.50, best_so_far state) at checkpoint E, averaged over seeds; paired with the same-seed Baseline.",
+  "run_tag": "b3",
+  "seeds": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24
+  ],
+  "stage": "EPOCHS",
+  "tests": "H2 vs Baseline and H3 vs Baseline per protocol: two-sided sign-flip test of the mean paired lake x seed difference in test macro-F1 (exact up to 40 pairs, else Monte Carlo with 10^6 draws, seed 20261120); Holm within family; alpha 0.05. Family \"Batch 5\" (6 tests): E = 16, seeds not in already_seen. Family \"long training\" (6 tests): E = 64 (LOLO 32), all seeds. Only complete (lake, seed) bundles count. Everything else (curves, best-so-far vs current, prior share of the loss, roughness, per-lake results, seed spread) is descriptive."
+}

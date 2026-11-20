@@ -24,3 +24,7 @@ The shared package contains 60 monthly selected Sentinel-2 acquisitions, weather
 5. Add spectral and environmental consistency only when the required calibrated inputs and temporal matches are available.
 6. Treat physically constrained adversarial robustness as a later extension.
 
+
+## Check-in 4: five-lake spatial-loss study
+
+[Complete experiment story, task-specific code, results and figures](checkin4/README.md)

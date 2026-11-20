@@ -1,0 +1,107 @@
+[
+  {
+    "split": "per_lake",
+    "lake": "clear_lake",
+    "scene": "ClearLake_pilot_60m_20240806_4f0763ae",
+    "source": "archived_matched_error_maps/clear_lake_seed1_ClearLake_pilot_60m_20240806_4f0763ae.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "per_lake",
+    "lake": "dianchi_lake",
+    "scene": "dianchi_S2_60m_20241216_d9dbf945",
+    "source": "archived_matched_error_maps/dianchi_lake_seed1_dianchi_S2_60m_20241216_d9dbf945.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "per_lake",
+    "lake": "northern_lake_okeechobee",
+    "scene": "okeechobee_S2_60m_20230311_f6d5f416",
+    "source": "archived_matched_error_maps/northern_lake_okeechobee_seed1_okeechobee_S2_60m_20230311_f6d5f416.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "per_lake",
+    "lake": "northern_taihu",
+    "scene": "taihu_S2_60m_20250206_e912c636",
+    "source": "archived_matched_error_maps/northern_taihu_seed1_taihu_S2_60m_20250206_e912c636.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "per_lake",
+    "lake": "western_lake_erie",
+    "scene": "erie_S2_60m_20240915_fcbf01f6",
+    "source": "archived_matched_error_maps/western_lake_erie_seed1_erie_S2_60m_20240915_fcbf01f6.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "yearwise",
+    "lake": "clear_lake",
+    "scene": "ClearLake_pilot_60m_20250925_b46b8628",
+    "source": "archived_matched_error_maps/clear_lake_seed1_ClearLake_pilot_60m_20250925_b46b8628.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "yearwise",
+    "lake": "dianchi_lake",
+    "scene": "dianchi_S2_60m_20251024_1183a629",
+    "source": "archived_matched_error_maps/dianchi_lake_seed1_dianchi_S2_60m_20251024_1183a629.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "yearwise",
+    "lake": "northern_lake_okeechobee",
+    "scene": "okeechobee_S2_60m_20250914_ae4b9df6",
+    "source": "archived_matched_error_maps/northern_lake_okeechobee_seed1_okeechobee_S2_60m_20250914_ae4b9df6.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "yearwise",
+    "lake": "northern_taihu",
+    "scene": "taihu_S2_60m_20251009_d0511594",
+    "source": "archived_matched_error_maps/northern_taihu_seed1_taihu_S2_60m_20251009_d0511594.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "yearwise",
+    "lake": "western_lake_erie",
+    "scene": "erie_S2_60m_20250801_aa72c0d6",
+    "source": "archived_matched_error_maps/western_lake_erie_seed1_erie_S2_60m_20250801_aa72c0d6.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "leave_one_lake_out",
+    "lake": "clear_lake",
+    "scene": "ClearLake_pilot_60m_20250702_5699e3a3",
+    "source": "archived_matched_error_maps/clear_lake_seed1_ClearLake_pilot_60m_20250702_5699e3a3.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "leave_one_lake_out",
+    "lake": "dianchi_lake",
+    "scene": "dianchi_S2_60m_20250714_b21f7592",
+    "source": "archived_matched_error_maps/dianchi_lake_seed1_dianchi_S2_60m_20250714_b21f7592.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "leave_one_lake_out",
+    "lake": "northern_lake_okeechobee",
+    "scene": "okeechobee_S2_60m_20250308_03d77e34",
+    "source": "archived_matched_error_maps/northern_lake_okeechobee_seed1_okeechobee_S2_60m_20250308_03d77e34.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "leave_one_lake_out",
+    "lake": "northern_taihu",
+    "scene": "taihu_S2_60m_20250904_0d9f4eb1",
+    "source": "archived_matched_error_maps/northern_taihu_seed1_taihu_S2_60m_20250904_0d9f4eb1.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  },
+  {
+    "split": "leave_one_lake_out",
+    "lake": "western_lake_erie",
+    "scene": "erie_S2_60m_20250902_8e566627",
+    "source": "archived_matched_error_maps/western_lake_erie_seed1_erie_S2_60m_20250902_8e566627.png",
+    "selection": "second stored scene key; fixed across arms, no selection by gain"
+  }
+]

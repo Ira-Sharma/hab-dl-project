@@ -1,0 +1,8 @@
+{
+  "syntax": "pass",
+  "split_manifests": 15,
+  "unit_tests": 6,
+  "scientific_definition_ast_parity": 31,
+  "gpu_training_of_refactor": "not performed",
+  "analysis_and_figures": "executed successfully"
+}

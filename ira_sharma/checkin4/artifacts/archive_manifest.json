@@ -1,0 +1,79 @@
+{
+  "archive_name": "results_and_figures.zip",
+  "archive_sha256": "4a96a7d60b3d99e99d97716258c475a7f8c2f0536d5e04483fe441637ef4de4e",
+  "archive_size_bytes": 56888406,
+  "archived_files": 919,
+  "parts": [
+    {
+      "file": "results_and_figures.zip.part001",
+      "size_bytes": 4194304,
+      "sha256": "6dcd51534037bea9fa151fc0ed7b92b8a70f39195fa80023d6b13af67b4ca05b"
+    },
+    {
+      "file": "results_and_figures.zip.part002",
+      "size_bytes": 4194304,
+      "sha256": "2d8f6dd5df0290fd2f70b11c87857e192b241b908c14d66dea9f4579d5ae2248"
+    },
+    {
+      "file": "results_and_figures.zip.part003",
+      "size_bytes": 4194304,
+      "sha256": "3286d938bbc3ed5b6b4c2a1a737138f0231613c305763cc86a3d5fe231f4f2c9"
+    },
+    {
+      "file": "results_and_figures.zip.part004",
+      "size_bytes": 4194304,
+      "sha256": "2f8ff0d5bfdcd1d379aa8181fd32a33ec0be114eb0e670cb64fd89757606d591"
+    },
+    {
+      "file": "results_and_figures.zip.part005",
+      "size_bytes": 4194304,
+      "sha256": "4942e881cea8eafa29b19762679caf14df1fa3d4282334d77403c76ae5d13628"
+    },
+    {
+      "file": "results_and_figures.zip.part006",
+      "size_bytes": 4194304,
+      "sha256": "adf904af940b9783a310605526c88f9febadcec52ad912f2030edc93f55a2448"
+    },
+    {
+      "file": "results_and_figures.zip.part007",
+      "size_bytes": 4194304,
+      "sha256": "d6d16194d06a2048b6d914ce530d2413bd1b67cc9d4d3da1101e96c3c26edca1"
+    },
+    {
+      "file": "results_and_figures.zip.part008",
+      "size_bytes": 4194304,
+      "sha256": "105e6b9586b1aae364cde1cf3eb7843dbc38da82773fdb0ac82db5ba948a2018"
+    },
+    {
+      "file": "results_and_figures.zip.part009",
+      "size_bytes": 4194304,
+      "sha256": "7e2d69bbd2246437ea947881612b032903a9184f8dae8aee39651a090dc686ee"
+    },
+    {
+      "file": "results_and_figures.zip.part010",
+      "size_bytes": 4194304,
+      "sha256": "192464c2862e2acc999cf44d283c3e3190fa21a09e68b99515938d51e1ede950"
+    },
+    {
+      "file": "results_and_figures.zip.part011",
+      "size_bytes": 4194304,
+      "sha256": "2e8cb42bd51cc428ba79ccb8f964dee33fff7f840de6ae9e39f1356b071061c3"
+    },
+    {
+      "file": "results_and_figures.zip.part012",
+      "size_bytes": 4194304,
+      "sha256": "3149d7124b1ca533c95677913218db9cfa90673658ea440f46dde08a73466e3c"
+    },
+    {
+      "file": "results_and_figures.zip.part013",
+      "size_bytes": 4194304,
+      "sha256": "3a9dc6d9ec7269ebf372c0d012b075992ee590fd1d33e6b5ba737e8a664e8f80"
+    },
+    {
+      "file": "results_and_figures.zip.part014",
+      "size_bytes": 2362454,
+      "sha256": "ca657394cd2893e24e7bef84da2954d4172b3d388e09615d06f18dc856b158ed"
+    }
+  ],
+  "scope": "All recorded result CSV/JSON tables, dense run histories, reporting charts, and supplied sparse qualitative panels/probability arrays; raw rasters and checkpoints excluded."
+}

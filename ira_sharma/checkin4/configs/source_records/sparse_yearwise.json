@@ -1,0 +1,21 @@
+{
+  "condition": "sparse0.001",
+  "split": "yearwise",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "epochs": 16,
+  "weights": {
+    "Baseline": 0,
+    "H2": 1,
+    "H3": 1
+  },
+  "status": "multi-seed rerun"
+}

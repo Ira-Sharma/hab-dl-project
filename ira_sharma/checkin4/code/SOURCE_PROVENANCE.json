@@ -1,0 +1,230 @@
+{
+  "implementation": "Extracted from the executed shared study implementation. Modular publication refactor; not a new GPU execution.",
+  "function_records": [
+    {
+      "module": "reference_masks.py",
+      "definition": "read_ndci",
+      "original_function_sha256": "3e2bb8b457d309b5e2079ba7bd99c24c4d50009b96f10c7218139858eb6f51a4",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "reference_masks.py",
+      "definition": "scene_rng",
+      "original_function_sha256": "9eb40de3f533798d8ea95d3ec100b5e9795f1076b6588640ef250c53ab41c7f8",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "reference_masks.py",
+      "definition": "sparse_labels",
+      "original_function_sha256": "6f5aa2a58ae8dfd36af17a6ad76ace76884114eb016536f17781b7fd4452c147",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "reference_masks.py",
+      "definition": "noisy_image",
+      "original_function_sha256": "64a276113b75a9703b91c7a95c95bf599d0d01a5383136f489b96c95be1ec7f7",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "reference_masks.py",
+      "definition": "block_majority",
+      "original_function_sha256": "0da4689bd60b49f43efe0f46f7c292b30e7e645e14e09480984a98e9232f7dca",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "reference_masks.py",
+      "definition": "few_subset",
+      "original_function_sha256": "cbde3582a99c6ea797429e59958d9849aec75d6b3e38bb3a5a4695d8068e9999",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "data.py",
+      "definition": "load_scene",
+      "original_function_sha256": "1b2afe6a9e7b40e48df814d8baa48a519ea68a4d2f5b0126b45e2a61c2f6c853",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "data.py",
+      "definition": "load_manifests",
+      "original_function_sha256": "ab6b88383fafa21da2d5ca462d952c87ae5b869b0637e98b1630668a085e0bfa",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "data.py",
+      "definition": "mask_gate",
+      "original_function_sha256": "e0fa7697a00e586da6b4d26eb3931dfd11fed9583712136efed3098425b897e0",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "data.py",
+      "definition": "Fold",
+      "original_function_sha256": "f7b8624cbf24950229caf1a0b30df7404ad0f21465fdc145366dea6ceb088607",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "data.py",
+      "definition": "RandomWaterCrops",
+      "original_function_sha256": "4f4b67c458660a42d34c30b72fcb848fedea2d14d629aceeea50d18d00730a49",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "model.py",
+      "definition": "UpBlock",
+      "original_function_sha256": "4787c27b18fd72314c76c96dcf906a4c2a52afe661d8874d065d41ffffcb7ded",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "model.py",
+      "definition": "BloomUNet",
+      "original_function_sha256": "add9eff159cb0e82cf90f8bc09fdcf2fcec100a1f9f2b3247a8f1c17c5568d62",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "model.py",
+      "definition": "initial_state",
+      "original_function_sha256": "b1f28fda8076393da205f8ff880fa8a2260652ac7384190496577164df2d49f6",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "model.py",
+      "definition": "check_init_identity",
+      "original_function_sha256": "d038e2ec483d7eab5ce378411cd71b078a0cefdcd1fafbc10d77163928b08d19",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "losses.py",
+      "definition": "bce_dice_loss",
+      "original_function_sha256": "724b717a558cba273391355265b0ae6b418134e12483c46f427ad25fec9161db",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "losses.py",
+      "definition": "bce_loss",
+      "original_function_sha256": "a2bfc40b2977c049d9a44ff991abccc492e9bc6232efe1c74242db5becfc1522",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "losses.py",
+      "definition": "spatial_penalty",
+      "original_function_sha256": "a097c3148cda8b6472fa7dce384b5a1a61d1bd18ffe4a76d887adbe08a64ace4",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "test_metrics",
+      "original_function_sha256": "bae9326621f595ab9c553f2bc45a9ae20dcb95391e6079f2bd37cc694d1229f5",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "water_boundary",
+      "original_function_sha256": "33a3818c23ca6d00da8e0c0f4fedc499706d794380addcb82542674540fba2cf",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "scene_boundary_f1",
+      "original_function_sha256": "217e826a5472b1d71425826a8835111dd3601cf7539adacf24c494545397c284",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "scene_probabilities",
+      "original_function_sha256": "c3770cd91cd8df226749d0d8be5c3c0a80a53465295fd62804ed443ca25afd51",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "eval_items",
+      "original_function_sha256": "c14ae2b21b3b54b87cd5dd5e9c2fee547e2085526828f1154c4bde56c298d78a",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "item_probabilities",
+      "original_function_sha256": "b4c80f2758d2be2c453827c82771e16f215044c8df0da59cec5a57569b3ef46f",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "roughness_terms",
+      "original_function_sha256": "f31959243c822a09d5328b875743bd9afbc7722b292214b89306af0eaa6d258b",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "validate_full_scenes",
+      "original_function_sha256": "71543f07e6301dad3e4e71476a0db4a8f920160a8299d8cb1390147c9c69d442",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "scene_counts",
+      "original_function_sha256": "1d866cadfb0342b38d117f8c89ec359698ddde60c30239ca1178899768b4473b",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "test_full_scenes",
+      "original_function_sha256": "5c9693166f13abc511165c42b83b4e9a3d5f7f1ddf2aa0a37571c45494aed518",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "summarize",
+      "original_function_sha256": "c0f63c0b3d2cc8f83d4af6fe5bf9873bc1821870f1a6bbb7fd80b7f0e5740406",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "evaluation.py",
+      "definition": "checkpoint_counts",
+      "original_function_sha256": "05155a14cb23c8df14a84c76e8ac0f8b4d29a62b69eba603b3528f0884e62a6f",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "training.py",
+      "definition": "set_bn_eval",
+      "original_function_sha256": "f8ca802ac3928919442913d87ad2b2b590e18698797050ccd381b1d23400dce0",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    },
+    {
+      "module": "training.py",
+      "definition": "fit",
+      "original_function_sha256": "8a77baf16f5ca9c87cecd25c0bb50ad0cfadd8c2e0ab13b8297e0dc2f0cfe58d",
+      "source_file_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+      "changes": "Module extraction; comments/docstrings and descriptive text standardized. Numerical operations retained."
+    }
+  ],
+  "training_change": "Added portable atomic epoch checkpoint/resume I/O. Model, loss, optimizer, crop and validation calculations retained."
+}

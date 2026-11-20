@@ -1,0 +1,10 @@
+runs/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+.env
+*token*
+data/
+artifacts/extracted/
+artifacts/results_and_figures.zip

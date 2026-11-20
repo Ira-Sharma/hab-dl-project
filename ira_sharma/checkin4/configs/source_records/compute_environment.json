@@ -1,0 +1,8 @@
+{
+  "device": "Tesla T4",
+  "encoder": "/compute/input/datasets/irasharma/bloomwatch-after-batch3-continuation/bloomwatch_after_batch3_setup_20261118_184218/initial_state.pt",
+  "fingerprint": "adb500fbe632d848bc773e5304e317f3672e4070df41aad73fa02cd06b1d8840",
+  "numpy": "2.1.3",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130"
+}

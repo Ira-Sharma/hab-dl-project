@@ -1,0 +1,14 @@
+{
+  "condition": "sparse0.001",
+  "split": "leave_one_lake_out",
+  "seeds": [
+    1
+  ],
+  "epochs": 16,
+  "weights": {
+    "Baseline": 0,
+    "H2": 0.1,
+    "H3": 3
+  },
+  "status": "exploratory pilot"
+}

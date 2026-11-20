@@ -1,0 +1,86 @@
+{
+  "annotation_masks": "Exact confirmation filename-keyed Bernoulli masks, nested fractions, fixed across training seeds.",
+  "asset_hashes": {
+    "bloomwatch_experiment.py": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+    "exact_statistics.py": "87dd3d426cbf49cfc6340118e2e2966596598953386a7ab876f55debea4006d2",
+    "compute_manifests/leave_one_lake_out/clear_lake/scene_split.csv": "2f1d693f4ae0f95a2794ea32c803f4f9e8771735c0153c979a2dcc6ff9e96f7a",
+    "compute_manifests/leave_one_lake_out/dianchi_lake/scene_split.csv": "a9d39004ef9c8fc0cbfa26604da8996e6cb1eda1cc5e3479e365e6e24db1299e",
+    "compute_manifests/leave_one_lake_out/northern_lake_okeechobee/scene_split.csv": "6f2f52bfce60c04a03b65a198348c74513c6d91017e00eac31e1a5b21bd4a275",
+    "compute_manifests/leave_one_lake_out/northern_taihu/scene_split.csv": "c25d1ccca8f3992e9f48f6de982193bae1b3be40f48dbb7ce531ff7d87bafd97",
+    "compute_manifests/leave_one_lake_out/western_lake_erie/scene_split.csv": "aa2fc94ebabdf2d8509205e7a91246e35f333648e120bc3ed25e12d1e5d54a51",
+    "compute_manifests/per_lake/clear_lake/scene_split.csv": "841ae73c50d9d160bfcf59135e69a3cb5c4b2ae8b8ed4702159d65a3738cabb0",
+    "compute_manifests/per_lake/dianchi_lake/scene_split.csv": "714586d5add6c8f47c037c0a15bf38b2045801ffc631ab2f312c4c3dd943b45c",
+    "compute_manifests/per_lake/northern_lake_okeechobee/scene_split.csv": "c4c21ced37cfff5cc00b2077908bdb9000880acfff5638b7eaa8512466089ba4",
+    "compute_manifests/per_lake/northern_taihu/scene_split.csv": "43b6c6481cdc7a266f28bb354a852cff0d4d5f6672111d955108b6c626bc4b7a",
+    "compute_manifests/per_lake/western_lake_erie/scene_split.csv": "df651cfbda4421ddc89032edf5333f210672d007f27fba7e96e3cca7cf632d4f",
+    "compute_manifests/yearwise/clear_lake/scene_split.csv": "213fc02bc52080a51db515d1bbc951d6298aa6edff36972627c0f01f8b6341f2",
+    "compute_manifests/yearwise/dianchi_lake/scene_split.csv": "6f5e1f2915d78b5eeb4c006f3f0f65ab3e9ae7f62f115b50db49cf6d87f01d93",
+    "compute_manifests/yearwise/northern_lake_okeechobee/scene_split.csv": "db477927e04dcf989541b4621b89ecc74027dc864525c208aeae30086600653b",
+    "compute_manifests/yearwise/northern_taihu/scene_split.csv": "bb6a91d50bde8a76eefb14bf66bcde111983e62afd15b31d3f7d8476eeb03840",
+    "compute_manifests/yearwise/western_lake_erie/scene_split.csv": "b028ede3d40ad018060a5a7faa3126be7a368f85e21d864f434afb22141e9e9d",
+    "sparse_mask_hashes.csv": "4da0083dcc54270e16d90cc3c69b94b9bb12e80e7284b27fc0f10081495d3658"
+  },
+  "case_rule": "Same three pre-existing confirmation case filenames per protocol/lake for every arm and condition.",
+  "checkpoints": "Last epoch includes optimizer and RNG; completed best checkpoints retained only for per-lake 0.1%, seed 1 (15 models).",
+  "conditions": [
+    "sparse0.001",
+    "sparse0.01",
+    "dense"
+  ],
+  "epochs": 16,
+  "extensions": "Dense and 1% matched controls; cross-lake sparse conditions are exploratory.",
+  "intervals": "4000 seed-block bootstrap draws, fixed five lakes; no scene resampling. These differ from confirmation hierarchical intervals.",
+  "lakes": [
+    "clear_lake",
+    "dianchi_lake",
+    "northern_lake_okeechobee",
+    "northern_taihu",
+    "western_lake_erie"
+  ],
+  "loss_family": {
+    "leave_one_lake_out": "BCE",
+    "per_lake": "BCE+Dice",
+    "yearwise": "BCE+Dice"
+  },
+  "ndci_cutoff": 0.1,
+  "primary": "Fixed confirmation implementation; per-lake 0.1% source-aligned confirmation replication.",
+  "probability_cutoff": 0.5,
+  "runner_sha256": "ce909cde7ee973623a6c69339c50876916bf07e000bab84a98c31974d2bc2739",
+  "runs": 1080,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "selection": "Frozen weights; earliest best dense-validation macro-F1; no test-based selection.",
+  "source_sha256": "915070fd1a0410c80c1c00c5b2a2c1834adbc2c36e589112de98cd1c15504566",
+  "splits": [
+    "per_lake",
+    "yearwise",
+    "leave_one_lake_out"
+  ],
+  "statistics": "18 H2/H3-vs-Baseline macro-F1 tests; exact 40-pair sign flips and Holm across all 18. Seed-block sensitivity also Holm across 18. Inference only after all eight complete seed blocks.",
+  "version": "source_aligned_v2_16epochs",
+  "weights": {
+    "leave_one_lake_out": {
+      "Baseline": 0.0,
+      "H2": 0.1,
+      "H3": 3.0
+    },
+    "per_lake": {
+      "Baseline": 0.0,
+      "H2": 0.3,
+      "H3": 1.0
+    },
+    "yearwise": {
+      "Baseline": 0.0,
+      "H2": 1.0,
+      "H3": 1.0
+    }
+  }
+}
