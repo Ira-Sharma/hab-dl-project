@@ -16,3 +16,6 @@ __pycache__/
 *.txt
 d3motr1x/Data/
 .vscode/
+.venv/
+d3motr1x/.cache/
+d3motr1x/results/local_five_lakes/

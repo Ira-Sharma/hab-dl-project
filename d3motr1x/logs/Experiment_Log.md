@@ -613,3 +613,249 @@ The slides support useful spectral information for the selected satellite chloro
 Follow the prerequisite checks and controlled comparisons in results/30_robustness/32_literature_refined_plan.md. Verify task-preserving acquisition variations and the relationship between teacher uncertainty and held-out error before initiating further training. Prioritize independent field references and a compatible second-lake evaluation.
 
 **Status:** Session closed. Experiments, figures, presentation updates, limitations and next steps are saved in the established scripts, results and log folders.
+
+
+---
+
+# 12–21 November 2026 — Final Dataset and Check-In II
+
+## Objective
+
+Establish spectral recoverability, cross-modal information transfer and reliability-aware curriculum learning on the final five-lake dataset.
+
+## Experiments Completed
+
+### Dataset and Evaluation Protocol
+
+- Transitioned from the preliminary RGB/climate dataset to the final multispectral dataset comprising 1,114 acquisitions across five lakes.
+- Established geographically and temporally separated evaluation cohorts.
+
+| Split | Acquisitions |
+|---|---:|
+| Training (2021–2023) | 521 |
+| Validation (2024) | 162 |
+| Seen lakes (2025) | 210 |
+| Unseen lakes (2025) | 46 |
+| Historical geographical holdout | 175 |
+
+- Selected B2, B3, B6, B7, B8 and B11 as predictive inputs.
+- Withheld B4 and B5 for continuous NDCI reference construction.
+- Established water-only evaluation using SCL-based validity masks and NDCI ≥ 0.40 as a high-index proxy.
+
+### Distillation and Curriculum Learning
+
+Implemented image-only and weather-informed teachers, reliability-weighted knowledge transfer, shared representation learning and matched curriculum comparisons.
+
+Unseen-lake MAE:
+
+| Model | MAE |
+|---|---:|
+| Spectral Ridge | 0.09495 |
+| Direct spectral MLP | 0.04819 |
+| Image teacher — shuffled | 0.07077 |
+| Image teacher — reliability-first | 0.06380 |
+| Weather-eligible teacher — shuffled | 0.07110 |
+| Weather-eligible teacher — reliability-first | 0.06252 |
+
+Reliability-first training reduced unseen-lake error by 12.07% relative to shuffled training, with improvements across all five seeds. Teacher selection and weather retention did not demonstrate consistent independent benefits. Direct supervision remained the strongest continuous reconstruction reference.
+
+### Spatial Residual Learning
+
+- Implemented a dilated CNN residual around the frozen spectral MLP.
+- Introduced hotspot-weighted continuous regression.
+- Compared spatial learning against a capacity-comparable pointwise residual.
+- Evaluated continuous reconstruction, high-index reconstruction and hotspot localization.
+- Investigated spectral-band ablation, auxiliary NDCI supervision and selective prediction.
+
+Preliminary results indicated that spatial context was more beneficial for high-index localization than overall reconstruction error.
+
+## Central Research Finding
+
+Spectral information supports continuous NDCI reconstruction across geographically excluded lakes. Curriculum ordering improves the evaluated distillation strategy, although knowledge distillation does not outperform direct supervision.
+
+## Current Limitations
+
+- Independent biological bloom labels remain unavailable.
+- Weather-information retention is not established.
+- Preliminary spatial findings require multi-seed replication.
+- NDCI reconstruction and biological HAB detection remain distinct tasks.
+
+## Next Research Direction
+
+1. Quantify spectral redundancy and directional band recoverability.
+2. Replicate spatial comparisons across multiple seeds.
+3. Evaluate chronological weather information and unified architectures.
+4. Investigate interpretable regression and transferable latent representations.
+
+**Status:** Second check-in completed. Final dataset, evaluation protocol and principal architecture established.
+
+---
+
+# 22–26 November 2026 — Final Experimental Investigation
+
+## Objective
+
+Quantify the contribution, recoverability, interpretability and geographical transferability of spectral, spatial and environmental information through controlled architectural and statistical comparisons.
+
+## Experiments Completed
+
+### Spectral Information Decomposition
+
+- Performed eight-band PCA and directional cross-band reconstruction.
+- Established that three principal components retain 98.23% of training spectral variance.
+- Compared indirect NDCI reconstruction through withheld-band estimation against direct index prediction.
+
+| Method | Unseen MAE |
+|---|---:|
+| Single-band indirect reconstruction | 0.14445 |
+| Six-band indirect reconstruction | 0.07075 |
+| Direct spectral MLP | 0.04834 |
+
+Spectral redundancy does not establish physical equivalence between bands or accurate reconstruction of derived spectral indices.
+
+### Multi-Seed Spatial Benchmark
+
+Evaluated the direct MLP, pointwise residual, spatial CNN, shuffled-context control and scratch U-Net across the geographical holdouts.
+
+| Model | Unseen MAE | High-NDCI MAE | Hotspot IoU |
+|---|---:|---:|---:|
+| Direct MLP | 0.04819 | 0.08836 | 0.33038 |
+| Pointwise residual | 0.04844 | 0.08631 | 0.32634 |
+| Spatial CNN | 0.04781 | 0.08278 | 0.34436 |
+| Shuffled context | 0.04806 | 0.08882 | 0.33358 |
+| U-Net | 0.07415 | 0.12548 | 0.17993 |
+
+The spatial CNN demonstrated improvements in high-index reconstruction and hotspot localization on unseen lakes. Paired acquisition-block intervals excluded zero for these improvements relative to the direct MLP. Historical holdout improvements were limited.
+
+### Temporal and Unified Learning
+
+- Evaluated 7-, 14- and 30-day weather histories using chronological GRU models.
+- Compared historical means, recent weather summaries and shuffled temporal sequences.
+- Implemented a unified architecture combining spectral, spatial, environmental and curriculum-based learning.
+- Evaluated no-weather, mismatched-weather, shuffled-curriculum and randomized-map controls.
+
+Weather history improved selected scene-level coverage estimates but did not consistently improve continuous reconstruction. The unified architecture failed to establish an advantage over the simpler spectral–spatial model.
+
+### Spatial Continuity and Graph Learning
+
+Implemented overlapping cosine-blended inference and an alternative edge-aware graph residual architecture.
+
+Overlapping inference reduced tile-boundary excess by approximately 74% on unseen acquisitions and 72% on the historical holdout without retraining.
+
+Graph message passing improved overall reconstruction relative to its matched pointwise control but did not consistently improve high-index reconstruction. The overlapping CNN was retained as the final architecture.
+
+### Interpretable Regression
+
+Constructed a matched regression dataset comprising 1,140,736 sampled pixels. Investigated spectral, spatial, seasonal and environmental predictors, followed by generalized, dynamic, nonlinear and probabilistic regression.
+
+| Model | Unseen R² | Historical R² |
+|---|---:|---:|
+| Original linear Ridge | 0.518 | 0.626 |
+| Dynamic Ridge | 0.387 | 0.561 |
+| Nonlinear Ridge | 0.714 | 0.770 |
+| Dynamic nonlinear Ridge | 0.666 | 0.728 |
+| Direct MLP | 0.867 | 0.757 |
+
+Nonlinear spectral interactions substantially improved geographical transfer. Context-dependent coefficients improved development fit but weakened transfer relative to fixed nonlinear regression.
+
+Probabilistic modelling demonstrated geographical undercoverage, providing no consistent improvement in uncertainty calibration.
+
+### Shared, Private and Discordant Decomposition
+
+Constructed a 39-dimensional nonlinear image representation and applied weighted CCA to investigate shared environmental and image-derived information.
+
+| Representation | Unseen R² |
+|---|---:|
+| Image latent Z | 0.551 |
+| Z + shared | 0.607 |
+| Z + private | 0.450 |
+| Z + discordance | 0.513 |
+| Z + all context | 0.558 |
+
+Only one of three canonical pairs retained a strong correlation across both geographical holdouts. Shared information improved the latent regression reference, whereas private and discordant corrections weakened transfer. Dimensional compression and independent physical interpretation were not established.
+
+## Central Research Finding
+
+Predictive information is not uniformly transferable across geographical domains. Spectral relationships and nonlinear interactions provide the strongest reconstruction foundation, with spatial context contributing primarily to high-index localization and continuity. Environmental and latent extensions demonstrate conditional rather than universal utility.
+
+---
+
+# 26 November 2026 — Final Experimental and Presentation Closure
+
+## Final Architecture
+
+Retained a frozen spectral MLP with a trainable hotspot-weighted spatial residual and overlapping inference.
+
+| Component | Specification |
+|---|---|
+| Spectral backbone | 6 → 64 → 64 → 1 |
+| Frozen parameters | 4,673 |
+| Trainable spatial parameters | 21,033 |
+| Total parameters | 25,706 |
+| Spatial dilation | 1, 2, 4 |
+| Loss | Hotspot-weighted MSE |
+| Optimizer | AdamW |
+| Spatial learning rate | 0.0005 |
+| Training epochs | 8 |
+| Random seeds | 3 |
+| Training patch | 64 × 64 |
+| Inference core | 48 × 48 |
+| Inference stride | 24 |
+
+## Final Results
+
+| Metric | Permuted map | Final CNN |
+|---|---:|---:|
+| Unseen MAE | 0.07284 | 0.04779 |
+| Unseen high-NDCI MAE | 0.33375 | 0.08250 |
+| Unseen hotspot IoU | 0.08006 | 0.34439 |
+| Historical MAE | 0.08467 | 0.05562 |
+| Historical high-NDCI MAE | 0.30782 | 0.06398 |
+| Historical hotspot IoU | 0.01401 | 0.20903 |
+
+The permuted-map reference was constructed by randomizing the unified model's predictions within each scene, preserving marginal prediction distributions while removing spatial alignment.
+
+## Training Diagnostics and Reproducibility
+
+- Consolidated recorded training objectives, validation trajectories and checkpoint-selection results.
+- Retained individual seed results and paired acquisition-block uncertainty estimates.
+- Prepared architecture diagrams, ablation comparisons, regression coefficients, latent-space diagnostics, reconstruction maps and spatial-continuity figures.
+- Consolidated all final experiments in `Final_Algal_Bloom_Closure(6).ipynb`.
+
+## Final Hypothesis Assessment
+
+| Hypothesis | Assessment |
+|---|---|
+| Spectral information recoverability | Supported |
+| Reliability-first curriculum | Conditionally supported |
+| Distillation superiority | Not established |
+| Spatial context contribution | Supported, with limited historical gains |
+| Environmental information transfer | Inconsistent |
+| Unified architecture superiority | Not established |
+| Nonlinear information recovery | Supported |
+| Compact transferable latent representation | Not established |
+| Shared latent information transfer | Partially supported |
+| Spatial continuity improvement | Supported |
+| Uncertainty calibration improvement | Not established |
+
+## Presentation
+
+Finalized the shared Canva presentation with literature, methodology, architecture, loss function, training diagnostics, quantitative benchmarks, qualitative results, randomized controls, regression analysis, latent decomposition, limitations and methodological discussion.
+
+## Remaining Limitations
+
+- Independent biological validation remains unavailable.
+- Geographical evaluation is restricted to two excluded lakes.
+- Repeated holdout examination makes subsequent extensions exploratory.
+- Physical and causal interpretations of regression coefficients and latent components remain unvalidated.
+- Formal computational runtime benchmarking and guaranteed training convergence are not established.
+
+## End-of-Project Assessment
+
+The completed investigation establishes a controlled framework for examining information recoverability, computational interpretability and geographical transferability in multispectral NDCI reconstruction.
+
+The principal contribution lies in identifying which sources of information improve predictive performance, which relationships remain transferable across geographical domains, and which architectural extensions fail to provide consistent benefits.
+
+The final spectral–spatial architecture represents the empirical outcome of this investigation rather than a predetermined architectural hypothesis.
+
+**Status:** Experimental investigation, final notebook, figures and presentation completed on 26 November 2026. All positive and negative findings consolidated.
