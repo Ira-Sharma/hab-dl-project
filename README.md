@@ -1,5 +1,5 @@
-# BloomWatch: Harmful Algal Blooms Deep Learning Project (`hab-dl-project`)
-
+# BloomWatch: Harmful Algal Blooms Deep Learning Project (`had-dl-project`)
+Team members: Maan Kumawat
 Harmful algal blooms (HABs) are difficult to monitor across diverse lakes and coastal waters because satellite observations are incomplete, labels are sparse or uncertain, and models often fail to transfer across unseen locations.
 
 **Core Research Question:**
