@@ -1,0 +1,4267 @@
+{
+  "band_set": "no_B4B5",
+  "checkpoints": [
+    2,
+    4,
+    8,
+    12,
+    16
+  ],
+  "claude_sparse_lambda": {
+    "leave_one_lake_out": {
+      "H2": 0.1,
+      "H3": 3.0
+    },
+    "per_lake": {
+      "H2": 0.3,
+      "H3": 1.0
+    },
+    "yearwise": {
+      "H2": 1.0,
+      "H3": 1.0
+    }
+  },
+  "crop": {
+    "batch": 32,
+    "crops": 8,
+    "patch": 32
+  },
+  "crop_geometries": {
+    "p32c8b32": [
+      32,
+      8,
+      32
+    ],
+    "p64c2b8": [
+      64,
+      2,
+      8
+    ]
+  },
+  "deadline_minutes": 420.0,
+  "det_warn_only": false,
+  "deterministic": true,
+  "encoder": "r18",
+  "epochs": 16,
+  "evaluation": "Validation (best epoch) and test always use the real dense NDCI >= 0.10 masks at cutoff 0.50; test metrics are never read by any rule. Seed-major order; no new bundle after the deadline; a seed counts only through complete (lake, seed) bundles.",
+  "input_bands": [
+    "B2",
+    "B3",
+    "B6",
+    "B7",
+    "B8",
+    "B11"
+  ],
+  "ira_lambda": {
+    "leave_one_lake_out": {
+      "H2": 0.1,
+      "H3": 3.0
+    },
+    "per_lake": {
+      "H2": 0.3,
+      "H3": 0.1
+    },
+    "yearwise": {
+      "H2": 0.3,
+      "H3": 0.3
+    }
+  },
+  "jobs": [
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "leave_one_lake_out",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_taihu",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "yearwise",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "northern_lake_okeechobee",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 1,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "dianchi_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 2,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "clear_lake",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H2",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.1,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.3,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 1.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 3.0,
+        "loss": "L1",
+        "method": "H3",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ],
+    [
+      "per_lake",
+      "western_lake_erie",
+      {
+        "batch": 32,
+        "checkpoints": [
+          2,
+          4,
+          8,
+          12,
+          16
+        ],
+        "condition": "dense",
+        "crops": 8,
+        "encoder": "r18",
+        "epochs": 16,
+        "lam": 0.0,
+        "loss": "L1",
+        "method": "Baseline",
+        "patch": 32,
+        "seed": 3,
+        "use_target": false,
+        "warmup": 0
+      }
+    ]
+  ],
+  "lambda_grid": [
+    0.1,
+    0.3,
+    1.0,
+    3.0
+  ],
+  "loss_family": {
+    "leave_one_lake_out": "BCE",
+    "per_lake": "BCE+Dice",
+    "yearwise": "BCE+Dice"
+  },
+  "part1_share": 0.5,
+  "primary_endpoint": "Paired lake x seed difference in pooled test macro-F1 (cutoff 0.50) vs the same-seed, same-loss Baseline; exact sign-flip test, Holm within each stage; descriptive otherwise. With 3 seeds, differences below about 0.03 are not resolvable.",
+  "rule": "Resume of LOSS: the runs its deadline cut, same configs, explicit list.",
+  "run_tag": "hpc",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "stage": "C5RESUME"
+}

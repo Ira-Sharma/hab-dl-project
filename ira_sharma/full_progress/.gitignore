@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+runs_local/
+scripts/kaggle/kernels/
+scripts/hpc/logs/

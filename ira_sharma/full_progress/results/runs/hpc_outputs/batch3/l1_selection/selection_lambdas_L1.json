@@ -1,0 +1,102 @@
+{
+  "leave_one_lake_out/L1/H2": {
+    "lambda_by_lake": {
+      "clear_lake": 1.0,
+      "dianchi_lake": 1.0,
+      "northern_lake_okeechobee": 1.0,
+      "northern_taihu": 0.1,
+      "western_lake_erie": 1.0
+    },
+    "nested": true
+  },
+  "leave_one_lake_out/L1/H3": {
+    "lambda_by_lake": {
+      "clear_lake": 0.1,
+      "dianchi_lake": 0.1,
+      "northern_lake_okeechobee": 0.3,
+      "northern_taihu": 0.3,
+      "western_lake_erie": 0.1
+    },
+    "nested": true
+  },
+  "per_lake/L1/H2": {
+    "lambda_by_lake": {
+      "clear_lake": 0.3,
+      "dianchi_lake": 0.3,
+      "northern_lake_okeechobee": 0.3,
+      "northern_taihu": 0.3,
+      "western_lake_erie": 0.3
+    },
+    "means": {
+      "0.1": 0.7682308639578511,
+      "0.3": 0.7693932356782627,
+      "1": 0.7570933367693747,
+      "3": 0.6222741524608287
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "per_lake/L1/H3": {
+    "lambda_by_lake": {
+      "clear_lake": 0.1,
+      "dianchi_lake": 0.1,
+      "northern_lake_okeechobee": 0.1,
+      "northern_taihu": 0.1,
+      "western_lake_erie": 0.1
+    },
+    "means": {
+      "0.1": 0.7737267790433787,
+      "0.3": 0.7664640219024026,
+      "1": 0.7652368175676431,
+      "3": 0.7437485184018994
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "yearwise/L1/H2": {
+    "lambda_by_lake": {
+      "clear_lake": 0.1,
+      "dianchi_lake": 0.1,
+      "northern_lake_okeechobee": 0.1,
+      "northern_taihu": 0.1,
+      "western_lake_erie": 0.1
+    },
+    "means": {
+      "0.1": 0.7152025611487258,
+      "0.3": 0.7105498763344243,
+      "1": 0.7012924255483411,
+      "3": 0.602122378407882
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "yearwise/L1/H3": {
+    "lambda_by_lake": {
+      "clear_lake": 0.1,
+      "dianchi_lake": 0.1,
+      "northern_lake_okeechobee": 0.1,
+      "northern_taihu": 0.1,
+      "western_lake_erie": 0.1
+    },
+    "means": {
+      "0.1": 0.712705730135183,
+      "0.3": 0.7124037627311818,
+      "1": 0.7029239012319581,
+      "3": 0.6713385481041062
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  }
+}

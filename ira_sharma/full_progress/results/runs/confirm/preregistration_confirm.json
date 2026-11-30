@@ -1,0 +1,103 @@
+{
+  "purpose": "Confirm, on fresh seeds, the lake-level H2/H3 gains over the same-loss Baseline found in SPARSE_TA seeds 1-3 (0.1% labels, 16 epochs, r18, 32x32x8, deterministic).",
+  "selection_note": "The cells were picked because they looked best on seeds 1-3 test macro-F1 (17 of 160 lake cells were positive on 3/3 seeds, ~20 expected by chance); seeds 1-3 are therefore NOT used in this test.",
+  "cells": [
+    {
+      "split": "leave_one_lake_out",
+      "lake": "northern_taihu",
+      "loss": "Dice",
+      "method": "H3",
+      "spatial_lambda": 3.0,
+      "seeds_1_3_delta": 0.145
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "northern_taihu",
+      "loss": "Dice",
+      "method": "H2",
+      "spatial_lambda": 0.1,
+      "seeds_1_3_delta": 0.117
+    },
+    {
+      "split": "yearwise",
+      "lake": "dianchi_lake",
+      "loss": "L1",
+      "method": "H2",
+      "spatial_lambda": 1.0,
+      "seeds_1_3_delta": 0.151
+    },
+    {
+      "split": "per_lake",
+      "lake": "dianchi_lake",
+      "loss": "BCE",
+      "method": "H3",
+      "spatial_lambda": 1.0,
+      "seeds_1_3_delta": 0.059
+    },
+    {
+      "split": "per_lake",
+      "lake": "dianchi_lake",
+      "loss": "BCE",
+      "method": "H2",
+      "spatial_lambda": 0.3,
+      "seeds_1_3_delta": 0.051
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "dianchi_lake",
+      "loss": "BCE",
+      "method": "H3",
+      "spatial_lambda": 3.0,
+      "seeds_1_3_delta": 0.055
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "northern_lake_okeechobee",
+      "loss": "Dice",
+      "method": "H3",
+      "spatial_lambda": 3.0,
+      "seeds_1_3_delta": 0.075
+    },
+    {
+      "split": "leave_one_lake_out",
+      "lake": "northern_lake_okeechobee",
+      "loss": "BCE+Dice",
+      "method": "H2",
+      "spatial_lambda": 0.1,
+      "seeds_1_3_delta": 0.052
+    },
+    {
+      "split": "yearwise",
+      "lake": "western_lake_erie",
+      "loss": "Dice",
+      "method": "H2",
+      "spatial_lambda": 1.0,
+      "seeds_1_3_delta": 0.051
+    },
+    {
+      "split": "yearwise",
+      "lake": "western_lake_erie",
+      "loss": "BCE+Dice",
+      "method": "H3",
+      "spatial_lambda": 1.0,
+      "seeds_1_3_delta": 0.045
+    }
+  ],
+  "seeds": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "primary_hardware": "Kaggle 2xT4, kernel irasharma/bloomwatch-c5-confirm (cells at their original lambda)",
+  "secondary": "Plaksha HPC RTX 1g.24gb: the other lambdas in [0.1, 0.3, 1.0, 3.0] with their own Baselines; exploratory, reported with all lambdas shown, no lambda picked on test.",
+  "endpoint": "held-out test macro-F1 at cutoff 0.50 (pooled over the fold test scenes), H minus same-seed same-loss Baseline",
+  "test": "exact one-sided sign-flip test over the 8 seed differences (H1: H > Baseline), Holm over the 10 primary cells; paired t-test and mean +- SD reported alongside",
+  "decision": "A cell is confirmed if its Holm-adjusted one-sided p < 0.05. Otherwise it is reported as not confirmed. All 10 cells are reported either way.",
+  "jobs_primary": 144,
+  "jobs_lambda": 304
+}

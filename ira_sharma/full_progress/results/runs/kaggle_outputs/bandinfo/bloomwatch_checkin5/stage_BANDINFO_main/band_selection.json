@@ -1,0 +1,14 @@
+{
+  "band_set": "no_B4B5",
+  "dropped": [],
+  "full_input_ndci_gbm_test_r2": {
+    "clear_lake": 0.7300089943121643,
+    "dianchi_lake": 0.6964724265987037,
+    "northern_lake_okeechobee": 0.6138536954694155,
+    "northern_taihu": 0.7858891534468506,
+    "western_lake_erie": 0.837005409346373
+  },
+  "reasons": {},
+  "reconstructs_ndci": false,
+  "rule": "An input band leaks if, alone, it explains >= 98% of B4 or B5 (linear R2 on held-out 2025 pixels) in >= 3/5 lakes. In addition, if the six inputs reconstruct NDCI itself (gradient-boosting R2 on held-out pixels) >= 0.95 in >= 3/5 lakes, the input whose removal lowers that R2 most is dropped. At most 2 bands are dropped. High but sub-threshold correlation is expected physics (neighbouring bands), not leakage, and is reported descriptively."
+}

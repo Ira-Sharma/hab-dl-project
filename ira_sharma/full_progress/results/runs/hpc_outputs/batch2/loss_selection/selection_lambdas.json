@@ -1,0 +1,202 @@
+{
+  "leave_one_lake_out/BCE+Dice/H2": {
+    "lambda_by_lake": {
+      "clear_lake": 0.3,
+      "dianchi_lake": 0.3,
+      "northern_lake_okeechobee": 0.3,
+      "northern_taihu": 0.3,
+      "western_lake_erie": 0.3
+    },
+    "nested": true
+  },
+  "leave_one_lake_out/BCE+Dice/H3": {
+    "lambda_by_lake": {
+      "clear_lake": 1.0,
+      "dianchi_lake": 0.3,
+      "northern_lake_okeechobee": 0.3,
+      "northern_taihu": 0.3,
+      "western_lake_erie": 1.0
+    },
+    "nested": true
+  },
+  "leave_one_lake_out/BCE/H2": {
+    "lambda_by_lake": {
+      "clear_lake": 1.0,
+      "dianchi_lake": 1.0,
+      "northern_lake_okeechobee": 1.0,
+      "northern_taihu": 1.0,
+      "western_lake_erie": 1.0
+    },
+    "nested": true
+  },
+  "leave_one_lake_out/BCE/H3": {
+    "lambda_by_lake": {
+      "clear_lake": 3.0,
+      "dianchi_lake": 0.3,
+      "northern_lake_okeechobee": 3.0,
+      "northern_taihu": 3.0,
+      "western_lake_erie": 3.0
+    },
+    "nested": true
+  },
+  "per_lake/BCE+Dice/H2": {
+    "lambda_by_lake": {
+      "clear_lake": 0.1,
+      "dianchi_lake": 0.1,
+      "northern_lake_okeechobee": 0.1,
+      "northern_taihu": 0.1,
+      "western_lake_erie": 0.1
+    },
+    "means": {
+      "0.1": 0.8175839460536584,
+      "0.3": 0.8129281629123271,
+      "1": 0.8082336177357899,
+      "3": 0.8085240474377039
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "per_lake/BCE+Dice/H3": {
+    "lambda_by_lake": {
+      "clear_lake": 0.3,
+      "dianchi_lake": 0.3,
+      "northern_lake_okeechobee": 0.3,
+      "northern_taihu": 0.3,
+      "western_lake_erie": 0.3
+    },
+    "means": {
+      "0.1": 0.8171887566042253,
+      "0.3": 0.8182306550750997,
+      "1": 0.8138167361859728,
+      "3": 0.8098928665198436
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "per_lake/BCE/H2": {
+    "lambda_by_lake": {
+      "clear_lake": 0.1,
+      "dianchi_lake": 0.1,
+      "northern_lake_okeechobee": 0.1,
+      "northern_taihu": 0.1,
+      "western_lake_erie": 0.1
+    },
+    "means": {
+      "0.1": 0.7869144809960483,
+      "0.3": 0.7824735187818667,
+      "1": 0.778749786070959,
+      "3": 0.7717160750384058
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "per_lake/BCE/H3": {
+    "lambda_by_lake": {
+      "clear_lake": 0.3,
+      "dianchi_lake": 0.3,
+      "northern_lake_okeechobee": 0.3,
+      "northern_taihu": 0.3,
+      "western_lake_erie": 0.3
+    },
+    "means": {
+      "0.1": 0.78166396631767,
+      "0.3": 0.7841758888463172,
+      "1": 0.7802259941225326,
+      "3": 0.7751294352919404
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "yearwise/BCE+Dice/H2": {
+    "lambda_by_lake": {
+      "clear_lake": 0.3,
+      "dianchi_lake": 0.3,
+      "northern_lake_okeechobee": 0.3,
+      "northern_taihu": 0.3,
+      "western_lake_erie": 0.3
+    },
+    "means": {
+      "0.1": 0.7535661148473412,
+      "0.3": 0.755377561370674,
+      "1": 0.7536070281171435,
+      "3": 0.7459313884922141
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "yearwise/BCE+Dice/H3": {
+    "lambda_by_lake": {
+      "clear_lake": 1.0,
+      "dianchi_lake": 1.0,
+      "northern_lake_okeechobee": 1.0,
+      "northern_taihu": 1.0,
+      "western_lake_erie": 1.0
+    },
+    "means": {
+      "0.1": 0.7467647313921453,
+      "0.3": 0.7492997269091881,
+      "1": 0.7512384841917253,
+      "3": 0.7451438439300654
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "yearwise/Dice/H2": {
+    "lambda_by_lake": {
+      "clear_lake": 0.1,
+      "dianchi_lake": 0.1,
+      "northern_lake_okeechobee": 0.1,
+      "northern_taihu": 0.1,
+      "western_lake_erie": 0.1
+    },
+    "means": {
+      "0.1": 0.7173695979446383,
+      "0.3": 0.7080611467506618,
+      "1": 0.6983183452448051,
+      "3": 0.6649103052575804
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "yearwise/Dice/H3": {
+    "lambda_by_lake": {
+      "clear_lake": 0.3,
+      "dianchi_lake": 0.3,
+      "northern_lake_okeechobee": 0.3,
+      "northern_taihu": 0.3,
+      "western_lake_erie": 0.3
+    },
+    "means": {
+      "0.1": 0.7041246847958722,
+      "0.3": 0.7050193638938268,
+      "1": 0.6917656372493562,
+      "3": 0.6541314949517877
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  }
+}

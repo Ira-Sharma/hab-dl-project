@@ -1,0 +1,141 @@
+{
+  "note": "Frozen from Stage A validation only (seed 42). Stage B reruns these with seeds 7 and 21; Ira Batch 2 lambdas are confirmed at seeds 42, 7, 21.",
+  "replication_gate_passed": true,
+  "configs": [
+    {
+      "split": "leave_one_lake_out",
+      "cfg": {
+        "method": "Baseline",
+        "lam": 0.0,
+        "warmup": 0,
+        "use_target": false,
+        "seed": 42,
+        "epochs": 16
+      }
+    },
+    {
+      "split": "per_lake",
+      "cfg": {
+        "method": "Baseline",
+        "lam": 0.0,
+        "warmup": 0,
+        "use_target": false,
+        "seed": 42,
+        "epochs": 16
+      }
+    },
+    {
+      "split": "yearwise",
+      "cfg": {
+        "method": "Baseline",
+        "lam": 0.0,
+        "warmup": 0,
+        "use_target": false,
+        "seed": 42,
+        "epochs": 16
+      }
+    },
+    {
+      "split": "leave_one_lake_out",
+      "seeds": [
+        42,
+        7,
+        21
+      ],
+      "source": "ira_batch2_validation_selected",
+      "cfg": {
+        "method": "H2",
+        "lam": 0.1,
+        "warmup": 0,
+        "use_target": false,
+        "seed": 42,
+        "epochs": 16
+      }
+    },
+    {
+      "split": "leave_one_lake_out",
+      "seeds": [
+        42,
+        7,
+        21
+      ],
+      "source": "ira_batch2_validation_selected",
+      "cfg": {
+        "method": "H3",
+        "lam": 3.0,
+        "warmup": 0,
+        "use_target": false,
+        "seed": 42,
+        "epochs": 16
+      }
+    },
+    {
+      "split": "per_lake",
+      "seeds": [
+        42,
+        7,
+        21
+      ],
+      "source": "ira_batch2_validation_selected",
+      "cfg": {
+        "method": "H2",
+        "lam": 0.3,
+        "warmup": 0,
+        "use_target": false,
+        "seed": 42,
+        "epochs": 16
+      }
+    },
+    {
+      "split": "per_lake",
+      "seeds": [
+        42,
+        7,
+        21
+      ],
+      "source": "ira_batch2_validation_selected",
+      "cfg": {
+        "method": "H3",
+        "lam": 0.1,
+        "warmup": 0,
+        "use_target": false,
+        "seed": 42,
+        "epochs": 16
+      }
+    },
+    {
+      "split": "yearwise",
+      "seeds": [
+        42,
+        7,
+        21
+      ],
+      "source": "ira_batch2_validation_selected",
+      "cfg": {
+        "method": "H2",
+        "lam": 0.3,
+        "warmup": 0,
+        "use_target": false,
+        "seed": 42,
+        "epochs": 16
+      }
+    },
+    {
+      "split": "yearwise",
+      "seeds": [
+        42,
+        7,
+        21
+      ],
+      "source": "ira_batch2_validation_selected",
+      "cfg": {
+        "method": "H3",
+        "lam": 0.3,
+        "warmup": 0,
+        "use_target": false,
+        "seed": 42,
+        "epochs": 16
+      }
+    }
+  ]
+}
