@@ -48,4 +48,4 @@ We investigate this through:
 | **Lake Chaohu (Anhui, China)** | 52 pairs | Supplemental ERA5 (144 rows, 36 mo) |
 | **Lake Dianchi (Yunnan, China)** | 48 pairs | Supplemental ERA5 (144 rows, 36 mo) |
 | **Lake Okeechobee (Florida, USA)** | 28 pairs | Supplemental ERA5 (144 rows, 36 mo) |
-| **TOTAL** | **2,811 Pairs (5,622 Images)** | **100% Climate Synchronized** |
+| **TOTAL** | **2,811 Pairs (5,622 Images)** | **100% Climate Synchronized.** |
