@@ -1,6 +1,5 @@
 # BloomWatch: Multimodal Algal Bloom Mapping
 
-**Group 31 course project** · [Project presentation](https://www.youtube.com/watch?v=AV4kXYHcfwE)
 
 BloomWatch explores how satellite imagery, spectral indicators, environmental context, and spatial priors can support mapping of bloom-like patterns in lakes and coastal waters. This repository brings together three complementary work tracks, project documentation, and experiment artifacts.
 
