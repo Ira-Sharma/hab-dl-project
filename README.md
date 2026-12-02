@@ -43,7 +43,6 @@ This track investigates whether a discrete diffusion model can refine a candidat
 - **Reported result:** Without weather, the ViT refiner reaches IoU 0.677 and the ResUNet refiner 0.671, versus 0.664 for the ResUNet baseline. The weather-conditioned variants score 0.627 and 0.596, below the baseline. Weather improves the ViT result for Dianchi Lake, but lowers F1 on the other four lakes; the slides explicitly describe the weather hypothesis as not supported overall.
 - **Interpretation and caveat:** Stochastic refinement motivates an uncertainty analysis, but the presented results do not establish calibrated uncertainty or consistent cross-lake benefit. The NDCI-derived mask is a spectral proxy target, not independent field-confirmed bloom or toxicity ground truth. Replication across seeds and calibration/uncertainty metrics would be needed to strengthen the claim.
 
-The current repository has no clearly identified track-specific code/results folder for this team; the summary above reflects the project presentation and should not be read as a complete reproducibility package.
 
 ## Repository map
 
