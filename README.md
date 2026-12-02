@@ -3,11 +3,12 @@
 
 BloomWatch explores how satellite imagery, spectral indicators, environmental context, and spatial priors can support mapping of bloom-like patterns in lakes and coastal waters. This repository brings together three complementary work tracks, project documentation, and experiment artifacts.
 
+**Dataset:** [Five-lake Sentinel-2 dataset on Kaggle](https://www.kaggle.com/datasets/irasharma/bloom-fivelakesimages-atm-clean-data)
+
 ## Project tracks
 
 ### 1. Ira Sharma — physics-guided spatial priors (H1–H3)
 
-**Dataset:** [Five-lake Sentinel-2 dataset on Kaggle](https://www.kaggle.com/datasets/irasharma/bloom-fivelakesimages-atm-clean-data)
 
 This track tests whether local spatial structure can help a U-Net map NDCI-derived candidate-bloom pixels, especially when labels are sparse or the test lake is unseen.
 
