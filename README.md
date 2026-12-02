@@ -21,7 +21,7 @@ This track tests whether local spatial structure can help a U-Net map NDCI-deriv
 
 **Start here:** [ira_sharma/README.md](ira_sharma/README.md) and [ira_sharma/full_progress/README.md](ira_sharma/full_progress/README.md). The full-progress README links the step-by-step notebook, track-specific code, results, figures, manifests and reports.
 
-### 2. d3motr1x — shared-Z distillation and curriculum experiments
+### 2. Alankar - d3motr1x — shared-Z distillation and curriculum experiments
 
 This track studies whether an image representation can preserve useful monthly environmental information across lakes. It compares image-feature baselines with multimodal teacher/student and curriculum variants under lake-held-out evaluation.
 
