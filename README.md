@@ -31,17 +31,18 @@ This track studies whether an image representation can preserve useful monthly e
 
 **Start here:** [d3motr1x/results/README.md](d3motr1x/results/README.md), [d3motr1x/logs/Experiment_Log.md](d3motr1x/logs/Experiment_Log.md), and the track-specific scripts under [d3motr1x/scripts/](d3motr1x/scripts/).
 
-### 3. Group-level framework — project presentation
+### 3. Maan, Pahul & Manya — diffusion-based uncertainty and mask refinement
 
-The presentation frames the shared project question as learning reliable bloom maps from incomplete and noisy satellite and environmental observations. Its broader methodological directions are physics-guided spatial structure/robustness, diffusion-based uncertainty, and information-preserving discordance-aware curriculum distillation.
+This track investigates whether a discrete diffusion model can refine a candidate bloom mask and represent uncertainty in the segmentation. The presentation describes a two-stage setup: a ResUNet produces a baseline mask, then a D3PM (Denoising Diffusion Probabilistic Model) refiner learns to remove controlled corruption from that mask.
 
-The PDF describes a five-lake Sentinel-2 study with 1,114 scenes, eight spectral bands plus the scene classification layer, 60 m pixels, and ERA5 weather context. It defines candidate bloom pixels using
+- **Refiner task:** During training, selected pixels in a candidate mask are flipped or hidden. A denoiser predicts the reverse step, conditioned on the noisy mask and contextual inputs. The predicted mask is compared with the reference mask using a 50:50 cross-entropy and Dice loss, calculated on labelled pixels.
+- **Context:** The refiner uses 32×32 patches. Its illustrated input has 13 channels: a three-state noisy mask (water, bloom or masked), seven spectral channels, two static channels and three previous bloom maps. Weather-enabled variants add seven-day weather context through FiLM-style conditioning.
+- **Architecture comparison:** A residual U-Net denoiser is compared with a ViT/DiT-style denoiser. Each has a weather-conditioned and a no-weather variant. At inference, the baseline mask is noised and iteratively denoised; the presentation shows averaging four refinement runs to form the final map.
+- **Evaluation setting:** The reported comparison uses an unseen-year 2025 test split and evaluates IoU on labelled pixels. These results are presentation-reported, exploratory results from one seed.
+- **Reported result:** Without weather, the ViT refiner reaches IoU 0.677 and the ResUNet refiner 0.671, versus 0.664 for the ResUNet baseline. The weather-conditioned variants score 0.627 and 0.596, below the baseline. Weather improves the ViT result for Dianchi Lake, but lowers F1 on the other four lakes; the slides explicitly describe the weather hypothesis as not supported overall.
+- **Interpretation and caveat:** Stochastic refinement motivates an uncertainty analysis, but the presented results do not establish calibrated uncertainty or consistent cross-lake benefit. The NDCI-derived mask is a spectral proxy target, not independent field-confirmed bloom or toxicity ground truth. Replication across seeds and calibration/uncertainty metrics would be needed to strengthen the claim.
 
-$$
-\mathrm{NDCI}=\frac{B5-B4}{B5+B4}\geq 0.10.
-$$
-
-This is a spectral proxy label, not independent field-confirmed bloom or toxicity ground truth. The presentation is the source for the group-level framing; implementation status and empirical findings should be taken from the relevant track documentation above.
+The current repository has no clearly identified track-specific code/results folder for this team; the summary above reflects the project presentation and should not be read as a complete reproducibility package.
 
 ## Repository map
 
@@ -72,7 +73,7 @@ The ira_sharma/full_progress notebook is the most direct walkthrough for the spa
 - NDCI threshold masks are proxy labels; they do not independently verify bloom biology, species, toxins or harmfulness.
 - Satellite colour and spectral response can also reflect clouds, atmospheric effects, turbidity, mixed shoreline pixels and other water constituents.
 - Monthly climate descriptors are not scene-specific measurements and do not by themselves support causal or forecasting claims.
-- Smooth or coherent masks are not necessarily more biologically accurate. Spatial methods must be judged against suitable independent reference observations and the same held-out evaluation protocol.
+- Smooth or coherent masks are not necessarily more biologically accurate. Spatial and diffusion-based methods must be judged against suitable independent reference observations and the same held-out evaluation protocol.
 - The three tracks investigate related but different questions. Results from one track should not be presented as validation of another.
 
 ## References and background
