@@ -34,15 +34,12 @@ This track studies whether an image representation can preserve useful monthly e
 
 ### 3. Maan, Pahul & Manya — diffusion-based uncertainty and mask refinement
 
-This track investigates whether a discrete diffusion model can refine a candidate bloom mask and represent uncertainty in the segmentation. The presentation describes a two-stage setup: a ResUNet produces a baseline mask, then a D3PM (Denoising Diffusion Probabilistic Model) refiner learns to remove controlled corruption from that mask.
+This track tests whether discrete diffusion can refine candidate bloom masks and represent segmentation uncertainty.
 
-- **Refiner task:** During training, selected pixels in a candidate mask are flipped or hidden. A denoiser predicts the reverse step, conditioned on the noisy mask and contextual inputs. The predicted mask is compared with the reference mask using a 50:50 cross-entropy and Dice loss, calculated on labelled pixels.
-- **Context:** The refiner uses 32×32 patches. Its illustrated input has 13 channels: a three-state noisy mask (water, bloom or masked), seven spectral channels, two static channels and three previous bloom maps. Weather-enabled variants add seven-day weather context through FiLM-style conditioning.
-- **Architecture comparison:** A residual U-Net denoiser is compared with a ViT/DiT-style denoiser. Each has a weather-conditioned and a no-weather variant. At inference, the baseline mask is noised and iteratively denoised; the presentation shows averaging four refinement runs to form the final map.
-- **Evaluation setting:** The reported comparison uses an unseen-year 2025 test split and evaluates IoU on labelled pixels. These results are presentation-reported, exploratory results from one seed.
-- **Reported result:** Without weather, the ViT refiner reaches IoU 0.677 and the ResUNet refiner 0.671, versus 0.664 for the ResUNet baseline. The weather-conditioned variants score 0.627 and 0.596, below the baseline. Weather improves the ViT result for Dianchi Lake, but lowers F1 on the other four lakes; the slides explicitly describe the weather hypothesis as not supported overall.
-- **Interpretation and caveat:** Stochastic refinement motivates an uncertainty analysis, but the presented results do not establish calibrated uncertainty or consistent cross-lake benefit. The NDCI-derived mask is a spectral proxy target, not independent field-confirmed bloom or toxicity ground truth. Replication across seeds and calibration/uncertainty metrics would be needed to strengthen the claim.
-
+- **Method:** A D3PM denoiser learns to reverse controlled corruption of a ResUNet baseline mask, using labelled-pixel cross-entropy and Dice losses.
+- **Inputs and models:** The 32×32-patch refiner uses the noisy mask, satellite and static channels, and three previous bloom maps. ResUNet and ViT/DiT denoisers are compared with and without seven-day weather conditioning.
+- **Results:** On the unseen-year 2025 test split (one seed), no-weather ViT and ResUNet refiners score IoU 0.677 and 0.671 versus 0.664 for the baseline. Weather lowers overall IoU, although it helps on Dianchi Lake.
+- **Caveat:** These exploratory results do not establish calibrated uncertainty or a consistent weather benefit. Targets are NDCI-derived proxy masks, not field-confirmed bloom labels.
 
 ## Repository map
 
